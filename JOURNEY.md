@@ -98,3 +98,10 @@ Full tables: `backtest/RESULTS.md`. Session evidence: `memory/2026-12-24/expiry-
 - Coverage correction: **61 in-window Q4 sessions**; the earlier 62 metadata count included 2021-12-31 outside the stated window. The 75-day lookback file and zero duplicate keys are verified.
 - Evidence: `backtest/deep_otm/hf_multi_expiry_q4/`; staged JSON: `harness/data/deep_otm_hf_multi_expiry_q4.json`; memory: `memory/2026-12-24/deep-otm-hf-chain-completion.md`. Substantive PR #1 commit: `236c66b5a85d751ac2f6be2feadfdba28c02aff1`.
 - #8/#9 remain fail-closed pending full ThetaData and causal Bhairava constituent/signal inputs. Promotional tech-stack claims are the next verification task; no signup/payment/deployment. Multi-instrument gate **NOT MET**; bot **NOT_READY_NOT_APPROVED**.
+
+## Promotional tech-stack audit (2026-12-24)
+
+- Official documentation confirms most advertised free tiers, but not a blanket **100% free** promise: OpenCode provider/setup conditions, GitHub add-on limits, Neon MAU/plan limits, Cloudflare Workers/R2 conditions, PostHog overages and Dodo verification all matter.
+- Dodo Pay docs describe four sequential verification steps and most reviews at 24–72 business hours; live payments/payouts require approval. Free `workers.dev`/`pages.dev` subdomains do not make custom domains free.
+- Full claim-by-claim table and official source links: `TECH_STACK_AUDIT.md`; memory: `memory/2026-12-24/promotional-tech-stack-audit.md`; substantive PR #1 commit `48017207a7bc27379b5cd4d6030f4efb6adbe76f`.
+- No signup, payment, DM, comment, app build or deployment. Next: authorized genuine-data gates and a second genuinely different instrument. Multi-instrument gate **NOT MET**; bot **NOT_READY_NOT_APPROVED**.

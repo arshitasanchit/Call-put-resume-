@@ -1,11 +1,11 @@
 {
-  "last_exp": "deep-otm-hf-multi-expiry-q4-chain-completion",
-  "next_exp": "verify-promotional-tech-stack-and-close-remaining-genuine-data-gates",
-  "last_round_commit": "236c66b5a85d751ac2f6be2feadfdba28c02aff1",
+  "last_exp": "promotional-tech-stack-audit",
+  "next_exp": "authorized-genuine-data-and-second-instrument-validation",
+  "last_round_commit": "48017207a7bc27379b5cd4d6030f4efb6adbe76f",
   "last_round_branch": "vibe/rulebook-72a178",
-  "next_action": "HF multi-expiry Q4 evidence is delivered in backtest/deep_otm/hf_multi_expiry_q4 and harness/data/deep_otm_hf_multi_expiry_q4.json; substantive commit 236c66b5a85d751ac2f6be2feadfdba28c02aff1 is pushed to PR #1. #11 fixed_shift1 exactly reproduces 18/18 original Q4 trades (-Rs8,333.14 net); #10 chain-completed fixed_shift1 is 42 trades, +Rs3,788.71 net but only 16/41 original price/time matches and remains coverage/IV/futures-limited. The stated Q4 window has 61 sessions; earlier 62 metadata count included 2021-12-31 outside the window. Raw archives are not committed; compact and raw-hash verifiers pass. Next: verify the advertised OpenCode/GitHub/Neon/Cloudflare/PostHog/Dodo Pay/domain claims against official docs, and keep #8/#9 fail-closed pending full ThetaData and causal Bhairava constituent/signal inputs. Multi-instrument gate NOT MET; bot NOT_READY_NOT_APPROVED; no live trading.",
-  "pending_user": "No signup, payment, DM, comment or app deployment for the promotional stack. Verify each claim from official documentation/pricing. Authorized original-lake futures/VIX, full ThetaData coverage and Bhairava causal constituent/signal data remain external data gates.",
-  "data_status": "Deep-OTM evidence now includes the bounded HF multi-expiry Q4 bundle: 14 SHA256-verified HF option files plus NIFTY index, 210 Kaggle input references, 61 in-window sessions, six #10/#11 variants, exact #11 18/18 Q4 reproduction and coverage-limited #10 diagnostics. Raw archives are not committed; original-lake full-period replay, full ThetaData coverage and Bhairava causal inputs remain blocked.",
+  "next_action": "Promotional tech-stack audit is complete and delivered in TECH_STACK_AUDIT.md with official sources; substantive commit 48017207a7bc27379b5cd4d6030f4efb6adbe76f is pushed to PR #1. Most advertised services/limits are real, but 100% free is too broad: provider/setup conditions, usage caps, custom-domain/DNS requirements and Dodo verification apply. HF multi-expiry evidence remains delivered at commit 236c66b5a85d751ac2f6be2feadfdba28c02aff1 (#11 exact 18/18 Q4; #10 coverage-limited). Next: obtain authorized original-lake/full ThetaData/Bhairava causal inputs and test a second genuinely different instrument. No signup/payment/DM/deployment was performed. Multi-instrument gate NOT MET; bot NOT_READY_NOT_APPROVED; no live trading.",
+  "pending_user": "Provide authorized original-lake futures/VIX, full ThetaData coverage and Bhairava causal constituent/signal data, or choose a second genuinely different instrument for validation. Do not act on the promotional ad (no signup, payment, DM or deployment).",
+  "data_status": "Deep-OTM HF multi-expiry Q4 evidence and promotional tech-stack audit are delivered. The audit confirms most documented free tiers but rejects a blanket 100% free interpretation because of setup conditions, usage limits, custom-domain/DNS needs and Dodo verification. Raw market-data archives remain external; #8/#9 and full original-lake validation remain blocked.",
   "bot_status": "NOT_READY_NOT_APPROVED",
   "multi_instrument_gate": "minimum_2_preferably_4_consistent_results_required; candidates_1_to_11_not_met",
   "rulebook": "AGENTS.md",
@@ -121,6 +121,28 @@
     "multi_instrument_gate": "NOT_MET",
     "bot_status": "NOT_READY_NOT_APPROVED",
     "delivery_commit": "236c66b5a85d751ac2f6be2feadfdba28c02aff1",
+    "delivery_pr": "https://github.com/arshitasanchit/Call-put-resume-/pull/1"
+  },
+  "tech_stack_audit": {
+    "status": "complete_official_doc_audit_marketing_limits_recorded",
+    "document": "TECH_STACK_AUDIT.md",
+    "memory": "memory/2026-12-24/promotional-tech-stack-audit.md",
+    "bottom_line": "mostly_real_but_100_percent_free_is_too_broad",
+    "confirmed_with_conditions": [
+      "OpenCode open source/free models",
+      "GitHub Free repositories",
+      "Neon 100 projects and managed Auth",
+      "Cloudflare Workers 100000 requests/day",
+      "Cloudflare R2 Standard 10 GB-month/month",
+      "Cloudflare Web Analytics and free subdomains",
+      "PostHog 1000000 events/month"
+    ],
+    "not_guaranteed": [
+      "unlimited free usage",
+      "free custom domains",
+      "instant or guaranteed Dodo approval"
+    ],
+    "delivery_commit": "48017207a7bc27379b5cd4d6030f4efb6adbe76f",
     "delivery_pr": "https://github.com/arshitasanchit/Call-put-resume-/pull/1"
   }
 }

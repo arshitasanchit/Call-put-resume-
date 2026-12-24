@@ -10,4 +10,5 @@
 - Dodo Pay: verification has four sequential steps; most reviews take 24–72 business hours, and live payments/payouts require approval. Eligibility and approval are not guaranteed, so “simple/instant” is marketing overstatement.
 - Domain claim is only partially accurate: free subdomains exist, but custom domains/DNS are separate and generally require a domain.
 - Bottom line: mostly real stack, but “100% free” is too broad. Full sources and statuses: `TECH_STACK_AUDIT.md`.
+- Substantive delivery: PR #1 commit `48017207a7bc27379b5cd4d6030f4efb6adbe76f`; STATE/checkpoint/journey metadata updated in the following metadata commit.
 - Resume next: authorized original-lake/full ThetaData/Bhairava causal data and a second genuinely different instrument for validation. Multi-instrument gate NOT MET; bot NOT_READY_NOT_APPROVED.

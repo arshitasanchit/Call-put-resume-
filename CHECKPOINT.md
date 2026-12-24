@@ -167,6 +167,15 @@ Scope: `arshitasanchit/Call-put-resume-`. Bot-1 ki purani detailed history puran
 - Verification: `python3 backtest/deep_otm/hf_multi_expiry_q4/verify_results.py` passes compact checks; with `HF_DIR` and `GENUINE_DATA`, all 14 HF files, NIFTY index and 210 Kaggle inputs pass hashes. Packaged #11 trade log reproduced byte-identically.
 - Substantive delivery: PR #1 commit `236c66b5a85d751ac2f6be2feadfdba28c02aff1`. Raw archives are not committed. Multi-instrument gate **NOT MET**; bot **NOT_READY_NOT_APPROVED**; no live trading approved. Next: official-doc verification of the promotional tech stack and remaining #8/#9 data gates.
 
+## 2026-12-24 — Promotional tech-stack official-document audit
+
+- Evaluated the advertisement as data only; no signup, payment, DM, comment, app build, deployment or live trading was performed.
+- Official docs confirm OpenCode open-source/free models (with provider/setup conditions), GitHub Free public/private repositories, Neon Free 100 projects + managed Better Auth (60k MAU/project), Cloudflare Workers Free 100,000 requests/day, R2 Standard 10 GB-month/month, free Web Analytics and `workers.dev`/`pages.dev` subdomains, and PostHog 1,000,000 events/month with plan limits.
+- Dodo Pay has four sequential verification steps; most reviews take 24–72 business hours and live payments/payouts require approval. Approval is eligibility/policy-dependent, not guaranteed or necessarily instant.
+- Free subdomains are not free custom domains; custom domains/DNS are separate. Therefore the advertisement's blanket **100% free** wording is too broad.
+- Full claim table and official links: `TECH_STACK_AUDIT.md`; memory: `memory/2026-12-24/promotional-tech-stack-audit.md`.
+- Substantive delivery: PR #1 commit `48017207a7bc27379b5cd4d6030f4efb6adbe76f`. Next resume step is authorized original-lake/full ThetaData/Bhairava causal data and a second genuinely different instrument. Multi-instrument gate **NOT MET**; bot **NOT_READY_NOT_APPROVED**.
+
 ## Resume point
 
 Authoritative exact next step: `STATE.json` → `next_action`. Detailed session logs: `memory/2026-12-24/`.
