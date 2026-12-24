@@ -28,3 +28,10 @@ Yeh log + memory index update PR #1 branch `vibe/rulebook-72a178` par commit/pus
 ## Round 2 — full file A–Z review (same session)
 
 User ke sawal par poora repo review kiya (197 files): saare root docs (AGENTS, STATE, REGISTER, CHECKPOINT, RESTORE, JOURNEY, README, STRATEGY), saare backtest folder READMEs + RESULTS (options_lab, expiry_condor, weekly_strangle, tpmr, psar, deep_otm), harness/data guide, chats guide, aur saare 11 memory logs padhe. Data/scripts (JSON/CSV/py) unke folder READMEs ke along documented hain. Rules compliance confirm: rulebook + memory book ke rules follow ho rahe hain; resume point unchanged; agla step STATE.json next_action ke according (authorized genuine NSE deep-OTM chains + min 2 instruments validation).
+
+## Round 3 — rule-by-rule verification + skills gap fix
+
+- Saare 7 verification scripts chale: expiry-put, options_lab, expiry_condor, weekly_strangle, tpmr, psar, deep_otm — sab PASS (5 explicit VERIFIED, 2 exit 0); committed evidence intact, koi file modify nahi hue.
+- Zero-loss import 5-sawaal sweep kiya: PASS.
+- GAP milra: AGENTS.md §2 jo `.agents/skills/` reference karta hai wo naye repo mein nahi tha. Old repo se targeted API se 11 files copy kiye (full clone nahi), secret scan clean. RESTORE.md import ledger update kiya. Note: third-party SKILL.md content repo safety rules se upar NAHI; bypass forbidden.
+- Rule-by-rule status: §0,§1,§3–§13 PASS; §2 skills ab present (gap fixed). Resume point unchanged.

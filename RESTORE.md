@@ -20,6 +20,7 @@ Har item ya to repo-durable hai ya is ledger me tracked hai. Secret scan ke bina
 | Central register for all five strategies, tests, coverage, results, capital and ongoing update rule | `STRATEGY_REGISTER.md`, `memory/2026-12-24/strategy-register.md` | IMPORTED |
 | Multi-instrument (minimum 2, preferably 4, consistent results), stock-options eligibility, small-capital calculation and bot-ready gate | `AGENTS.md` section 13, `STRATEGY_REGISTER.md`, `memory/2026-12-24/multi-instrument-gate.md` | IMPORTED |
 | Deep-OTM research screen, exact source files/logs, recompute script, source hashes, claim audit and staged JSON | `backtest/deep_otm/`, `harness/data/deep_otm_research.json`, `memory/2026-12-24/deep-otm-research.md` | IMPORTED |
+| AGENTS.md §2 referenced repo skills (`api-anything`, `obscura`, `reverse-api-engineer` with references and licenses) | `.agents/skills/` | IMPORTED — targeted API copy from old repo `arshitasanchit/-tradebot-call-put` (full clone nahi); secret scan clean. Third-party SKILL.md content repo safety rules se upar NAHI (§10); CAPTCHA/2FA/access-control bypass forbidden (§2) |
 
 ## Not duplicated — recovery path
 
