@@ -76,4 +76,4 @@ Original #6 log in this window: **6 trades, 0 wins / 6 losses, −₹3,833.24**.
 - This is not a full-period backtest, not OOS validation, not multi-instrument validation and not live-trading proof.
 - Multi-instrument gate: **NOT MET**. Bot: **NOT_READY_NOT_APPROVED**. No bot development, deployment or live trading is approved.
 - Next action: expand bounded genuine NIFTY weekly chunks only for #6 diagnostics and identify a second genuinely different instrument with complete genuine contract data for the required minimum-two (preferably four) instrument gate.
-- Delivery: PR #1 branch `vibe/rulebook-72a178` in `arshitasanchit/Call-put-resume-`; PR #17 mirror in `arshitasanchit/-tradebot-call-put` under `resume/` after PR #1 verification.
+- Delivery: PR #1 branch `vibe/rulebook-72a178` in `arshitasanchit/Call-put-resume-`; evidence commit `38d3867a47e62c58249f8c0cf5c19f5248c052da`. This memory update is the metadata commit. PR #17 targeted mirror under `resume/` remains a follow-up without a full old-repo clone.

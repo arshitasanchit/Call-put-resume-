@@ -1,7 +1,7 @@
 {
   "last_exp": "deep-otm-candidate-6-kaggle-nifty-genuine-chunk",
   "next_exp": "expand-bounded-genuine-nifty-chunks-and-identify-second-instrument",
-  "last_round_commit": "d5f379847c784dd44725527b0051cb93364f73d4",
+  "last_round_commit": "38d3867a47e62c58249f8c0cf5c19f5248c052da",
   "last_round_branch": "vibe/rulebook-72a178",
   "next_action": "Candidate #6 bounded genuine-data NIFTY chunk is complete and verified: 12 sessions from 2021-10-14 through 2021-12-30, unchanged source rules with a local data adapter. fixed_shift1 exactly reproduces all 6 original Q4 trades (0 wins / 6 losses, net -Rs3,833.24); official_shift1 matches all 6 on time/side/prices/exit reason with verified official NSE lot 50 (net -Rs3,014.00). Raw variants contain one additional 2021-12-02 trade because F1 +1 minute moves the breakout to 14:31, outside ENTRY_END=14:30. Official verification passed 13/13 traded-contract HIGH/LOW checks and 12/12 near-month futures HIGH/LOW checks; derived lots are consistent with NSE lot 50. Evidence: backtest/deep_otm/kaggle_nifty_genuine_chunk/ and harness/data/deep_otm_kaggle_nifty_chunk.json. This is still a bounded single-underlying negative result, not full-period or multi-instrument validation. Next step: expand bounded genuine NIFTY weekly chunks only for #6 diagnostics and identify a second genuinely different instrument with complete genuine contract data for the required multi-instrument gate. #6 remains rejected for negative expectancy; candidates #7-#11 remain research-only; multi-instrument gate is NOT MET; bot remains NOT_READY_NOT_APPROVED; no bot development, deployment or live trading is approved.",
   "pending_user": "Choose next research priority: expand #6 bounded genuine NIFTY chunks for timestamp/coverage diagnostics, or start second-instrument genuine contract-data discovery for the multi-instrument gate. Real-money trading remains not approved until every gate passes.",
@@ -43,6 +43,8 @@
       "verified_lot": 50
     },
     "multi_instrument_gate": "NOT_MET",
-    "bot_status": "NOT_READY_NOT_APPROVED"
+    "bot_status": "NOT_READY_NOT_APPROVED",
+    "delivery_commit": "38d3867a47e62c58249f8c0cf5c19f5248c052da",
+    "delivery_pr": "https://github.com/arshitasanchit/Call-put-resume-/pull/1"
   }
 }

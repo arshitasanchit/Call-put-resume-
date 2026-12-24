@@ -139,6 +139,7 @@ Scope: `arshitasanchit/Call-put-resume-`. Bot-1 ki purani detailed history puran
 - Bundle: `backtest/deep_otm/kaggle_nifty_genuine_chunk/`; staged evidence: `harness/data/deep_otm_kaggle_nifty_chunk.json`; memory: `memory/2026-12-24/deep-otm-kaggle-nifty-chunk.md`.
 - Verification: `python3 backtest/deep_otm/kaggle_nifty_genuine_chunk/verify_results.py` → **VERIFIED: variant metrics, original comparisons, official checks, and source hashes match**.
 - Status: #6 remains rejected for negative expectancy; multi-instrument gate **NOT MET**; bot **NOT_READY_NOT_APPROVED**; no live trading approved.
+- Delivery: PR #1 evidence commit `38d3867a47e62c58249f8c0cf5c19f5248c052da`; this metadata update records the exact resume-point. PR #17 targeted mirror remains a follow-up without a full old-repo clone.
 
 ## Resume point
 
