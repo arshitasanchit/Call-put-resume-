@@ -226,6 +226,7 @@ Scope: `arshitasanchit/Call-put-resume-`. Bot-1 ki purani detailed history puran
 - Naye 7 diagnostics: causal entry→peak→exit **6/7**; fixed-15m predetermined-entry diagnostic **7/7 positive before costs**, net **₹24,195 at 75 / ₹20,969 at official 65**. Combined 36: causal **28/36**; fixed-15m **36/36 positive before costs**, net **₹106,761 at 75 / ₹92,526.20 at 65**. Ye validation nahi hai.
 - 2026-11-16 official EOD: high 124.00, low 42.00, close 60.20, last 44.90, lot 65; full intraday file ab bhi missing.
 - Verifier: `python3 backtest/deep_otm/verification_8_9/scripts/verify_addyfu_results.py --stage` → **PASS**; raw hash verifier bhi **PASS**. #9 100% WR claim unverified/rejected as proof; bot `NOT_READY_NOT_APPROVED`; multi-instrument gate `NOT_MET`.
+- Substantive delivery commit: `fb8c0132602e1a6f50810670e8ebeb6d60438900`; draft PR #1 branch `vibe/rulebook-72a178`.
 
 ## Resume point
 

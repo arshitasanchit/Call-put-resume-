@@ -64,3 +64,5 @@ Combined 36 covered contracts:
 - Next: `2026-11-16` full exact-contract 1-minute data, causal replay, official-lot-based capital/cost model, aur minimum 2 genuinely different instruments (preferably 4) with OOS evidence.
 - #8 p123 remains unverified pending authorized ThetaData/P123 actual-symbol coverage.
 - Bot `NOT_READY_NOT_APPROVED`; multi-instrument gate `NOT_MET`; no live trading/deployment approved.
+
+Substantive delivery commit: `fb8c0132602e1a6f50810670e8ebeb6d60438900`; draft PR #1 branch `vibe/rulebook-72a178`.

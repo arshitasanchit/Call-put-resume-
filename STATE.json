@@ -1,7 +1,7 @@
 {
   "last_exp": "addyfu-genuine-restoration-8-9",
   "next_exp": "november-16-intraday-and-causal-bhairava-validation",
-  "last_round_commit": "53a7d0a2a45c61a9e35fb11b1f3fe317b4904a5f",
+  "last_round_commit": "fb8c0132602e1a6f50810670e8ebeb6d60438900",
   "last_round_branch": "vibe/rulebook-72a178",
   "next_action": "Free-source search is complete: public vaibhav9401 raw-tick datasets cover 7 of the 8 uncovered #9 dates (2026-09-28 was HTTP 403), and two bounded entry-minute probes were completed without full-file downloads. These are data-access leads and diagnostics only, not full-trade or 100% WR proof. Next: approve bounded range-based restore or provide authorized complete exact-expiry chains and all-session Top-10 constituents for #9; verify official NSE lot size (dataset metadata 65 versus source engine 75), causal post_surge/signal/exit/ratchet rules, fills and costs. #8 still requires authorized ThetaData/P123 actual-symbol coverage. Then validate a second genuinely different instrument (preferably four total) with OOS evidence. No payment, deployment or live trading. Bot remains NOT_READY_NOT_APPROVED. YouTube follow-up complete: Upstox expired-instruments APIs require Upstox Plus; Dhan expired-options API needs account/API access and pricing/coverage verification. Free NSE bhavcopy is EOD-only and 15-minute Drive samples are insufficient for exact #9 1-minute replay. No payment/signup without explicit approval. Addyfu public restoration complete: 7 new exact 1-minute contracts, combined 36/37 coverage with only 2026-11-16 uncovered. Official NSE UDiFF verifies 7/7 new high/low pairs and 8/8 target lots = 65; source engine lot 75 is not confirmed. New seven causal sequences 6/7; combined 28/36; fixed-15m diagnostics are not validation. Next: obtain 2026-11-16 full exact-contract intraday data, causal post_surge/signal/exit/ratchet rules, all-session constituents, fills/costs, then a second genuinely different instrument. No payment/deployment/live trading.",
   "pending_user": "Provide or approve an authorized source for the full 2026-11-16 exact-contract 1-minute chain and all-session Top-10 constituents, plus causal signal/exit specification. #8 still requires authorized ThetaData/P123 actual-symbol coverage. Do not purchase data or act on promotional offers without explicit approval.",
@@ -293,7 +293,8 @@
       "raw_manifest": "backtest/deep_otm/verification_8_9/data/addyfu_download_manifest.json",
       "official_manifest": "backtest/deep_otm/verification_8_9/data/addyfu_official_manifest.json",
       "derived_manifest": "backtest/deep_otm/verification_8_9/data/addyfu_derived_manifest.json",
-      "verifier": "python3 backtest/deep_otm/verification_8_9/scripts/verify_addyfu_results.py --stage"
+      "verifier": "python3 backtest/deep_otm/verification_8_9/scripts/verify_addyfu_results.py --stage",
+      "delivery_commit": "fb8c0132602e1a6f50810670e8ebeb6d60438900"
     }
   }
 }
