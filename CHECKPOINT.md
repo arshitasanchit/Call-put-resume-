@@ -152,6 +152,7 @@ Scope: `arshitasanchit/Call-put-resume-`. Bot-1 ki purani detailed history puran
 - Bundle: `backtest/deep_otm/genuine_nifty_candidates/`; staged evidence: `harness/data/deep_otm_genuine_candidates.json`; generator updated so `recompute_metrics.py` preserves the new chunks.
 - Verification: `python3 backtest/deep_otm/genuine_nifty_candidates/verify_results.py` → **PASS**; with `GENUINE_DATA=/tmp/otm6/q4`, all **210 raw input hashes PASS**. Original comparison reproduces byte-for-byte.
 - Status: all candidates remain research-only; multi-instrument gate **NOT MET**; bot **NOT_READY_NOT_APPROVED**; no live trading approved.
+- Delivery: PR #1 evidence commit `7a3e43fd8dbd74e99f44b66e934eb055bd698d73`; this metadata update records the exact resume-point. PR #17 targeted mirror remains a follow-up without a full old-repo clone.
 
 ## Resume point
 

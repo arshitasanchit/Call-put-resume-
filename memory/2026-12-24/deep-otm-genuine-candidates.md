@@ -83,4 +83,4 @@ The three original-only trades are `2021-11-03`, `2021-12-02` and `2021-12-23`; 
 
 - Next action: restore missing next-weekly chains, full IV-rank history/original-lake VIX, full ThetaData coverage and Bhairava constituent data; then expand bounded tests only with complete inputs and identify a second genuinely different instrument.
 - Multi-instrument gate: **NOT MET**. Bot: **NOT_READY_NOT_APPROVED**. No bot development, deployment or live trading is approved.
-- Delivery: PR #1 branch `vibe/rulebook-72a178`; evidence and metadata commits will be recorded after push. PR #17 targeted mirror remains a follow-up without a full old-repo clone.
+- Delivery: PR #1 branch `vibe/rulebook-72a178`; evidence commit `7a3e43fd8dbd74e99f44b66e934eb055bd698d73`. This memory update is the metadata commit. PR #17 targeted mirror remains a follow-up without a full old-repo clone.
