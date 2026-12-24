@@ -82,6 +82,20 @@ A separate bounded constituent test used the unchanged `Top10ConstituentEngine` 
 
 At raw time, only **2026-06-01** passed the direction/breadth diagnostic; **2026-05-25, 2026-06-08 and 2026-06-15** did not. This is a warning against the claimed signals, not a full backtest: `post_surge` has no causal definition in the source, so Omega, genuine entry signals, ratchet exits and fills cannot be replayed. The 40 raw CSVs and their byte/SHA256 manifest remain external.
 
+## Free public-source search update
+
+A deep free web/YouTube search found a possible data-access route for seven of the eight previously uncovered #9 sessions: `vaibhav9401/nifty-raw-ticks-2026-<date>` public full-mode NIFTY options tick JSONL. The files are approximately 2.9–3.1 GB each; time-sorted HTTP Range requests supported bounded reads, and no full file was downloaded or committed. The 2026-09-28 dataset returned HTTP 403 and was not bypassed. Feed provenance is not documented, so this is third-party tick data, not official NSE fill evidence.
+
+Six exact target instrument metadata records and two bounded entry-minute probes are recorded in `data/free_source_search.json` and `results/free_source_search_summary.json`. Dataset metadata reports lot size **65**, while the source engine uses **75**; official NSE lot verification is required. The probes found selected ledger-price matches but do not replay complete trades, validate causal signals/exits/fills/costs, or prove the 100% WR claim.
+
+Run the compact verifier with:
+
+```bash
+python3 backtest/deep_otm/verification_8_9/scripts/verify_free_source_search.py
+```
+
+The staged evidence is `harness/data/deep_otm_free_source_search.json`; raw tick rows and multi-GB archives are not committed.
+
 ## Reproduction
 
 From the repository root:
@@ -89,6 +103,7 @@ From the repository root:
 ```bash
 python3 backtest/deep_otm/verification_8_9/scripts/verify_results.py --stage
 python3 backtest/deep_otm/verification_8_9/scripts/verify_extended_results.py --stage
+python3 backtest/deep_otm/verification_8_9/scripts/verify_free_source_search.py
 ```
 
 Both verifiers use only the Python standard library and the committed derived ledgers. To regenerate the original derived analysis, restore the raw contract CSVs using `data/bhairava_contract_manifest.json`, then use an environment with pandas and pyarrow and set `BHAIRAVA_CONTRACT_DIR`:
@@ -105,9 +120,10 @@ For the extended bundle, restore the Manish contracts with `scripts/restore_mani
 BHAIRAVA_CONTRACT_DIRS=/path/to/rissin/contracts:/path/to/manish/contracts python3 backtest/deep_otm/verification_8_9/scripts/analyze_extended_bhairava.py
 CONSTITUENT_DIR=/path/to/40/constituent/CSVs python3 backtest/deep_otm/verification_8_9/scripts/test_constituent_signals.py
 python3 backtest/deep_otm/verification_8_9/scripts/verify_extended_results.py --stage
+python3 backtest/deep_otm/verification_8_9/scripts/verify_free_source_search.py
 ```
 
-The staged evidence is `harness/data/deep_otm_verification_8_9.json` and `harness/data/deep_otm_verification_8_9_extended.json`. Source URLs, remote file metadata, download bytes and compact-file SHA256 hashes are in `source_manifest.json` and `extended_source_manifest.json`.
+The staged evidence is `harness/data/deep_otm_verification_8_9.json`, `harness/data/deep_otm_verification_8_9_extended.json`, and `harness/data/deep_otm_free_source_search.json`. Source URLs, remote file metadata, download bytes and compact-file SHA256 hashes are in `source_manifest.json` and `extended_source_manifest.json`.
 
 ## Required before any strategy pass
 

@@ -120,3 +120,10 @@ Full tables: `backtest/RESULTS.md`. Session evidence: `memory/2026-12-24/expiry-
 - **#9 constituent diagnostic:** unchanged Top-10 engine on raw Close/Volume for four selected Mondays (40 Kaggle files; Yahoo Finance collected third-party data). Source direction/breadth gate passed **2/4 at −1, 1/4 at raw, 1/4 at +1 minute**. `post_surge` and causal exits remain unavailable, so this is not a full backtest or proof.
 - **#8:** focused actual-symbol public search found no complete authorized historical quote source; existing offline cache remains negative but not independently verified. No payment or signup.
 - Evidence: `backtest/deep_otm/verification_8_9/` extended files and `harness/data/deep_otm_verification_8_9_extended.json`; memory: `memory/2026-12-24/deep-otm-extended-verification.md`. Both verifiers pass. Multi-instrument gate **NOT MET**; bot **NOT_READY_NOT_APPROVED**.
+
+## Free public-source search for #8/#9 (2026-12-24)
+
+- #8 remains unverified: authorized ThetaData/P123 coverage for the actual input symbols is still required; the offline cache is partial and Greeks/OI are zero.
+- #9 public raw-tick lead: `vaibhav9401/nifty-raw-ticks-2026-<date>` covers **7/8** previously uncovered dates; 2026-09-28 returned HTTP 403. Bounded time-sorted Range probes were used; no full multi-GB JSONL or raw tick rows were committed.
+- Six exact target metadata records were found. Dataset lot size **65** conflicts with the source engine **75**, so official NSE lot verification is required. Entry probes (2026-10-12 and 2026-11-16) are diagnostics only, not full-trade or 100% WR proof.
+- Evidence: `backtest/deep_otm/verification_8_9/data/free_source_search.json`; verifier `python3 backtest/deep_otm/verification_8_9/scripts/verify_free_source_search.py` → PASS. Multi-instrument gate **NOT MET**; bot **NOT_READY_NOT_APPROVED**.

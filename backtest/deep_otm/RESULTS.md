@@ -102,6 +102,13 @@ Each table uses the original log's `date` field. Max DD and worst trade are reco
 - Tier counts: OTM 2 (ATM ±100) **30**; ATM fallback **3**; near-OTM 1 fallback **4**.
 - Because sessions are selected, fields are inconsistent, exact causal inputs are missing for all sessions, and the bounded candle diagnostic does not reproduce a causal strategy, this is **unverified and rejected as proof** of a high-WR strategy. See `verification_8_9/RESULTS.md`.
 
+## Free public-source search and bounded #9 entry probes (2026-12-24)
+
+- #8 remains not independently verified; authorized ThetaData/P123 coverage for the actual input symbols is still required.
+- #9 public raw-tick datasets cover **7 of the 8** previously uncovered sessions; 2026-09-28 was inaccessible (HTTP 403). Bounded time-sorted Range probes were used, with no full multi-GB download or raw tick rows committed.
+- Six exact target metadata records were recorded. Dataset lot size 65 conflicts with the source engine lot 75 and requires official NSE verification. Entry probes on 2026-10-12 and 2026-11-16 are diagnostics only, not full-trade validation or proof of 100% WR.
+- Evidence: `verification_8_9/data/free_source_search.json`, `verification_8_9/results/free_source_search_summary.json`, and `harness/data/deep_otm_free_source_search.json`. Verifier: `python3 backtest/deep_otm/verification_8_9/scripts/verify_free_source_search.py` → PASS.
+
 ## Screened sources without a verified deep-OTM buying result
 
 | Source | Status | Reason |
@@ -159,4 +166,4 @@ Unchanged source rules were run through a local Kaggle adapter on **62 regular s
 
 ## Final research decision
 
-No candidate in this screen passes the deep-OTM high-WR evidence gate or the multi-instrument/bot-ready gate. #6 is negative in its bounded genuine chunk; #7 is positive only in a coverage/timestamp-limited Q4 diagnostic; #10 and #11 remain coverage-limited and are not deep OTM; #8 and #9 remain data-blocked. The correct next step is to obtain genuine full-period NSE deep-OTM option-chain data and complete the missing next-weekly/constituent inputs, then run causal, costed, fail-closed tests on at least two (preferably four) instruments with out-of-sample validation. Until then: **research only; bot `NOT_READY_NOT_APPROVED`; no live trading approved**.
+No candidate in this screen passes the deep-OTM high-WR evidence gate or the multi-instrument/bot-ready gate. #6 is negative in its bounded genuine chunk; #7 is positive only in a coverage/timestamp-limited Q4 diagnostic; #10 and #11 remain coverage-limited and are not deep OTM; #8 remains data-blocked and #9 has only a free-source lead plus bounded entry diagnostics; neither is validated. The correct next step is to obtain genuine full-period NSE deep-OTM option-chain data and complete the missing next-weekly/constituent inputs, then run causal, costed, fail-closed tests on at least two (preferably four) instruments with out-of-sample validation. Until then: **research only; bot `NOT_READY_NOT_APPROVED`; no live trading approved**.

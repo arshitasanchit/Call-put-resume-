@@ -1,11 +1,11 @@
 {
-  "last_exp": "deep-otm-extended-verification-8-9",
-  "next_exp": "authorized-genuine-data-second-instrument-and-causal-bhairava-validation",
+  "last_exp": "free-source-search-and-bounded-entry-probes-8-9",
+  "next_exp": "bounded-free-source-full-replay-and-authorized-p123-coverage",
   "last_round_commit": "b0d671bef07ce699085a007d0c1d4abc945db2af",
   "last_round_branch": "vibe/rulebook-72a178",
-  "next_action": "Extended #9 bounded diagnostics are delivered: 29/37 exact option contracts covered through 2026-09-21, 8 uncovered; unchanged Top-10 pre-entry constituent diagnostic run on four selected Mondays. #8 focused actual-symbol public search found no complete authorized historical quote source. Next: authorized ThetaData/P123 coverage for #8; complete exact-expiry chains, causal post_surge/signal/exit/ratchet rules, all-session and non-traded constituent coverage for #9; then a second genuinely different instrument. No payment, deployment or live trading. Bot remains NOT_READY_NOT_APPROVED.",
-  "pending_user": "Provide authorized ThetaData/P123 coverage for the actual p123 input symbols, or authorized Bhairava raw Top-10 constituent data plus complete exact-expiry chains and causal signal/exit specification. A second genuinely different instrument is also required. Do not purchase data or act on the promotional ad without explicit approval.",
-  "data_status": "Original and extended #8/#9 bounded evidence is delivered in PR #1. #8 remains not independently verified; #9 extended option coverage is 29/37 with 8 uncovered and a four-session constituent pre-entry warning, but the 100% WR claim remains unverified/rejected as proof. Raw remote archives and raw 1-minute CSVs remain external; multi-instrument gate NOT MET; bot NOT_READY_NOT_APPROVED.",
+  "next_action": "Free-source search is complete: public vaibhav9401 raw-tick datasets cover 7 of the 8 uncovered #9 dates (2026-09-28 was HTTP 403), and two bounded entry-minute probes were completed without full-file downloads. These are data-access leads and diagnostics only, not full-trade or 100% WR proof. Next: approve bounded range-based restore or provide authorized complete exact-expiry chains and all-session Top-10 constituents for #9; verify official NSE lot size (dataset metadata 65 versus source engine 75), causal post_surge/signal/exit/ratchet rules, fills and costs. #8 still requires authorized ThetaData/P123 actual-symbol coverage. Then validate a second genuinely different instrument (preferably four total) with OOS evidence. No payment, deployment or live trading. Bot remains NOT_READY_NOT_APPROVED.",
+  "pending_user": "For full #9 replay, approve bounded range-based restore from the public raw-tick source or provide authorized complete exact-expiry chains and all-session Top-10 constituent data. #8 requires authorized ThetaData/P123 coverage for the actual input symbols. Do not purchase data or act on the promotional ad without explicit approval.",
+  "data_status": "Original, extended and free-source #8/#9 evidence is delivered in PR #1. #8 remains not independently verified. #9 extended option coverage is 29/37 with 8 uncovered; public raw-tick leads cover 7 of those 8 dates, but full replay, official lot/fill/cost and causal signal validation remain incomplete. Entry probes do not prove 100% WR. Raw remote archives and raw 1-minute CSVs remain external; multi-instrument gate NOT MET; bot NOT_READY_NOT_APPROVED.",
   "bot_status": "NOT_READY_NOT_APPROVED",
   "multi_instrument_gate": "minimum_2_preferably_4_consistent_results_required; candidates_1_to_11_not_met",
   "rulebook": "AGENTS.md",
@@ -15,7 +15,7 @@
   "last_round_commit_pr17": "391e047506d64092db29b8e84cb7009f8b9beeeb",
   "small_capital_rule": "integer_lots_only; fractional_lots_not_assumed; capital_below_one_lot_plus_margin_and_costs_is_paper_trading_only",
   "leverage_concept_rule": "high_notional_low_premium_research_hypothesis_first; not_a_profit_guarantee; live_trading_not_approved",
-  "deep_otm_research": "research_screen_complete_no_verified_high_wr_deep_otm_buying_candidate; candidates_6_to_11_registered; candidate_6_bounded_chunk_negative; candidates_7_10_11_initial_q4_diagnostics_complete; hf_multi_expiry_q4_bundle_delivered; bounded_verification_8_9_bundle_ready; p123_not_independently_verified; bhairava_100_percent_wr_claim_unverified_rejected_as_proof; multi_instrument_gate_not_met",
+  "deep_otm_research": "research_screen_complete_no_verified_high_wr_deep_otm_buying_candidate; candidates_6_to_11_registered; candidate_6_bounded_chunk_negative; candidates_7_10_11_initial_q4_diagnostics_complete; hf_multi_expiry_q4_bundle_delivered; bounded_verification_8_9_bundle_ready; p123_not_independently_verified; bhairava_100_percent_wr_claim_unverified_rejected_as_proof; multi_instrument_gate_not_met; free_source_search_complete_with_bounded_entry_probes_not_full_validation",
   "candidate_6_genuine_chunk": {
     "status": "bounded_genuine_data_chunk_complete_negative_not_full_validation",
     "bundle": "backtest/deep_otm/kaggle_nifty_genuine_chunk/",
@@ -146,7 +146,7 @@
     "delivery_pr": "https://github.com/arshitasanchit/Call-put-resume-/pull/1"
   },
   "candidate_8_9_verification": {
-    "status": "extended_bounded_real_data_diagnostics_complete_not_full_validation",
+    "status": "extended_bounded_diagnostics_and_free_source_search_complete_not_full_validation",
     "bundle": "backtest/deep_otm/verification_8_9/",
     "staged_evidence": "harness/data/deep_otm_verification_8_9.json",
     "p123": {
@@ -162,7 +162,7 @@
       "public_search": "backtest/deep_otm/verification_8_9/data/p123_public_data_search.json"
     },
     "bhairava": {
-      "status": "unverified_rejected_as_proof_extended_bounded_diagnostic",
+      "status": "unverified_rejected_as_proof_extended_diagnostics_and_free_source_entry_probes",
       "covered_contracts": 29,
       "bars_per_contract": [
         375,
@@ -174,7 +174,7 @@
       "entry_close_exact": "7/29",
       "causal_peak_then_exit": "22/29",
       "fixed_15m_replay": "diagnostic_only_not_validation; extended wins 28/29, 29/29, 29/29 before costs at -1/raw/+1",
-      "next_input": "complete exact-expiry chains for the 8 uncovered claims; all-session raw Top-10 constituents; causal post_surge/signal/exit/ratchet specification and fill/cost evidence",
+      "next_input": "For the 8 uncovered claims, use approved bounded range restore from the public raw-tick source or authorized complete exact-expiry chains; obtain all-session raw Top-10 constituents and causal post_surge/signal/exit/ratchet specification, official NSE lot verification, and fill/cost evidence.",
       "uncovered_dates": [
         "2026-09-28",
         "2026-10-05",
@@ -215,6 +215,46 @@
     "bot_status": "NOT_READY_NOT_APPROVED",
     "delivery_commit": "b0d671bef07ce699085a007d0c1d4abc945db2af",
     "delivery_pr": "https://github.com/arshitasanchit/Call-put-resume-/pull/1",
-    "staged_evidence_extended": "harness/data/deep_otm_verification_8_9_extended.json"
+    "staged_evidence_extended": "harness/data/deep_otm_verification_8_9_extended.json",
+    "free_source_search": {
+      "status": "free_source_leads_and_bounded_entry_probes_complete_not_full_validation",
+      "evidence": "backtest/deep_otm/verification_8_9/data/free_source_search.json",
+      "summary": "backtest/deep_otm/verification_8_9/results/free_source_search_summary.json",
+      "raw_tick_dataset_dates_found": [
+        "2026-10-05",
+        "2026-10-12",
+        "2026-10-19",
+        "2026-10-26",
+        "2026-11-02",
+        "2026-11-09",
+        "2026-11-16"
+      ],
+      "raw_tick_dataset_not_accessible": [
+        "2026-09-28"
+      ],
+      "target_metadata_contracts": 6,
+      "entry_probes": [
+        {
+          "date": "2026-10-12",
+          "instrument_token": 11421442,
+          "selected_entry_minute_rows": 90,
+          "ledger_start_exact_matches": 3,
+          "ledger_peak_exact_matches": 1,
+          "ledger_exit_exact_matches": 0
+        },
+        {
+          "date": "2026-11-16",
+          "instrument_token": 11621122,
+          "selected_entry_minute_rows": 87,
+          "ledger_start_exact_matches": 4,
+          "ledger_peak_exact_matches": 0,
+          "ledger_exit_exact_matches": 0
+        }
+      ],
+      "official_lot_verification": "REQUIRED — dataset metadata lot_size 65 versus source engine LOT_SIZE 75",
+      "full_exact_contract_replay_completed": false,
+      "causal_signal_exit_fill_cost_validation": "NOT_PASS"
+    },
+    "staged_evidence_free_source": "harness/data/deep_otm_free_source_search.json"
   }
 }

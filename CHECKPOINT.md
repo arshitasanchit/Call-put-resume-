@@ -197,6 +197,17 @@ Scope: `arshitasanchit/Call-put-resume-`. Bot-1 ki purani detailed history puran
 - Substantive delivery commit: `b0d671bef07ce699085a007d0c1d4abc945db2af`; exact resume metadata update follows.
 - **Decision:** #8/#9 proof/approval gates ab bhi **NOT PASS**. #9 100% WR claim unverified/rejected as proof; multi-instrument gate **NOT MET**; bot **NOT_READY_NOT_APPROVED**.
 
+## 2026-12-24 — Free public-source search for #8/#9
+
+- Deep free web/YouTube search completed for missing #8/#9 data. No relevant Bhairava strategy video/channel was found; generic call/put videos were educational only. No payment, signup, access-control bypass, full multi-GB download or live action was performed.
+- Public Kaggle `vaibhav9401/nifty-raw-ticks-2026-<date>` full-mode NIFTY options tick JSONL was found for **7 of the 8 uncovered #9 dates**: 2026-10-05, 2026-10-12, 2026-10-19, 2026-10-26, 2026-11-02, 2026-11-09, 2026-11-16. `2026-09-28` returned HTTP 403 and was not bypassed. Files are about 2.9–3.1 GB each; time-sorted HTTP Range requests support bounded reads, and no full JSONL was downloaded or committed.
+- Six exact target instrument metadata records were verified, including tokens/symbols and metadata SHA256 values. Dataset metadata says **lot_size 65**, while the Bhairava engine uses **LOT_SIZE 75**; official NSE lot verification remains mandatory. Feed provenance is not documented, so this is third-party tick data, not official NSE fill evidence.
+- Bounded entry probes: 2026-10-12 target token 11421442 — 41 range requests / 23,592,960 bytes / 90 entry-minute rows; ledger start matches 3, peak 1, exit 0. 2026-11-16 target token 11621122 — 41 / 23,592,960 / 87 rows; start 4, peak 0, exit 0. These are entry-minute diagnostics only, not full-trade validation or proof of 100% WR.
+- Other leads did not close the gap: Pawan snapshots lack the exact 2026-11-16 target contract; the mvignesh stock mirror ends before the missing Sep–Nov sessions; Stocks Rin has subscription/payment signals; MaticAlgos is private; OpenChart API/expired-contract coverage is unverified.
+- Compact evidence: `backtest/deep_otm/verification_8_9/data/free_source_search.json`, summary `results/free_source_search_summary.json`, staged `harness/data/deep_otm_free_source_search.json`, memory `memory/2026-12-24/free-source-search-8-9.md`.
+- Verification: `python3 backtest/deep_otm/verification_8_9/scripts/verify_free_source_search.py`, original `verify_results.py --stage`, extended `verify_extended_results.py --stage`, and `backtest/deep_otm/recompute_metrics.py` → **all PASS**.
+- **Decision:** #9 100% WR remains unverified/rejected as proof; #8 remains unverified; multi-instrument gate **NOT MET**; bot **NOT_READY_NOT_APPROVED**.
+
 ## Resume point
 
 Authoritative exact next step: `STATE.json` → `next_action`. Detailed session logs: `memory/2026-12-24/`.
