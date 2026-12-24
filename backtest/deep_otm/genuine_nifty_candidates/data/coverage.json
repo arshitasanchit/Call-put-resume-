@@ -1,0 +1,1100 @@
+{
+  "regular_sessions": 62,
+  "excluded_sessions": [
+    {
+      "date": "2021-11-04",
+      "file": "nifty_options_04_11_2021.csv",
+      "rows": 5104,
+      "symbols": 120,
+      "prefixes": [
+        "11NOV21"
+      ],
+      "start": "2021-11-04T18:15:00",
+      "end": "2021-11-04T19:15:00",
+      "oi_nonzero": 5088,
+      "oi_zero": 16,
+      "unmatched_symbols": 0,
+      "included": false,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": "non-standard Muhurat session"
+    }
+  ],
+  "files": [
+    {
+      "date": "2021-10-01",
+      "file": "nifty_options_01_10_2021.csv",
+      "rows": 31152,
+      "symbols": 142,
+      "prefixes": [
+        "07OCT21"
+      ],
+      "start": "2021-10-01T09:15:00",
+      "end": "2021-10-01T15:30:00",
+      "oi_nonzero": 31122,
+      "oi_zero": 30,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-11-01",
+      "file": "nifty_options_01_11_2021.csv",
+      "rows": 32400,
+      "symbols": 142,
+      "prefixes": [
+        "03NOV21"
+      ],
+      "start": "2021-11-01T09:15:00",
+      "end": "2021-11-01T15:30:00",
+      "oi_nonzero": 32392,
+      "oi_zero": 8,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-12-01",
+      "file": "nifty_options_01_12_2021.csv",
+      "rows": 32150,
+      "symbols": 153,
+      "prefixes": [
+        "02DEC21"
+      ],
+      "start": "2021-12-01T09:15:00",
+      "end": "2021-12-01T15:30:00",
+      "oi_nonzero": 32141,
+      "oi_zero": 9,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-11-02",
+      "file": "nifty_options_02_11_2021.csv",
+      "rows": 30306,
+      "symbols": 145,
+      "prefixes": [
+        "03NOV21"
+      ],
+      "start": "2021-11-02T09:15:00",
+      "end": "2021-11-02T15:30:00",
+      "oi_nonzero": 30290,
+      "oi_zero": 16,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-12-02",
+      "file": "nifty_options_02_12_2021.csv",
+      "rows": 30973,
+      "symbols": 150,
+      "prefixes": [
+        "02DEC21"
+      ],
+      "start": "2021-12-02T09:15:00",
+      "end": "2021-12-02T15:30:00",
+      "oi_nonzero": 30961,
+      "oi_zero": 12,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-11-03",
+      "file": "nifty_options_03_11_2021.csv",
+      "rows": 29244,
+      "symbols": 146,
+      "prefixes": [
+        "03NOV21"
+      ],
+      "start": "2021-11-03T09:15:00",
+      "end": "2021-11-03T15:30:00",
+      "oi_nonzero": 29234,
+      "oi_zero": 10,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-12-03",
+      "file": "nifty_options_03_12_2021.csv",
+      "rows": 33880,
+      "symbols": 160,
+      "prefixes": [
+        "09DEC21"
+      ],
+      "start": "2021-12-03T09:15:00",
+      "end": "2021-12-03T15:30:00",
+      "oi_nonzero": 33860,
+      "oi_zero": 20,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-10-04",
+      "file": "nifty_options_04_10_2021.csv",
+      "rows": 29571,
+      "symbols": 146,
+      "prefixes": [
+        "07OCT21"
+      ],
+      "start": "2021-10-04T09:15:00",
+      "end": "2021-10-04T15:30:00",
+      "oi_nonzero": 29546,
+      "oi_zero": 25,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-11-04",
+      "file": "nifty_options_04_11_2021.csv",
+      "rows": 5104,
+      "symbols": 120,
+      "prefixes": [
+        "11NOV21"
+      ],
+      "start": "2021-11-04T18:15:00",
+      "end": "2021-11-04T19:15:00",
+      "oi_nonzero": 5088,
+      "oi_zero": 16,
+      "unmatched_symbols": 0,
+      "included": false,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": "non-standard Muhurat session"
+    },
+    {
+      "date": "2021-10-05",
+      "file": "nifty_options_05_10_2021.csv",
+      "rows": 27596,
+      "symbols": 143,
+      "prefixes": [
+        "07OCT21"
+      ],
+      "start": "2021-10-05T09:15:00",
+      "end": "2021-10-05T15:30:00",
+      "oi_nonzero": 27581,
+      "oi_zero": 15,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-10-06",
+      "file": "nifty_options_06_10_2021.csv",
+      "rows": 29889,
+      "symbols": 148,
+      "prefixes": [
+        "07OCT21"
+      ],
+      "start": "2021-10-06T09:15:00",
+      "end": "2021-10-06T15:30:00",
+      "oi_nonzero": 29881,
+      "oi_zero": 8,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-12-06",
+      "file": "nifty_options_06_12_2021.csv",
+      "rows": 33567,
+      "symbols": 160,
+      "prefixes": [
+        "09DEC21"
+      ],
+      "start": "2021-12-06T09:15:00",
+      "end": "2021-12-06T15:30:00",
+      "oi_nonzero": 33554,
+      "oi_zero": 13,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-10-07",
+      "file": "nifty_options_07_10_2021.csv",
+      "rows": 26744,
+      "symbols": 152,
+      "prefixes": [
+        "07OCT21"
+      ],
+      "start": "2021-10-07T09:15:00",
+      "end": "2021-10-07T15:30:00",
+      "oi_nonzero": 26732,
+      "oi_zero": 12,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-12-07",
+      "file": "nifty_options_07_12_2021.csv",
+      "rows": 32987,
+      "symbols": 144,
+      "prefixes": [
+        "09DEC21"
+      ],
+      "start": "2021-12-07T09:15:00",
+      "end": "2021-12-07T15:30:00",
+      "oi_nonzero": 32977,
+      "oi_zero": 10,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-10-08",
+      "file": "nifty_options_08_10_2021.csv",
+      "rows": 28552,
+      "symbols": 143,
+      "prefixes": [
+        "14OCT21"
+      ],
+      "start": "2021-10-08T09:15:00",
+      "end": "2021-10-08T15:30:00",
+      "oi_nonzero": 28516,
+      "oi_zero": 36,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-11-08",
+      "file": "nifty_options_08_11_2021.csv",
+      "rows": 30217,
+      "symbols": 142,
+      "prefixes": [
+        "11NOV21"
+      ],
+      "start": "2021-11-08T09:15:00",
+      "end": "2021-11-08T15:30:00",
+      "oi_nonzero": 30202,
+      "oi_zero": 15,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-12-08",
+      "file": "nifty_options_08_12_2021.csv",
+      "rows": 31722,
+      "symbols": 144,
+      "prefixes": [
+        "09DEC21"
+      ],
+      "start": "2021-12-08T09:15:00",
+      "end": "2021-12-08T15:30:00",
+      "oi_nonzero": 31710,
+      "oi_zero": 12,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-11-09",
+      "file": "nifty_options_09_11_2021.csv",
+      "rows": 27735,
+      "symbols": 134,
+      "prefixes": [
+        "11NOV21"
+      ],
+      "start": "2021-11-09T09:15:00",
+      "end": "2021-11-09T15:30:00",
+      "oi_nonzero": 27719,
+      "oi_zero": 16,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-12-09",
+      "file": "nifty_options_09_12_2021.csv",
+      "rows": 29822,
+      "symbols": 153,
+      "prefixes": [
+        "09DEC21"
+      ],
+      "start": "2021-12-09T09:15:00",
+      "end": "2021-12-09T15:30:00",
+      "oi_nonzero": 29814,
+      "oi_zero": 8,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-11-10",
+      "file": "nifty_options_10_11_2021.csv",
+      "rows": 27500,
+      "symbols": 146,
+      "prefixes": [
+        "11NOV21"
+      ],
+      "start": "2021-11-10T09:15:00",
+      "end": "2021-11-10T15:30:00",
+      "oi_nonzero": 27488,
+      "oi_zero": 12,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-12-10",
+      "file": "nifty_options_10_12_2021.csv",
+      "rows": 31354,
+      "symbols": 160,
+      "prefixes": [
+        "16DEC21"
+      ],
+      "start": "2021-12-10T09:15:00",
+      "end": "2021-12-10T15:30:00",
+      "oi_nonzero": 31335,
+      "oi_zero": 19,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-10-11",
+      "file": "nifty_options_11_10_2021.csv",
+      "rows": 27710,
+      "symbols": 150,
+      "prefixes": [
+        "14OCT21"
+      ],
+      "start": "2021-10-11T09:15:00",
+      "end": "2021-10-11T15:30:00",
+      "oi_nonzero": 27695,
+      "oi_zero": 15,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-11-11",
+      "file": "nifty_options_11_11_2021.csv",
+      "rows": 27609,
+      "symbols": 137,
+      "prefixes": [
+        "11NOV21"
+      ],
+      "start": "2021-11-11T09:15:00",
+      "end": "2021-11-11T15:30:00",
+      "oi_nonzero": 27598,
+      "oi_zero": 11,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-10-12",
+      "file": "nifty_options_12_10_2021.csv",
+      "rows": 27592,
+      "symbols": 147,
+      "prefixes": [
+        "14OCT21"
+      ],
+      "start": "2021-10-12T09:15:00",
+      "end": "2021-10-12T15:30:00",
+      "oi_nonzero": 27578,
+      "oi_zero": 14,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-11-12",
+      "file": "nifty_options_12_11_2021.csv",
+      "rows": 28799,
+      "symbols": 139,
+      "prefixes": [
+        "18NOV21"
+      ],
+      "start": "2021-11-12T09:15:00",
+      "end": "2021-11-12T15:30:00",
+      "oi_nonzero": 28780,
+      "oi_zero": 19,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-10-13",
+      "file": "nifty_options_13_10_2021.csv",
+      "rows": 28841,
+      "symbols": 147,
+      "prefixes": [
+        "14OCT21"
+      ],
+      "start": "2021-10-13T09:15:00",
+      "end": "2021-10-13T15:30:00",
+      "oi_nonzero": 28825,
+      "oi_zero": 16,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-12-13",
+      "file": "nifty_options_13_12_2021.csv",
+      "rows": 32491,
+      "symbols": 154,
+      "prefixes": [
+        "16DEC21"
+      ],
+      "start": "2021-12-13T09:15:00",
+      "end": "2021-12-13T15:30:00",
+      "oi_nonzero": 32478,
+      "oi_zero": 13,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-10-14",
+      "file": "nifty_options_14_10_2021.csv",
+      "rows": 29096,
+      "symbols": 154,
+      "prefixes": [
+        "14OCT21"
+      ],
+      "start": "2021-10-14T09:15:00",
+      "end": "2021-10-14T15:30:00",
+      "oi_nonzero": 29081,
+      "oi_zero": 15,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-12-14",
+      "file": "nifty_options_14_12_2021.csv",
+      "rows": 31476,
+      "symbols": 152,
+      "prefixes": [
+        "16DEC21"
+      ],
+      "start": "2021-12-14T09:15:00",
+      "end": "2021-12-14T15:30:00",
+      "oi_nonzero": 31464,
+      "oi_zero": 12,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-11-15",
+      "file": "nifty_options_15_11_2021.csv",
+      "rows": 28049,
+      "symbols": 139,
+      "prefixes": [
+        "18NOV21"
+      ],
+      "start": "2021-11-15T09:15:00",
+      "end": "2021-11-15T15:30:00",
+      "oi_nonzero": 28037,
+      "oi_zero": 12,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-12-15",
+      "file": "nifty_options_15_12_2021.csv",
+      "rows": 31483,
+      "symbols": 152,
+      "prefixes": [
+        "16DEC21"
+      ],
+      "start": "2021-12-15T09:15:00",
+      "end": "2021-12-15T15:30:00",
+      "oi_nonzero": 31474,
+      "oi_zero": 9,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-11-16",
+      "file": "nifty_options_16_11_2021.csv",
+      "rows": 27596,
+      "symbols": 134,
+      "prefixes": [
+        "18NOV21"
+      ],
+      "start": "2021-11-16T09:15:00",
+      "end": "2021-11-16T15:30:00",
+      "oi_nonzero": 27576,
+      "oi_zero": 20,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-12-16",
+      "file": "nifty_options_16_12_2021.csv",
+      "rows": 30395,
+      "symbols": 148,
+      "prefixes": [
+        "16DEC21"
+      ],
+      "start": "2021-12-16T09:15:00",
+      "end": "2021-12-16T15:30:00",
+      "oi_nonzero": 30394,
+      "oi_zero": 1,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-11-17",
+      "file": "nifty_options_17_11_2021.csv",
+      "rows": 27439,
+      "symbols": 135,
+      "prefixes": [
+        "18NOV21"
+      ],
+      "start": "2021-11-17T09:15:00",
+      "end": "2021-11-17T15:30:00",
+      "oi_nonzero": 27425,
+      "oi_zero": 14,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-12-17",
+      "file": "nifty_options_17_12_2021.csv",
+      "rows": 34069,
+      "symbols": 151,
+      "prefixes": [
+        "23DEC21"
+      ],
+      "start": "2021-12-17T09:15:00",
+      "end": "2021-12-17T15:30:00",
+      "oi_nonzero": 34055,
+      "oi_zero": 14,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-10-18",
+      "file": "nifty_options_18_10_2021.csv",
+      "rows": 29543,
+      "symbols": 146,
+      "prefixes": [
+        "21OCT21"
+      ],
+      "start": "2021-10-18T09:15:00",
+      "end": "2021-10-18T15:30:00",
+      "oi_nonzero": 29513,
+      "oi_zero": 30,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-11-18",
+      "file": "nifty_options_18_11_2021.csv",
+      "rows": 28334,
+      "symbols": 139,
+      "prefixes": [
+        "18NOV21"
+      ],
+      "start": "2021-11-18T09:15:00",
+      "end": "2021-11-18T15:30:00",
+      "oi_nonzero": 28324,
+      "oi_zero": 10,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-10-19",
+      "file": "nifty_options_19_10_2021.csv",
+      "rows": 30700,
+      "symbols": 154,
+      "prefixes": [
+        "21OCT21"
+      ],
+      "start": "2021-10-19T09:15:00",
+      "end": "2021-10-19T15:30:00",
+      "oi_nonzero": 30674,
+      "oi_zero": 26,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-10-20",
+      "file": "nifty_options_20_10_2021.csv",
+      "rows": 30614,
+      "symbols": 154,
+      "prefixes": [
+        "21OCT21"
+      ],
+      "start": "2021-10-20T09:15:00",
+      "end": "2021-10-20T15:30:00",
+      "oi_nonzero": 30598,
+      "oi_zero": 16,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-12-20",
+      "file": "nifty_options_20_12_2021.csv",
+      "rows": 36986,
+      "symbols": 157,
+      "prefixes": [
+        "23DEC21"
+      ],
+      "start": "2021-12-20T09:15:00",
+      "end": "2021-12-20T15:30:00",
+      "oi_nonzero": 36981,
+      "oi_zero": 5,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-10-21",
+      "file": "nifty_options_21_10_2021.csv",
+      "rows": 29763,
+      "symbols": 165,
+      "prefixes": [
+        "21OCT21"
+      ],
+      "start": "2021-10-21T09:15:00",
+      "end": "2021-10-21T15:30:00",
+      "oi_nonzero": 29741,
+      "oi_zero": 22,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-12-21",
+      "file": "nifty_options_21_12_2021.csv",
+      "rows": 34779,
+      "symbols": 152,
+      "prefixes": [
+        "23DEC21"
+      ],
+      "start": "2021-12-21T09:15:00",
+      "end": "2021-12-21T15:30:00",
+      "oi_nonzero": 34762,
+      "oi_zero": 17,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-10-22",
+      "file": "nifty_options_22_10_2021.csv",
+      "rows": 35897,
+      "symbols": 181,
+      "prefixes": [
+        "28OCT21"
+      ],
+      "start": "2021-10-22T09:15:00",
+      "end": "2021-10-22T15:30:00",
+      "oi_nonzero": 35876,
+      "oi_zero": 21,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-11-22",
+      "file": "nifty_options_22_11_2021.csv",
+      "rows": 38526,
+      "symbols": 182,
+      "prefixes": [
+        "25NOV21"
+      ],
+      "start": "2021-11-22T09:15:00",
+      "end": "2021-11-22T15:30:00",
+      "oi_nonzero": 38507,
+      "oi_zero": 19,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-12-22",
+      "file": "nifty_options_22_12_2021.csv",
+      "rows": 31716,
+      "symbols": 153,
+      "prefixes": [
+        "23DEC21"
+      ],
+      "start": "2021-12-22T09:15:00",
+      "end": "2021-12-22T15:30:00",
+      "oi_nonzero": 31711,
+      "oi_zero": 5,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-11-23",
+      "file": "nifty_options_23_11_2021.csv",
+      "rows": 37775,
+      "symbols": 180,
+      "prefixes": [
+        "25NOV21"
+      ],
+      "start": "2021-11-23T09:15:00",
+      "end": "2021-11-23T15:30:00",
+      "oi_nonzero": 37761,
+      "oi_zero": 14,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-12-23",
+      "file": "nifty_options_23_12_2021.csv",
+      "rows": 30760,
+      "symbols": 148,
+      "prefixes": [
+        "23DEC21"
+      ],
+      "start": "2021-12-23T09:15:00",
+      "end": "2021-12-23T15:30:00",
+      "oi_nonzero": 30754,
+      "oi_zero": 6,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-11-24",
+      "file": "nifty_options_24_11_2021.csv",
+      "rows": 32989,
+      "symbols": 171,
+      "prefixes": [
+        "25NOV21"
+      ],
+      "start": "2021-11-24T09:15:00",
+      "end": "2021-11-24T15:30:00",
+      "oi_nonzero": 32971,
+      "oi_zero": 18,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-12-24",
+      "file": "nifty_options_24_12_2021.csv",
+      "rows": 38681,
+      "symbols": 214,
+      "prefixes": [
+        "30DEC21"
+      ],
+      "start": "2021-12-24T09:15:00",
+      "end": "2021-12-24T15:30:00",
+      "oi_nonzero": 38657,
+      "oi_zero": 24,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-10-25",
+      "file": "nifty_options_25_10_2021.csv",
+      "rows": 35983,
+      "symbols": 180,
+      "prefixes": [
+        "28OCT21"
+      ],
+      "start": "2021-10-25T09:15:00",
+      "end": "2021-10-25T15:30:00",
+      "oi_nonzero": 35972,
+      "oi_zero": 11,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-11-25",
+      "file": "nifty_options_25_11_2021.csv",
+      "rows": 33092,
+      "symbols": 179,
+      "prefixes": [
+        "25NOV21"
+      ],
+      "start": "2021-11-25T09:15:00",
+      "end": "2021-11-25T15:30:00",
+      "oi_nonzero": 33078,
+      "oi_zero": 14,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-10-26",
+      "file": "nifty_options_26_10_2021.csv",
+      "rows": 34026,
+      "symbols": 188,
+      "prefixes": [
+        "28OCT21"
+      ],
+      "start": "2021-10-26T09:15:00",
+      "end": "2021-10-26T15:30:00",
+      "oi_nonzero": 34009,
+      "oi_zero": 17,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-11-26",
+      "file": "nifty_options_26_11_2021.csv",
+      "rows": 32774,
+      "symbols": 158,
+      "prefixes": [
+        "02DEC21"
+      ],
+      "start": "2021-11-26T09:15:00",
+      "end": "2021-11-26T15:30:00",
+      "oi_nonzero": 32750,
+      "oi_zero": 24,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-10-27",
+      "file": "nifty_options_27_10_2021.csv",
+      "rows": 32564,
+      "symbols": 197,
+      "prefixes": [
+        "28OCT21"
+      ],
+      "start": "2021-10-27T09:15:00",
+      "end": "2021-10-27T15:30:00",
+      "oi_nonzero": 32551,
+      "oi_zero": 13,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-12-27",
+      "file": "nifty_options_27_12_2021.csv",
+      "rows": 36449,
+      "symbols": 214,
+      "prefixes": [
+        "30DEC21"
+      ],
+      "start": "2021-12-27T09:15:00",
+      "end": "2021-12-27T15:30:00",
+      "oi_nonzero": 36431,
+      "oi_zero": 18,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-10-28",
+      "file": "nifty_options_28_10_2021.csv",
+      "rows": 36021,
+      "symbols": 200,
+      "prefixes": [
+        "28OCT21"
+      ],
+      "start": "2021-10-28T09:15:00",
+      "end": "2021-10-28T15:30:00",
+      "oi_nonzero": 36006,
+      "oi_zero": 15,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-12-28",
+      "file": "nifty_options_28_12_2021.csv",
+      "rows": 35720,
+      "symbols": 210,
+      "prefixes": [
+        "30DEC21"
+      ],
+      "start": "2021-12-28T09:15:00",
+      "end": "2021-12-28T15:30:00",
+      "oi_nonzero": 35602,
+      "oi_zero": 118,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-10-29",
+      "file": "nifty_options_29_10_2021.csv",
+      "rows": 34806,
+      "symbols": 149,
+      "prefixes": [
+        "03NOV21"
+      ],
+      "start": "2021-10-29T09:15:00",
+      "end": "2021-10-29T15:30:00",
+      "oi_nonzero": 34790,
+      "oi_zero": 16,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-11-29",
+      "file": "nifty_options_29_11_2021.csv",
+      "rows": 35302,
+      "symbols": 163,
+      "prefixes": [
+        "02DEC21"
+      ],
+      "start": "2021-11-29T09:15:00",
+      "end": "2021-11-29T15:30:00",
+      "oi_nonzero": 35276,
+      "oi_zero": 26,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-12-29",
+      "file": "nifty_options_29_12_2021.csv",
+      "rows": 34367,
+      "symbols": 218,
+      "prefixes": [
+        "30DEC21"
+      ],
+      "start": "2021-12-29T09:15:00",
+      "end": "2021-12-29T15:30:00",
+      "oi_nonzero": 34359,
+      "oi_zero": 8,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-11-30",
+      "file": "nifty_options_30_11_2021.csv",
+      "rows": 34180,
+      "symbols": 155,
+      "prefixes": [
+        "02DEC21"
+      ],
+      "start": "2021-11-30T09:15:00",
+      "end": "2021-11-30T15:30:00",
+      "oi_nonzero": 34166,
+      "oi_zero": 14,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-12-30",
+      "file": "nifty_options_30_12_2021.csv",
+      "rows": 33513,
+      "symbols": 221,
+      "prefixes": [
+        "30DEC21"
+      ],
+      "start": "2021-12-30T09:15:00",
+      "end": "2021-12-30T15:30:00",
+      "oi_nonzero": 33500,
+      "oi_zero": 13,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    },
+    {
+      "date": "2021-12-31",
+      "file": "nifty_options_31_12_2021.csv",
+      "rows": 31894,
+      "symbols": 155,
+      "prefixes": [
+        "06JAN22"
+      ],
+      "start": "2021-12-31T09:15:00",
+      "end": "2021-12-31T15:30:00",
+      "oi_nonzero": 31877,
+      "oi_zero": 17,
+      "unmatched_symbols": 0,
+      "included": true,
+      "next_weekly_chain_available": false,
+      "exclusion_reason": null
+    }
+  ],
+  "notes": [
+    "Each Kaggle daily option file contains one expiry prefix; next-weekly chains are not available.",
+    "2021-11-04 is a partial Muhurat session and is excluded fail-closed.",
+    "Raw CSVs are restored from data/input_manifest.json and are not committed."
+  ]
+}

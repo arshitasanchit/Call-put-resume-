@@ -130,6 +130,29 @@ Unchanged source at commit `f604428801c86eeb5807e729c1ed82e035f24f4a`, local dat
 - Evidence: `backtest/deep_otm/kaggle_nifty_genuine_chunk/` and `harness/data/deep_otm_kaggle_nifty_chunk.json`. Standalone verifier: `python3 backtest/deep_otm/kaggle_nifty_genuine_chunk/verify_results.py`.
 - Limitation: bounded single-underlying chunk only; not full-period, multi-instrument, OOS, or live-trading proof.
 
+## #7/#10/#11 bounded genuine NIFTY Q4 chunk (2026-12-24)
+
+Unchanged source rules were run through a local Kaggle adapter on **62 regular sessions from 2021-10-01 through 2021-12-30**, with September futures warmup. Raw CSVs are not committed; targeted URL/byte/SHA256 manifests are included. Full details and all trade logs are in `backtest/deep_otm/genuine_nifty_candidates/`.
+
+| Candidate | Variant | Trades | Wins / losses | WR | Net P&L | Max DD | Original exact matches |
+|---|---|---:|---:|---:|---:|---:|---:|
+| #7 writer-flow | `fixed_shift0` | 68 | 27 / 41 | 39.7059% | +₹27,519.06 | ₹35,749.60 | 59/68 |
+| #7 writer-flow | `fixed_shift1` | 68 | 27 / 41 | 39.7059% | +₹27,542.08 | ₹35,740.76 | 59/68 |
+| #7 writer-flow | `official_shift1` | 68 | 27 / 41 | 39.7059% | +₹20,445.46 | ₹27,830.60 | 59 price/time |
+| #10 filtered ORB | `fixed_shift0` | 25 | 12 / 13 | 48.0000% | +₹2,577.23 | ₹9,706.00 | 3/41 |
+| #10 filtered ORB | `fixed_shift1` | 25 | 16 / 9 | 64.0000% | +₹13,706.30 | ₹7,581.68 | 12/41 |
+| #10 filtered ORB | `official_shift1` | 25 | 16 / 9 | 64.0000% | +₹10,271.08 | ₹5,875.62 | 12 price/time |
+| #11 swing break | `fixed_shift0` | 15 | 4 / 11 | 26.6667% | −₹8,886.43 | ₹10,775.04 | 0/18 |
+| #11 swing break | `fixed_shift1` | 15 | 5 / 10 | 33.3333% | −₹7,588.63 | ₹9,969.30 | 15/18 |
+| #11 swing break | `official_shift1` | 15 | 5 / 10 | 33.3333% | −₹6,000.67 | ₹7,744.88 | 15 price/time |
+| #11 swing break | `fixed_shift1_avoid0dte_false` | 18 | 6 / 12 | 33.3333% | −₹10,863.36 | ₹12,156.00 | diagnostic only |
+
+- #7 has all 68 original date/symbol pairs but nine exit-price/time differences; it is positive in this bounded chunk, not a full-period or multi-instrument pass.
+- #10 has 26 `no chain` sessions because next-weekly/min-DTE chains and full IV-rank history are unavailable; it is not an exact reproduction and is not deep OTM.
+- #11 F1 `+1` matches 15/18 original trades; the three missing expiry-day trades need next-weekly chains. `avoid_0dte=False` is only a diagnostic and is not deep OTM.
+- #8 remains blocked by partial ThetaData cache coverage (10,591 quotes, 136/196 symbols, 199 quote dates). #9 remains blocked by missing Top-10 constituent 1-minute data and complete option chains. No new genuine result is claimed for either.
+- Verification: `python3 backtest/deep_otm/genuine_nifty_candidates/verify_results.py` → PASS; with `GENUINE_DATA` set, all 210 raw input hashes also pass.
+
 ## Final research decision
 
-No candidate in this screen passes the deep-OTM high-WR evidence gate or the multi-instrument/bot-ready gate. Candidate #6 now also has a verified bounded 12-session genuine NIFTY chunk, but it is negative and does not change the decision. The correct next step is to expand bounded genuine NIFTY chunks only for diagnostics and to obtain genuine full-period NSE deep-OTM option-chain data for a second genuinely different instrument, then run causal, costed, fail-closed tests on at least two (preferably four) instruments with out-of-sample validation. Until then: **research only; bot `NOT_READY_NOT_APPROVED`; no live trading approved**.
+No candidate in this screen passes the deep-OTM high-WR evidence gate or the multi-instrument/bot-ready gate. #6 is negative in its bounded genuine chunk; #7 is positive only in a coverage/timestamp-limited Q4 diagnostic; #10 and #11 remain coverage-limited and are not deep OTM; #8 and #9 remain data-blocked. The correct next step is to obtain genuine full-period NSE deep-OTM option-chain data and complete the missing next-weekly/constituent inputs, then run causal, costed, fail-closed tests on at least two (preferably four) instruments with out-of-sample validation. Until then: **research only; bot `NOT_READY_NOT_APPROVED`; no live trading approved**.

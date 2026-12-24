@@ -81,3 +81,11 @@ Full tables: `backtest/RESULTS.md`. Session evidence: `memory/2026-12-24/expiry-
 - Official verification: **13/13** traded-contract HIGH/LOW matches and **12/12** near-month futures HIGH/LOW matches; derived lots consistent with NSE lot **50**.
 - This bounded single-underlying chunk is negative and does not change #6's rejected status. Multi-instrument gate remains **NOT MET**; bot **NOT_READY_NOT_APPROVED**.
 - Evidence: `backtest/deep_otm/kaggle_nifty_genuine_chunk/`; staged JSON: `harness/data/deep_otm_kaggle_nifty_chunk.json`; memory: `memory/2026-12-24/deep-otm-kaggle-nifty-chunk.md`.
+
+## Candidates #7/#10/#11 bounded genuine NIFTY Q4 chunk (2026-12-24)
+
+- **#7 writer-flow:** fixed F1 `+1` **68 trades, 27 wins / 41 losses, 39.7059% WR, +₹27,542.08 net, max DD ₹35,740.76**; all 68 date/symbol pairs present, **59/68 exact original matches**. Official lot 50 variant: **+₹20,445.46**. Positive only in this bounded, timestamp/coverage-limited chunk.
+- **#10 filtered ORB:** fixed F1 `+1` **25 trades, 16 wins / 9 losses, 64.0000% WR, +₹13,706.30 net, max DD ₹7,581.68**; only **12/41 exact original matches** and **26 no-chain sessions**. Raw variant: **25 / 12 / +₹2,577.23**. Not deep OTM and not an exact full-period reproduction.
+- **#11 swing break:** fixed F1 `+1` **15 trades, 5 wins / 10 losses, 33.3333% WR, −₹7,588.63 net, max DD ₹9,969.30**; **15/18 exact original matches**. Three expiry-day trades need unavailable next-weekly chains. `avoid_0dte=False` diagnostic: **18 / 6 / −₹10,863.36**, not exact source.
+- **#8/#9:** no new genuine result. p123 cache is partial (10,591 quotes, 136/196 symbols, 199 dates); Bhairava lacks raw Top-10 constituent 1-minute data and complete option chains.
+- Evidence: `backtest/deep_otm/genuine_nifty_candidates/`; staged JSON: `harness/data/deep_otm_genuine_candidates.json`; memory: `memory/2026-12-24/deep-otm-genuine-candidates.md`. Multi-instrument gate **NOT MET**; bot **NOT_READY_NOT_APPROVED**.

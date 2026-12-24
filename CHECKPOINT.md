@@ -141,6 +141,18 @@ Scope: `arshitasanchit/Call-put-resume-`. Bot-1 ki purani detailed history puran
 - Status: #6 remains rejected for negative expectancy; multi-instrument gate **NOT MET**; bot **NOT_READY_NOT_APPROVED**; no live trading approved.
 - Delivery: PR #1 evidence commit `38d3867a47e62c58249f8c0cf5c19f5248c052da`; this metadata update records the exact resume-point. PR #17 targeted mirror remains a follow-up without a full old-repo clone.
 
+## 2026-12-24 — Candidates #7/#10/#11 bounded genuine NIFTY Q4 chunk
+
+- Restored 210 targeted Kaggle files (189 Q4 NIFTY option/futures/spot files + 21 September futures warmup files; 154,393,766 bytes) in monthly bounded chunks with byte/SHA256 manifests. Raw CSVs are not committed.
+- Coverage: **62 regular sessions, 2021-10-01 through 2021-12-30**. `2021-11-04` partial Muhurat session excluded fail-closed. Each daily option file has one expiry prefix; next-weekly chains are unavailable. IndiaVIX is daily HF-decoded, not original intraday lake data.
+- #7 writer-flow fixed variants: **68 trades / 27 wins** in raw and F1 `+1`; net **+₹27,519.06** raw and **+₹27,542.08** F1 `+1`; official lot 50 variant **+₹20,445.46**. All 68 date/symbol pairs match original; **59/68 exact original matches**, with nine exit-price/time differences.
+- #10 filtered ORB: `fixed_shift0` **25 trades / 12 wins / +₹2,577.23**; `fixed_shift1` **25 / 16 / +₹13,706.30**; `official_shift1` **25 / 16 / +₹10,271.08**. F1 `+1` has **12/41 exact original matches** and **26 no-chain sessions**; not an exact full-period reproduction and not deep OTM.
+- #11 swing break: `fixed_shift0` **15 trades / 4 wins / −₹8,886.43**; `fixed_shift1` **15 / 5 / −₹7,588.63**; `official_shift1` **15 / 5 / −₹6,000.67**. F1 `+1` has **15/18 exact original matches**; `2021-11-03`, `2021-12-02`, `2021-12-23` need unavailable next-weekly chains. `avoid_0dte=False` diagnostic: **18 / 6 / −₹10,863.36**, not exact source.
+- #8 p123 remains blocked by partial ThetaData cache (10,591 quotes, 136/196 symbols, 199 quote dates). #9 Bhairava remains blocked by missing Top-10 constituent 1-minute data and complete option chains. No new genuine result is claimed for either.
+- Bundle: `backtest/deep_otm/genuine_nifty_candidates/`; staged evidence: `harness/data/deep_otm_genuine_candidates.json`; generator updated so `recompute_metrics.py` preserves the new chunks.
+- Verification: `python3 backtest/deep_otm/genuine_nifty_candidates/verify_results.py` → **PASS**; with `GENUINE_DATA=/tmp/otm6/q4`, all **210 raw input hashes PASS**. Original comparison reproduces byte-for-byte.
+- Status: all candidates remain research-only; multi-instrument gate **NOT MET**; bot **NOT_READY_NOT_APPROVED**; no live trading approved.
+
 ## Resume point
 
 Authoritative exact next step: `STATE.json` → `next_action`. Detailed session logs: `memory/2026-12-24/`.

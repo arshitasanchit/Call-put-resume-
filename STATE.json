@@ -1,11 +1,11 @@
 {
-  "last_exp": "deep-otm-candidate-6-kaggle-nifty-genuine-chunk",
-  "next_exp": "expand-bounded-genuine-nifty-chunks-and-identify-second-instrument",
+  "last_exp": "deep-otm-candidates-7-10-11-genuine-nifty-q4-chunk",
+  "next_exp": "complete-genuine-data-coverage-and-second-instrument-validation",
   "last_round_commit": "38d3867a47e62c58249f8c0cf5c19f5248c052da",
   "last_round_branch": "vibe/rulebook-72a178",
-  "next_action": "Candidate #6 bounded genuine-data NIFTY chunk is complete and verified: 12 sessions from 2021-10-14 through 2021-12-30, unchanged source rules with a local data adapter. fixed_shift1 exactly reproduces all 6 original Q4 trades (0 wins / 6 losses, net -Rs3,833.24); official_shift1 matches all 6 on time/side/prices/exit reason with verified official NSE lot 50 (net -Rs3,014.00). Raw variants contain one additional 2021-12-02 trade because F1 +1 minute moves the breakout to 14:31, outside ENTRY_END=14:30. Official verification passed 13/13 traded-contract HIGH/LOW checks and 12/12 near-month futures HIGH/LOW checks; derived lots are consistent with NSE lot 50. Evidence: backtest/deep_otm/kaggle_nifty_genuine_chunk/ and harness/data/deep_otm_kaggle_nifty_chunk.json. This is still a bounded single-underlying negative result, not full-period or multi-instrument validation. Next step: expand bounded genuine NIFTY weekly chunks only for #6 diagnostics and identify a second genuinely different instrument with complete genuine contract data for the required multi-instrument gate. #6 remains rejected for negative expectancy; candidates #7-#11 remain research-only; multi-instrument gate is NOT MET; bot remains NOT_READY_NOT_APPROVED; no bot development, deployment or live trading is approved.",
-  "pending_user": "Choose next research priority: expand #6 bounded genuine NIFTY chunks for timestamp/coverage diagnostics, or start second-instrument genuine contract-data discovery for the multi-instrument gate. Real-money trading remains not approved until every gate passes.",
-  "data_status": "Deep-OTM evidence imported: four NIFTY original trade logs recomputed; p123 unchanged-source offline cached rerun completed twice with identical output hashes; Bhairava selected-session claim audit inspected; candidate #6 bounded 12-session genuine NIFTY chunk completed with unchanged source rules, four variants, exact original-log comparison and official NSE verification. No independent full-period NSE option-chain backtest is claimed. Raw Kaggle/NSE CSVs and archives remain external scratch restore items with URL/byte/SHA256 manifests; raw multi-GB archives are not committed.",
+  "next_action": "Candidate #7/#10/#11 bounded Q4 genuine-data diagnostics are complete and verified: 62 regular sessions from 2021-10-01 through 2021-12-30 plus September futures warmup; 210 targeted raw files are represented by URL/byte/SHA256 manifests and raw CSVs are not committed. #7 fixed_shift1: 68 trades, 27 wins / 41 losses, net +Rs27,542.08, 59/68 exact original matches. #10 fixed_shift1: 25 trades, 16 wins / 9 losses, net +Rs13,706.30, but only 12/41 exact original matches and 26 no-chain sessions. #11 fixed_shift1: 15 trades, 5 wins / 10 losses, net -Rs7,588.63, 15/18 exact original matches; three expiry-day trades need unavailable next-weekly chains. #8 has no new full genuine-data backtest because the ThetaData cache is partial; #9 has no causal genuine backtest because Top-10 constituent 1-minute data and complete option chains are missing. Evidence: backtest/deep_otm/genuine_nifty_candidates/ and harness/data/deep_otm_genuine_candidates.json. Next step: restore missing next-weekly chains, full IV-rank history/original-lake VIX, full ThetaData coverage and Bhairava constituent data, then expand bounded tests only with complete inputs and identify a second genuinely different instrument for the multi-instrument gate. All candidates remain research-only; multi-instrument gate is NOT MET; bot remains NOT_READY_NOT_APPROVED; no live trading is approved.",
+  "pending_user": "Provide or authorize missing next-weekly option chains, full IV-rank/original-lake VIX, full ThetaData coverage and Bhairava Top-10 constituent data, or choose a second instrument for genuine validation. Real-money trading remains not approved until every gate passes.",
+  "data_status": "Deep-OTM evidence imported: original NIFTY logs recomputed; p123 offline cached rerun and Bhairava claim audit retained; #6 bounded genuine chunk verified; #7/#10/#11 bounded Q4 2021 genuine-data diagnostics completed with 62 regular sessions, September futures warmup, 210 targeted input manifests, raw/official lot and timestamp variants, original comparisons and coverage ledgers. No independent full-period NSE option-chain backtest is claimed. Raw Kaggle CSVs remain external scratch restore items; daily HF-decoded IndiaVIX is not the original intraday lake VIX. Raw multi-GB archives are not committed.",
   "bot_status": "NOT_READY_NOT_APPROVED",
   "multi_instrument_gate": "minimum_2_preferably_4_consistent_results_required; candidates_1_to_11_not_met",
   "rulebook": "AGENTS.md",
@@ -15,7 +15,7 @@
   "last_round_commit_pr17": "391e047506d64092db29b8e84cb7009f8b9beeeb",
   "small_capital_rule": "integer_lots_only; fractional_lots_not_assumed; capital_below_one_lot_plus_margin_and_costs_is_paper_trading_only",
   "leverage_concept_rule": "high_notional_low_premium_research_hypothesis_first; not_a_profit_guarantee; live_trading_not_approved",
-  "deep_otm_research": "research_screen_complete_no_verified_high_wr_deep_otm_buying_candidate; candidates_6_to_11_registered; candidate_6_bounded_genuine_nifty_chunk_verified_negative; evidence_and_restore_ledgers_updated",
+  "deep_otm_research": "research_screen_complete_no_verified_high_wr_deep_otm_buying_candidate; candidates_6_to_11_registered; candidate_6_bounded_genuine_nifty_chunk_verified_negative; candidates_7_10_11_bounded_q4_genuine_diagnostics_complete_coverage_limited; candidates_8_9_genuine_data_blocked; evidence_and_restore_ledgers_updated",
   "candidate_6_genuine_chunk": {
     "status": "bounded_genuine_data_chunk_complete_negative_not_full_validation",
     "bundle": "backtest/deep_otm/kaggle_nifty_genuine_chunk/",
@@ -46,5 +46,45 @@
     "bot_status": "NOT_READY_NOT_APPROVED",
     "delivery_commit": "38d3867a47e62c58249f8c0cf5c19f5248c052da",
     "delivery_pr": "https://github.com/arshitasanchit/Call-put-resume-/pull/1"
+  },
+  "candidate_7_10_11_genuine_chunk": {
+    "status": "bounded_genuine_data_diagnostics_complete_coverage_limited",
+    "bundle": "backtest/deep_otm/genuine_nifty_candidates/",
+    "staged_evidence": "harness/data/deep_otm_genuine_candidates.json",
+    "sessions": 62,
+    "date_min": "2021-10-01",
+    "date_max": "2021-12-30",
+    "raw_files": 210,
+    "writer_flow_fixed_shift1": {
+      "trades": 68,
+      "wins": 27,
+      "losses": 41,
+      "net_pnl_inr": 27542.08,
+      "exact_original_matches": 59
+    },
+    "filtered_orb_fixed_shift1": {
+      "trades": 25,
+      "wins": 16,
+      "losses": 9,
+      "net_pnl_inr": 13706.3,
+      "exact_original_matches": 12,
+      "no_chain_sessions": 26
+    },
+    "swing_break_fixed_shift1": {
+      "trades": 15,
+      "wins": 5,
+      "losses": 10,
+      "net_pnl_inr": -7588.63,
+      "exact_original_matches": 15,
+      "missing_next_weekly_dates": [
+        "2021-11-03",
+        "2021-12-02",
+        "2021-12-23"
+      ]
+    },
+    "p123_status": "partial_cache_no_new_full_genuine_backtest",
+    "bhairava_status": "missing_constituent_data_no_causal_backtest",
+    "multi_instrument_gate": "NOT_MET",
+    "bot_status": "NOT_READY_NOT_APPROVED"
   }
 }

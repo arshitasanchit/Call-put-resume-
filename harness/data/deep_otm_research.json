@@ -249,6 +249,77 @@
           "max_drawdown": 150456.99,
           "worst": -17381.04
         }
+      },
+      "genuine_nifty_q4_chunk": {
+        "status": "bounded_genuine_data_diagnostic_coverage_limited",
+        "bundle": "backtest/deep_otm/genuine_nifty_candidates/",
+        "coverage": "2021-10-01 through 2021-12-30; 62 regular sessions; September 2021 futures warmup",
+        "raw_data_committed": false,
+        "input_manifest": "backtest/deep_otm/genuine_nifty_candidates/data/input_manifest.json",
+        "original": {
+          "trades": 68,
+          "wins": 27,
+          "losses": 41,
+          "wr": 39.7059,
+          "net_pnl": 27695.02,
+          "max_drawdown": 35704.8,
+          "worst": -7509.15,
+          "profit_factor": 1.2048
+        },
+        "variants": {
+          "writer-flow_fixed_shift0": {
+            "result": {
+              "trades": 68,
+              "wins": 27,
+              "losses": 41,
+              "wr": 39.7059,
+              "net_pnl": 27519.06,
+              "max_drawdown": 35749.6,
+              "worst": -7466.88,
+              "profit_factor": 1.2037
+            },
+            "exact_original_matches": 59,
+            "exact_price_time_matches": 59,
+            "original_symbol_date_matches": 68,
+            "result_only_count": 2,
+            "original_only_count": 2
+          },
+          "writer-flow_fixed_shift1": {
+            "result": {
+              "trades": 68,
+              "wins": 27,
+              "losses": 41,
+              "wr": 39.7059,
+              "net_pnl": 27542.08,
+              "max_drawdown": 35740.76,
+              "worst": -7470.59,
+              "profit_factor": 1.2038
+            },
+            "exact_original_matches": 59,
+            "exact_price_time_matches": 59,
+            "original_symbol_date_matches": 68,
+            "result_only_count": 2,
+            "original_only_count": 2
+          },
+          "writer-flow_official_shift1": {
+            "result": {
+              "trades": 68,
+              "wins": 27,
+              "losses": 41,
+              "wr": 39.7059,
+              "net_pnl": 20445.46,
+              "max_drawdown": 27830.6,
+              "worst": -5757.51,
+              "profit_factor": 1.1959
+            },
+            "exact_original_matches": 0,
+            "exact_price_time_matches": 59,
+            "original_symbol_date_matches": 68,
+            "result_only_count": 2,
+            "original_only_count": 2
+          }
+        },
+        "limitations": "Fixed variants have 59/68 exact original matches; exit timestamp/price differences remain. No multi-instrument or OOS validation."
       }
     },
     "filtered-opening-range-option-buy": {
@@ -340,6 +411,77 @@
           "max_drawdown": 80749.18,
           "worst": -5639.32
         }
+      },
+      "genuine_nifty_q4_chunk": {
+        "status": "bounded_genuine_data_diagnostic_coverage_limited",
+        "bundle": "backtest/deep_otm/genuine_nifty_candidates/",
+        "coverage": "2021-10-01 through 2021-12-30; 62 regular sessions; September 2021 futures warmup",
+        "raw_data_committed": false,
+        "input_manifest": "backtest/deep_otm/genuine_nifty_candidates/data/input_manifest.json",
+        "original": {
+          "trades": 41,
+          "wins": 23,
+          "losses": 18,
+          "wr": 56.0976,
+          "net_pnl": 10476.07,
+          "max_drawdown": 23061.54,
+          "worst": -3259.64,
+          "profit_factor": 1.2453
+        },
+        "variants": {
+          "filtered-orb_fixed_shift0": {
+            "result": {
+              "trades": 25,
+              "wins": 12,
+              "losses": 13,
+              "wr": 48.0,
+              "net_pnl": 2577.23,
+              "max_drawdown": 9706.0,
+              "worst": -5978.67,
+              "profit_factor": 1.0816
+            },
+            "exact_original_matches": 3,
+            "exact_price_time_matches": 3,
+            "original_symbol_date_matches": 7,
+            "result_only_count": 22,
+            "original_only_count": 38
+          },
+          "filtered-orb_fixed_shift1": {
+            "result": {
+              "trades": 25,
+              "wins": 16,
+              "losses": 9,
+              "wr": 64.0,
+              "net_pnl": 13706.3,
+              "max_drawdown": 7581.68,
+              "worst": -3514.14,
+              "profit_factor": 1.5504
+            },
+            "exact_original_matches": 12,
+            "exact_price_time_matches": 12,
+            "original_symbol_date_matches": 12,
+            "result_only_count": 13,
+            "original_only_count": 29
+          },
+          "filtered-orb_official_shift1": {
+            "result": {
+              "trades": 25,
+              "wins": 16,
+              "losses": 9,
+              "wr": 64.0,
+              "net_pnl": 10271.08,
+              "max_drawdown": 5875.62,
+              "worst": -2714.08,
+              "profit_factor": 1.5334
+            },
+            "exact_original_matches": 0,
+            "exact_price_time_matches": 12,
+            "original_symbol_date_matches": 12,
+            "result_only_count": 13,
+            "original_only_count": 29
+          }
+        },
+        "limitations": "26 no-chain sessions; next-weekly and full IV-rank history are unavailable. Not an exact full-period reproduction and not deep OTM."
       }
     },
     "swing-high-break-call": {
@@ -429,6 +571,94 @@
           "max_drawdown": 15596.48,
           "worst": -4962.71
         }
+      },
+      "genuine_nifty_q4_chunk": {
+        "status": "bounded_genuine_data_diagnostic_coverage_limited",
+        "bundle": "backtest/deep_otm/genuine_nifty_candidates/",
+        "coverage": "2021-10-01 through 2021-12-30; 62 regular sessions; September 2021 futures warmup",
+        "raw_data_committed": false,
+        "input_manifest": "backtest/deep_otm/genuine_nifty_candidates/data/input_manifest.json",
+        "original": {
+          "trades": 18,
+          "wins": 6,
+          "losses": 12,
+          "wr": 33.3333,
+          "net_pnl": -8333.14,
+          "max_drawdown": 9901.3,
+          "worst": -3671.01,
+          "profit_factor": 0.5887
+        },
+        "variants": {
+          "swing-break_fixed_shift0": {
+            "result": {
+              "trades": 15,
+              "wins": 4,
+              "losses": 11,
+              "wr": 26.6667,
+              "net_pnl": -8886.43,
+              "max_drawdown": 10775.04,
+              "worst": -3551.92,
+              "profit_factor": 0.5243
+            },
+            "exact_original_matches": 0,
+            "exact_price_time_matches": 0,
+            "original_symbol_date_matches": 8,
+            "result_only_count": 15,
+            "original_only_count": 18
+          },
+          "swing-break_fixed_shift1": {
+            "result": {
+              "trades": 15,
+              "wins": 5,
+              "losses": 10,
+              "wr": 33.3333,
+              "net_pnl": -7588.63,
+              "max_drawdown": 9969.3,
+              "worst": -3671.01,
+              "profit_factor": 0.5959
+            },
+            "exact_original_matches": 15,
+            "exact_price_time_matches": 15,
+            "original_symbol_date_matches": 15,
+            "result_only_count": 0,
+            "original_only_count": 3
+          },
+          "swing-break_official_shift1": {
+            "result": {
+              "trades": 15,
+              "wins": 5,
+              "losses": 10,
+              "wr": 33.3333,
+              "net_pnl": -6000.67,
+              "max_drawdown": 7744.88,
+              "worst": -2834.74,
+              "profit_factor": 0.5877
+            },
+            "exact_original_matches": 0,
+            "exact_price_time_matches": 15,
+            "original_symbol_date_matches": 15,
+            "result_only_count": 0,
+            "original_only_count": 3
+          },
+          "swing-break_fixed_shift1_avoid0dte_false": {
+            "result": {
+              "trades": 18,
+              "wins": 6,
+              "losses": 12,
+              "wr": 33.3333,
+              "net_pnl": -10863.36,
+              "max_drawdown": 12156.0,
+              "worst": -3671.01,
+              "profit_factor": 0.5124
+            },
+            "exact_original_matches": 15,
+            "exact_price_time_matches": 15,
+            "original_symbol_date_matches": 15,
+            "result_only_count": 3,
+            "original_only_count": 3
+          }
+        },
+        "limitations": "F1 +1 has 15/18 exact original matches; three expiry-day next-weekly chains are unavailable. avoid_0dte=false is diagnostic only and not deep OTM."
       }
     },
     "p123_options_backtesting": {
@@ -527,7 +757,8 @@
       "position_order_max_drawdown_dollars": -15506.0,
       "source_commit": "79a687c885aca61b7311fb84cd46f661c22db096",
       "run_command": "python main.py --input data/input/shorting313_clean.csv --offline",
-      "repeat_run_output_hashes_match": true
+      "repeat_run_output_hashes_match": true,
+      "genuine_data_blocker": "Full ThetaData coverage is unavailable; the included cache is partial and is not a new full genuine-data backtest."
     },
     "bhairava-1dte-monday-555": {
       "test_type": "claim_and_audit_inspection_not_independent_backtest",
@@ -569,7 +800,8 @@
         "ATM Fallback": 3,
         "Near-OTM 1 (ATM +- 50 Fallback)": 4,
         "OTM 2 (ATM +- 100)": 30
-      }
+      },
+      "genuine_data_blocker": "Raw Top-10 constituent 1-minute data and complete option chains are unavailable; selected audit rows are not causal proof."
     }
   },
   "screened_sources": [

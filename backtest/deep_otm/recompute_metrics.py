@@ -365,6 +365,44 @@ def main():
         ],
         "limitations": "Bounded single-underlying chunk only; not full-period, multi-instrument, OOS, or live-trading proof.",
     }
+    genuine_root = ROOT / "genuine_nifty_candidates"
+    comparison_path = genuine_root / "results" / "original_comparisons.json"
+    if comparison_path.exists():
+        comparisons = json.loads(comparison_path.read_text())
+        candidate_names = {
+            "writer-flow": "writer-flow-otm-buy",
+            "filtered-orb": "filtered-opening-range-option-buy",
+            "swing-break": "swing-high-break-call",
+        }
+        limitations = {
+            "writer-flow": "Fixed variants have 59/68 exact original matches; exit timestamp/price differences remain. No multi-instrument or OOS validation.",
+            "filtered-orb": "26 no-chain sessions; next-weekly and full IV-rank history are unavailable. Not an exact full-period reproduction and not deep OTM.",
+            "swing-break": "F1 +1 has 15/18 exact original matches; three expiry-day next-weekly chains are unavailable. avoid_0dte=false is diagnostic only and not deep OTM.",
+        }
+        for short_name, candidate_name in candidate_names.items():
+            entry = comparisons[short_name]
+            candidates[candidate_name]["genuine_nifty_q4_chunk"] = {
+                "status": "bounded_genuine_data_diagnostic_coverage_limited",
+                "bundle": "backtest/deep_otm/genuine_nifty_candidates/",
+                "coverage": "2021-10-01 through 2021-12-30; 62 regular sessions; September 2021 futures warmup",
+                "raw_data_committed": False,
+                "input_manifest": "backtest/deep_otm/genuine_nifty_candidates/data/input_manifest.json",
+                "original": entry["original"],
+                "variants": {
+                    name: {
+                        "result": variant["result"],
+                        "exact_original_matches": variant["exact_original_matches"],
+                        "exact_price_time_matches": variant["exact_price_time_matches"],
+                        "original_symbol_date_matches": variant["original_symbol_date_matches"],
+                        "result_only_count": len(variant["result_only"]),
+                        "original_only_count": len(variant["original_only"]),
+                    }
+                    for name, variant in entry["variants"].items()
+                },
+                "limitations": limitations[short_name],
+            }
+        candidates["p123_options_backtesting"]["genuine_data_blocker"] = "Full ThetaData coverage is unavailable; the included cache is partial and is not a new full genuine-data backtest."
+        candidates["bhairava-1dte-monday-555"]["genuine_data_blocker"] = "Raw Top-10 constituent 1-minute data and complete option chains are unavailable; selected audit rows are not causal proof."
     assert candidates["expiry-lottery-option-buy"]["trades"] == 108
     assert candidates["expiry-lottery-option-buy"]["wins"] == 18
     assert candidates["expiry-lottery-option-buy"]["losses"] == 90
