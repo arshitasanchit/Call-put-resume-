@@ -42,3 +42,5 @@ Is request ko **lightweight public metadata/search chunks** ke roop mein interpr
 - Raw VED tar/member, addyfu options, official NSE and addyfu minute hash verification → **PASS**.
 - New durable evidence: `data/ved_download_manifest.json`, `data/addyfu_minute_download_manifest.json`, `data/ved_derived_manifest.json`, `data/ved/`, `results/bhairava_ved_combined_summary.json`, and `harness/data/deep_otm_ved_verification.json`.
 - #9 remains **unverified/rejected as proof**. Remaining gates: causal `post_surge`/signal/exit/ratchet specification, all-session Top-10 constituents including non-traded days, fills/costs, independent replay, #8 authorized actual-symbol coverage, and minimum two (preferably four) instruments with OOS evidence. Bot remains `NOT_READY_NOT_APPROVED`; multi-instrument gate `NOT_MET`.
+
+Substantive delivery commit: `9b7354b15ecec297b7b368b8c9213bd6bdc367b6`; exact resume metadata update follows.

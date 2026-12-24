@@ -1,7 +1,7 @@
 {
   "last_exp": "ved-nov16-restoration-9",
   "next_exp": "causal-bhairava-validation-and-all-session-constituents",
-  "last_round_commit": "fb8c0132602e1a6f50810670e8ebeb6d60438900",
+  "last_round_commit": "9b7354b15ecec297b7b368b8c9213bd6bdc367b6",
   "last_round_branch": "vibe/rulebook-72a178",
   "next_action": "VED hash-verified data-v1 restored exact NIFTY-Nov2026-25200-PE for 2026-11-16 (385 bars; official NSE high/low 124.0/42.0 and lot 65 match). Combined #9 exact-contract diagnostic coverage is 37/37 with 0 uncovered claims; causal entry→peak→exit is 29/37 (30/37 at -1, 29/37 raw, 28/37 at +1). Fixed-15m predetermined-entry/different-exit diagnostic is 37/37 positive before costs: net ₹108,542.25 at quantity 75 and ₹94,069.95 at official quantity 65; this is not causal validation or 100% WR proof. Official NSE high/low matches are 8/8 and lot 65 matches 8/8 for target dates. Addyfu minute data supplied Nov-16 Top-10 constituents (360 bars/stock); pre-entry direction/breadth gate passed 0/1 at -1, 0/1 raw, 1/1 at +1. Next: define and verify causal post_surge/signal/exit/ratchet rules, obtain all-session Top-10 constituents including non-traded days, fills and costs, then independently replay. #8 still requires authorized ThetaData/P123 actual-symbol coverage. Validate a second genuinely different instrument (preferably four total) with OOS evidence before bot readiness. No payment, deployment or live trading. Bot remains NOT_READY_NOT_APPROVED; multi-instrument gate NOT_MET.",
   "pending_user": "Provide the causal Bhairava signal/exit/ratchet specification and authorized all-session Top-10 constituent coverage including non-traded days, plus authorized ThetaData/P123 actual-symbol coverage for #8. No payment, signup, deployment or live trading without explicit approval.",
@@ -332,7 +332,8 @@
       "raw_manifest": "backtest/deep_otm/verification_8_9/data/ved_download_manifest.json",
       "minute_manifest": "backtest/deep_otm/verification_8_9/data/addyfu_minute_download_manifest.json",
       "derived_manifest": "backtest/deep_otm/verification_8_9/data/ved_derived_manifest.json",
-      "verifier": "python3 backtest/deep_otm/verification_8_9/scripts/verify_ved_results.py --stage"
+      "verifier": "python3 backtest/deep_otm/verification_8_9/scripts/verify_ved_results.py --stage",
+      "delivery_commit": "9b7354b15ecec297b7b368b8c9213bd6bdc367b6"
     }
   }
 }
