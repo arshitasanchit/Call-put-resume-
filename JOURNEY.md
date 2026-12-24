@@ -140,3 +140,10 @@ Full tables: `backtest/RESULTS.md`. Session evidence: `memory/2026-12-24/expiry-
 - Official NSE UDiFF bhavcopy verifies **7/7 new daily high/low pairs** and **8/8 target lot sizes = 65**, including 2026-11-16. Source engine lot 75 is not confirmed for these dates.
 - New seven causal sequences **6/7**; fixed-15m diagnostic **7/7 positive before costs** (₹24,195 at 75; ₹20,969 at official 65). Combined 36 causal sequences **28/36**; fixed-15m **36/36 positive before costs** (₹106,761 at 75; ₹92,526.20 at 65). Predetermined entries/different exit rule = diagnostic, not validation.
 - Evidence: `backtest/deep_otm/verification_8_9/results/bhairava_addyfu_combined_summary.json`; staged `harness/data/deep_otm_addyfu_verification.json`; verifier `verify_addyfu_results.py --stage` → PASS. #9 100% WR remains unverified/rejected as proof; multi-instrument gate **NOT MET**; bot **NOT_READY_NOT_APPROVED**.
+
+## VED Nov-16 restoration and 37-contract diagnostic (2026-12-24)
+
+- A bounded 50-task/20-worker metadata search found hash-verified `Ved-Aghera-15/dhan-nifty-sensex-options-1min` `data-v1` live-expiry data. Exact `NIFTY-Nov2026-25200-PE` for 2026-11-16 has **385 bars** and matches official NSE high/low **124.0/42.0** and lot **65**.
+- Combined #9 exact-contract coverage is now **37/37**, with **29/37 causal entry→peak→exit sequences**. Fixed-15m predetermined-entry/different-exit diagnostic is **37/37 positive before costs** (₹108,542.25 at 75; ₹94,069.95 at official 65), but is not causal validation or 100% WR proof.
+- Addyfu minute data supplied Nov-16 Top-10 constituents (360 bars/stock). Source pre-entry direction/breadth gate passed **0/1 at −1, 0/1 raw, 1/1 at +1 minute**; causal `post_surge`/exit rules remain missing.
+- Evidence: `backtest/deep_otm/verification_8_9/results/bhairava_ved_combined_summary.json`; staged `harness/data/deep_otm_ved_verification.json`; verifier `verify_ved_results.py --stage` → PASS. #9 remains unverified/rejected as proof; multi-instrument gate **NOT MET**; bot **NOT_READY_NOT_APPROVED**.

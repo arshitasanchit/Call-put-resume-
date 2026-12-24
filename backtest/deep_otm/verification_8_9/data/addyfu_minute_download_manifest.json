@@ -1,0 +1,14 @@
+{
+  "raw_market_data_committed": false,
+  "source_repository": "addyfu/zerodha-data",
+  "release": "minute-2026-11",
+  "provenance": "Public release described as Zerodha-collected 1-minute OHLCV+OI bars; third-party candles, not official NSE order-book or fill evidence",
+  "files": [
+    {
+      "date": "2026-11-16",
+      "file": "minute_2026-11-16.parquet",
+      "bytes": 10564723,
+      "sha256": "9f1d82734a1951a50b95d38e88c0e6cec179fd01745401bbf8d8cb5b71213383"
+    }
+  ]
+}

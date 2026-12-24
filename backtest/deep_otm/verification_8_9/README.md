@@ -7,7 +7,7 @@ Multi-instrument gate: **NOT MET**
 ## Bottom line
 
 - **#8 `p123_options_backtesting`: not independently verified.** The existing offline cached result is negative, but it is not a new full genuine-data backtest. The source cache is partial and its IV, delta, gamma, theta, vega and open-interest fields are all zero.
-- **#9 `bhairava-1dte-monday-555`: 100% WR claim remains unverified and is rejected as proof.** The original bounded diagnostic covered 24 exact contracts; the extended diagnostic now covers **29 exact contracts** with **8 claims still uncovered**. Neither dataset validated the signal engine, ratchet exits, fills, all 37 sessions, or the claimed ROI.
+- **#9 `bhairava-1dte-monday-555`: 100% WR claim remains unverified and is rejected as proof.** Earlier bounded stages covered 24, then 29, then 36 exact contracts; the latest VED combined diagnostic covers **37/37 exact claims**, but still does not validate the causal signal engine, ratchet exits, fills, all-session constituents, costs, or the claimed ROI.
 - No live trading, bot deployment, payment, signup, or promotional action was performed.
 
 ## #8 p123 audit
@@ -112,6 +112,36 @@ python3 backtest/deep_otm/verification_8_9/scripts/verify_addyfu_results.py --st
 ```
 
 Raw and derived manifests are in `data/addyfu_download_manifest.json`, `data/addyfu_official_manifest.json`, and `data/addyfu_derived_manifest.json`. Staged evidence: `harness/data/deep_otm_addyfu_verification.json`.
+
+## VED Nov-16 restoration and combined 37-contract update
+
+A bounded 50-task metadata search with a 20-worker pool and explicit timeouts found `Ved-Aghera-15/dhan-nifty-sensex-options-1min` release `data-v1`. Its `dhan_live_expiry_contracts.tar` matched the repository SHA256 manifest. The hash-verified member `live/NIFTY_2026-11-17_2026-11-16.json.gz` contains exact contract `NIFTY-Nov2026-25200-PE` with **385 IST bars**, no duplicate timestamps, and high/low **124.0/42.0**, matching official NSE UDiFF and lot **65**. Raw tar/JSON/CSV files are not committed.
+
+Combined with the earlier original, extended and addyfu restores, the bounded diagnostic now covers **37/37 exact claims** through 2026-11-16:
+
+| Check | Result |
+|---|---:|
+| Entry bar found | 37/37 |
+| Ledger entry exactly equals entry-bar close | 14/37 |
+| Ledger entry inside entry-bar high/low | 36/37 |
+| Ledger entry inside adjacent ±1-minute bar | 37/37 |
+| Ledger peak inside a post-entry bar | 36/37 |
+| Ledger exit inside a post-entry bar | 37/37 |
+| Causal candle-range entry → peak → exit | 29/37 |
+
+Timestamp causal counts are **30/37 at −1 minute, 29/37 raw and 28/37 at +1 minute**. The fixed-15-minute predetermined-entry/different-exit diagnostic is **37/37 positive before costs**, with net **₹108,542.25 at quantity 75** and **₹94,069.95 at official quantity 65**. This remains a consistency diagnostic, not causal signal, fill, cost or 100% WR validation.
+
+Official NSE UDiFF cross-check now has **8/8 target high/low matches** and **8/8 target lot sizes = 65**; source engine lot 75 is not confirmed. Addyfu `minute-2026-11-16.parquet` also supplied all ten Top-10 stocks with **360 bars each**. The unchanged engine's pre-entry direction/breadth gate for Nov-16 passed **0/1 at −1 minute, 0/1 raw and 1/1 at +1 minute**. `post_surge` remains undefined, so this is not a full causal replay.
+
+Reproduce with restored external inputs:
+
+```bash
+BHAIRAVA_CONTRACT_DIRS=/path/to/rissin:/path/to/manish ADDYFU_PARQUET_DIR=/path/to/addyfu ADDYFU_OFFICIAL_DIR=/path/to/official VED_TAR=/path/to/dhan_live_expiry_contracts.tar /path/to/python backtest/deep_otm/verification_8_9/scripts/analyze_ved_bhairava.py
+ADDYFU_MINUTE_PARQUET_DIR=/path/to/addyfu/minute /path/to/python backtest/deep_otm/verification_8_9/scripts/analyze_ved_constituents.py
+python3 backtest/deep_otm/verification_8_9/scripts/verify_ved_results.py --stage
+```
+
+Evidence: `data/ved_download_manifest.json`, `data/addyfu_minute_download_manifest.json`, `data/ved_derived_manifest.json`, `results/bhairava_ved_combined_summary.json`, and `harness/data/deep_otm_ved_verification.json`.
 
 ## Reproduction
 

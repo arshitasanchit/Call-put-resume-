@@ -228,6 +228,16 @@ Scope: `arshitasanchit/Call-put-resume-`. Bot-1 ki purani detailed history puran
 - Verifier: `python3 backtest/deep_otm/verification_8_9/scripts/verify_addyfu_results.py --stage` → **PASS**; raw hash verifier bhi **PASS**. #9 100% WR claim unverified/rejected as proof; bot `NOT_READY_NOT_APPROVED`; multi-instrument gate `NOT_MET`.
 - Substantive delivery commit: `fb8c0132602e1a6f50810670e8ebeb6d60438900`; draft PR #1 branch `vibe/rulebook-72a178`.
 
+## 2026-12-24 — VED Nov-16 restoration and 37-contract bounded diagnostic
+
+- Bounded parallel metadata search completed **50 tasks / 20-worker pool / explicit timeouts**; no multi-GB raw archive downloaded. New public leads included `Ved-Aghera-15/dhan-nifty-sensex-options-1min` and addyfu minute releases.
+- Hash-verified VED `data-v1` tar restored exact `NIFTY-Nov2026-25200-PE` for **2026-11-16**: **385 bars**, official NSE high/low **124.0/42.0** match, official lot **65**. Raw tar/JSON/CSV remain external.
+- Combined #9 exact-contract diagnostic coverage is now **37/37**, with **0 uncovered claims**. Entry bar **37/37**, entry close exact **14/37**, entry in range **36/37**, causal entry→peak→exit **29/37**; timestamp causal counts **30/37, 29/37, 28/37** at −1/raw/+1.
+- Fixed-15m predetermined-entry/different-exit diagnostic: **37/37 positive before costs**, net **₹108,542.25 at 75** / **₹94,069.95 at official 65**. This is not causal signal/fill/cost validation or proof of 100% WR.
+- Addyfu minute file supplied Nov-16 Top-10 constituents (**360 bars/stock**). Unchanged engine pre-entry direction/breadth gate: **0/1 at −1, 0/1 raw, 1/1 at +1 minute**; `post_surge` and causal exits remain undefined.
+- Verifier: `python3 backtest/deep_otm/verification_8_9/scripts/verify_ved_results.py --stage` → **PASS**; raw tar/member/options/official/minute hashes also **PASS**. Staged evidence: `harness/data/deep_otm_ved_verification.json`; memory: `memory/2026-12-24/deep-parallel-gap-search.md`.
+- **Decision:** data-coverage gap for the 37 exact option claims is closed at diagnostic level, but #9 remains **unverified/rejected as proof**. Causal rules, all-session constituents, fills/costs, #8 authorized coverage and multi-instrument/OOS gates remain open. Bot **NOT_READY_NOT_APPROVED**.
+
 ## Resume point
 
 Authoritative exact next step: `STATE.json` → `next_action`. Detailed session logs: `memory/2026-12-24/`.
