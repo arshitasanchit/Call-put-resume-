@@ -30,3 +30,5 @@ Raw multi-GB archives and raw 1-minute CSV/parquet files remain external. `/tmp`
 Run `python3 backtest/deep_otm/verification_8_9/scripts/verify_resume_bundle.py --stage` first, then the individual verifiers listed in `RESUME.md`.
 
 Next: causal `post_surge`/signal/exit/ratchet specification, warmup/lookback rules without lookahead, fills/costs and independent replay; #8 authorized ThetaData/P123 actual-symbol coverage; minimum two (preferably four) instruments with OOS evidence before bot readiness.
+
+Substantive delivery commit: `933572d1a21b8f03f79d052819cf764ff6976db0`; exact resume metadata update follows.
