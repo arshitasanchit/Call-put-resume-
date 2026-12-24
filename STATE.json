@@ -1,11 +1,11 @@
 {
-  "last_exp": "promotional-tech-stack-audit",
+  "last_exp": "deep-otm-verification-8-9",
   "next_exp": "authorized-genuine-data-and-second-instrument-validation",
-  "last_round_commit": "48017207a7bc27379b5cd4d6030f4efb6adbe76f",
+  "last_round_commit": "1c58fd3880efa8dbc947fbbe75ae71720e1995f4",
   "last_round_branch": "vibe/rulebook-72a178",
-  "next_action": "Promotional tech-stack audit is complete and delivered in TECH_STACK_AUDIT.md with official sources; substantive commit 48017207a7bc27379b5cd4d6030f4efb6adbe76f is pushed to PR #1. Most advertised services/limits are real, but 100% free is too broad: provider/setup conditions, usage caps, custom-domain/DNS requirements and Dodo verification apply. HF multi-expiry evidence remains delivered at commit 236c66b5a85d751ac2f6be2feadfdba28c02aff1 (#11 exact 18/18 Q4; #10 coverage-limited). Next: obtain authorized original-lake/full ThetaData/Bhairava causal inputs and test a second genuinely different instrument. No signup/payment/DM/deployment was performed. Multi-instrument gate NOT MET; bot NOT_READY_NOT_APPROVED; no live trading.",
-  "pending_user": "Provide authorized original-lake futures/VIX, full ThetaData coverage and Bhairava causal constituent/signal data, or choose a second genuinely different instrument for validation. Do not act on the promotional ad (no signup, payment, DM or deployment).",
-  "data_status": "Deep-OTM HF multi-expiry Q4 evidence and promotional tech-stack audit are delivered. The audit confirms most documented free tiers but rejects a blanket 100% free interpretation because of setup conditions, usage limits, custom-domain/DNS needs and Dodo verification. Raw market-data archives remain external; #8/#9 and full original-lake validation remain blocked.",
+  "next_action": "Bounded #8/#9 verification bundle and compact evidence are prepared in backtest/deep_otm/verification_8_9/. #8 is not independently verified: 492 raw rows reconcile to 479 after 13 zero-quantity exclusions, and cache Greeks/OI are zero. #9 has a bounded 24-contract Upstox 1m diagnostic (375 bars each; 13 claims uncovered), but the 100% WR/0% DD/ROI claim is unverified and rejected as proof. Next: authorized ThetaData/P123 coverage for #8; raw Top-10 constituents, complete exact-expiry chains, causal signal/exit rules and all sessions for #9; then a second genuinely different instrument. No payment, deployment or live trading.",
+  "pending_user": "Provide authorized ThetaData/P123 coverage for the actual p123 input symbols, or authorized Bhairava raw Top-10 constituent data plus complete exact-expiry chains and causal signal/exit specification. A second genuinely different instrument is also required. Do not purchase data or act on the promotional ad without explicit approval.",
+  "data_status": "Bounded #8/#9 verification evidence is ready for PR #1 delivery. #8 parser/cache audit is complete but not independently verified; #9 bounded candle diagnostic is complete but does not validate the claim. Raw remote archives remain external; multi-instrument gate NOT MET; bot NOT_READY_NOT_APPROVED.",
   "bot_status": "NOT_READY_NOT_APPROVED",
   "multi_instrument_gate": "minimum_2_preferably_4_consistent_results_required; candidates_1_to_11_not_met",
   "rulebook": "AGENTS.md",
@@ -15,7 +15,7 @@
   "last_round_commit_pr17": "391e047506d64092db29b8e84cb7009f8b9beeeb",
   "small_capital_rule": "integer_lots_only; fractional_lots_not_assumed; capital_below_one_lot_plus_margin_and_costs_is_paper_trading_only",
   "leverage_concept_rule": "high_notional_low_premium_research_hypothesis_first; not_a_profit_guarantee; live_trading_not_approved",
-  "deep_otm_research": "research_screen_complete_no_verified_high_wr_deep_otm_buying_candidate; candidates_6_to_11_registered; candidate_6_bounded_chunk_negative; candidates_7_10_11_initial_q4_diagnostics_complete; hf_multi_expiry_q4_bundle_delivered_with_11_exact_18_of_18_q4_reproduction_and_10_coverage_limited_variants; candidates_8_9_remain_data_blocked; multi_instrument_gate_not_met",
+  "deep_otm_research": "research_screen_complete_no_verified_high_wr_deep_otm_buying_candidate; candidates_6_to_11_registered; candidate_6_bounded_chunk_negative; candidates_7_10_11_initial_q4_diagnostics_complete; hf_multi_expiry_q4_bundle_delivered; bounded_verification_8_9_bundle_ready; p123_not_independently_verified; bhairava_100_percent_wr_claim_unverified_rejected_as_proof; multi_instrument_gate_not_met",
   "candidate_6_genuine_chunk": {
     "status": "bounded_genuine_data_chunk_complete_negative_not_full_validation",
     "bundle": "backtest/deep_otm/kaggle_nifty_genuine_chunk/",
@@ -82,8 +82,8 @@
         "2021-12-23"
       ]
     },
-    "p123_status": "partial_cache_no_new_full_genuine_backtest",
-    "bhairava_status": "missing_constituent_data_no_causal_backtest",
+    "p123_status": "parser_cache_audit_complete_not_independently_verified",
+    "bhairava_status": "bounded_24_contract_candle_diagnostic_complete_full_causal_validation_pending",
     "multi_instrument_gate": "NOT_MET",
     "bot_status": "NOT_READY_NOT_APPROVED",
     "delivery_commit": "7a3e43fd8dbd74e99f44b66e934eb055bd698d73",
@@ -116,8 +116,8 @@
       "status": "coverage_iv_futures_limited_not_exact_original_reproduction"
     },
     "coverage_correction": "61 in-window Q4 sessions; earlier 62 count included 2021-12-31 outside the stated window",
-    "p123_status": "partial_cache_and_public_alternatives_inspected_no_new_full_genuine_backtest",
-    "bhairava_status": "sparse_stock_option_and_candidate_constituent_sources_inspected_no_causal_backtest",
+    "p123_status": "parser_cache_audit_complete_not_independently_verified",
+    "bhairava_status": "bounded_24_contract_candle_diagnostic_complete_full_causal_validation_pending",
     "multi_instrument_gate": "NOT_MET",
     "bot_status": "NOT_READY_NOT_APPROVED",
     "delivery_commit": "236c66b5a85d751ac2f6be2feadfdba28c02aff1",
@@ -144,5 +144,35 @@
     ],
     "delivery_commit": "48017207a7bc27379b5cd4d6030f4efb6adbe76f",
     "delivery_pr": "https://github.com/arshitasanchit/Call-put-resume-/pull/1"
+  },
+  "candidate_8_9_verification": {
+    "status": "bounded_real_data_diagnostics_complete_not_full_validation",
+    "bundle": "backtest/deep_otm/verification_8_9/",
+    "staged_evidence": "harness/data/deep_otm_verification_8_9.json",
+    "p123": {
+      "status": "not_independently_verified",
+      "raw_input_rows": 492,
+      "zero_quantity_rows_excluded": 13,
+      "analyzed_positions": 479,
+      "executed": 155,
+      "skipped": 324,
+      "cached_net_usd": -14435.0,
+      "cache_greeks_oi": "all_zero",
+      "next_input": "authorized ThetaData/P123 coverage for actual input symbols"
+    },
+    "bhairava": {
+      "status": "unverified_rejected_as_proof",
+      "covered_contracts": 24,
+      "bars_per_contract": 375,
+      "covered_date_min": "2026-01-05",
+      "covered_date_max": "2026-07-20",
+      "uncovered_claims": 13,
+      "entry_close_exact": "5/24",
+      "causal_peak_then_exit": "17/24",
+      "fixed_15m_replay": "diagnostic_only_not_validation",
+      "next_input": "raw Top-10 constituents, complete exact-expiry chains, causal signal/exit rules and all sessions"
+    },
+    "multi_instrument_gate": "NOT_MET",
+    "bot_status": "NOT_READY_NOT_APPROVED"
   }
 }

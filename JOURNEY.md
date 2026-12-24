@@ -105,3 +105,11 @@ Full tables: `backtest/RESULTS.md`. Session evidence: `memory/2026-12-24/expiry-
 - Dodo Pay docs describe four sequential verification steps and most reviews at 24–72 business hours; live payments/payouts require approval. Free `workers.dev`/`pages.dev` subdomains do not make custom domains free.
 - Full claim-by-claim table and official source links: `TECH_STACK_AUDIT.md`; memory: `memory/2026-12-24/promotional-tech-stack-audit.md`; substantive PR #1 commit `48017207a7bc27379b5cd4d6030f4efb6adbe76f`.
 - No signup, payment, DM, comment, app build or deployment. Next: authorized genuine-data gates and a second genuinely different instrument. Multi-instrument gate **NOT MET**; bot **NOT_READY_NOT_APPROVED**.
+
+## Candidates #8/#9 bounded verification (2026-12-24)
+
+- **#8 p123:** raw **492 rows** reconcile to **479 analyzed** after **13 zero-quantity exclusions**; **155 executed + 324 skipped**. Offline cached result remains **37.4194% WR, −$14,435.00, PF 0.5209**, but it is not independently verified: cache Greeks/OI are zero and complete authorized coverage for the actual input symbols is still missing.
+- **#9 Bhairava:** bounded third-party Upstox 1-minute data covers **24 exact contracts × 375 bars** through 2026-07-20; **13 claims uncovered**. Entry close exact **5/24**, causal candle-range entry→peak→exit **17/24**. The fixed-15m replay is only a different-exit diagnostic, not validation.
+- Bhairava's **100% WR / 0% DD / +980.3% ROI claim remains unverified and rejected as proof**. `pts_captured` mismatch **15/37**, `max_gain_pct <45` **22/37**, and the source lacks a complete causal raw-data replay.
+- Evidence: `backtest/deep_otm/verification_8_9/`; staged JSON: `harness/data/deep_otm_verification_8_9.json`; memory: `memory/2026-12-24/deep-otm-verification-8-9.md`.
+- Next: authorized ThetaData/P123 coverage for #8; raw constituents, complete exact-expiry chains and causal rules for #9; then a second genuinely different instrument. Multi-instrument gate **NOT MET**; bot **NOT_READY_NOT_APPROVED**.

@@ -8,7 +8,7 @@
 
 Is screen mein **koi verified high-win-rate deep-OTM option-buying candidate nahi mila**. Direct cheap-OTM expiry buying negative expectancy deta hai, writer-flow OTM ka result low WR aur bahut bada drawdown hai, p123 US-stock OTM puts negative hain with a high skip rate, aur Bhairava ka 100% WR claim selected-session audit par based hai — independent full-period proof nahi.
 
-Ye kaam **source inspection, original trade-log recomputation, ek unchanged-source offline cached rerun, aur claim audit** tha. Isko independent full-period NSE option-chain backtest mat samajhna. Koi live trade execute nahi hua; real-money trading aur bot deployment abhi approved nahi hain.
+Ye kaam **source inspection, original trade-log recomputation, ek unchanged-source offline cached rerun, claim audit, aur bounded #8/#9 real-data diagnostics** tha. Isko independent full-period NSE option-chain backtest mat samajhna. Koi live trade execute nahi hua; real-money trading aur bot deployment abhi approved nahi hain.
 
 ## Candidate register
 
@@ -16,8 +16,8 @@ Ye kaam **source inspection, original trade-log recomputation, ek unchanged-sour
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
 | #6 | expiry-lottery-option-buy | direct cheap OTM / expiry-day lottery buying; original_trade_log_recomputation | 108 | 18 / 90 | 16.6667% | −₹30,974.29 | 0.5798 | ₹30,974.29 | −₹1,342.12 | rejected_negative_expectancy |
 | #7 | writer-flow-otm-buy | OTM buying but near-the-money flow; deep OTM not proven; original_trade_log_recomputation | 1320 | 510 / 810 | 38.6364% | ₹8,376.53 | 1.0031 | ₹218,965.23 | −₹17,381.04 | research_only_high_drawdown |
-| #8 | p123_options_backtesting | OTM put buying; US stocks; unchanged_source_offline_cached_rerun | 155 | 58 / 97 | 37.4194% | −$14,435.00 | 0.5209 | $15,506.00 | −$1,455.60 | rejected_negative_and_high_skip_rate |
-| #9 | bhairava-1dte-monday-555 | Claim/audit inspection; not an independent backtest | 37 selected rows | 37 / 0 claimed | 100% claimed | ₹32,629.07 diagnostic | — | 0% claimed | ₹115.00 diagnostic | unverified_rejected_as_proof |
+| #8 | p123_options_backtesting | OTM put buying; US stocks; offline cache + parser/cache audit | 155 | 58 / 97 | 37.4194% | −$14,435.00 | 0.5209 | $15,506.00 | −$1,455.60 | not_independently_verified; negative cached result |
+| #9 | bhairava-1dte-monday-555 | Claim/audit + bounded Upstox 1m candle-range diagnostic; not a full causal backtest | 24 covered contracts; 37 selected rows | 37 / 0 claimed | 100% claimed | ₹32,629.07 diagnostic | — | 0% claimed | ₹115.00 diagnostic | unverified_rejected_as_proof |
 | #10 | filtered-opening-range-option-buy | not deep OTM; delta 0.45-0.72; original_trade_log_recomputation | 796 | 331 / 465 | 41.5829% | −₹205,661.73 | 0.7919 | ₹241,349.36 | −₹5,639.32 | rejected_not_deep_otm_and_negative |
 | #11 | swing-high-break-call | not deep OTM; delta 0.5; original_trade_log_recomputation | 374 | 152 / 222 | 40.6417% | −₹6,003.07 | 0.9819 | ₹42,751.75 | −₹5,060.41 | rejected_not_deep_otm_and_negative |
 
@@ -26,8 +26,8 @@ Ye kaam **source inspection, original trade-log recomputation, ek unchanged-sour
 ## What was actually tested
 
 - **#6, #7, #10, #11:** original NIFTY trade logs recomputed from the included CSVs. This verifies arithmetic and aggregates; it does not independently recreate every option-chain fill.
-- **#8 p123:** unchanged source ran offline against its included cache. Two runs produced identical output hashes. It is US-stock data, not an NSE/multi-instrument pass.
-- **#9 Bhairava:** README and audit CSVs inspected. The 100% WR / 0% drawdown claim is not accepted as proof because sessions are selected, non-traded sessions are separately listed, and `pts_captured` differs from `exit_px - start_px` in 15/37 rows.
+- **#8 p123:** unchanged source ran offline against its included cache. Two runs produced identical output hashes. The raw 492 rows reconcile to 479 analyzed rows after 13 zero-quantity exclusions; cache Greeks/OI are zero. It is US-stock cache evidence, not a new full genuine-data or NSE/multi-instrument pass.
+- **#9 Bhairava:** README and audit CSVs inspected, plus a bounded Upstox 1-minute candle diagnostic on 24 exact contracts (375 bars each). Only 5/24 entry closes exactly match the ledger and 17/24 have a causal candle-range entry → peak → exit sequence; 13 claims remain uncovered. The 100% WR / 0% drawdown claim is not accepted as proof because sessions are selected, non-traded sessions are separately listed, `pts_captured` differs from `exit_px - start_px` in 15/37 rows, and the source lacks a complete causal replay.
 
 ## Source links and exact commits
 
@@ -61,15 +61,18 @@ The strategy must also pass the existing multi-instrument gate: minimum 2 genuin
 
 ```bash
 python3 backtest/deep_otm/recompute_metrics.py
+python3 backtest/deep_otm/verification_8_9/scripts/verify_results.py --stage
 ```
 
-Expected output:
+Expected output includes:
 
 ```text
 VERIFIED: deep-OTM research metrics, year-wise results, and source hashes match
+VERIFIED: #9 24 exact contracts, 375 bars each, comparison and timestamp diagnostics
+VERIFIED: #8 492 raw rows = 479 analyzed + 13 zero-quantity exclusions; 155 executed + 324 skipped
 ```
 
 Machine-readable results: `results/recomputed_metrics.json`.  
 Source hashes and exact URLs: `results/source_manifest.json`.  
-Staged evidence: `harness/data/deep_otm_research.json`.  
-Detailed tables: `RESULTS.md`.
+Staged evidence: `harness/data/deep_otm_research.json` and `harness/data/deep_otm_verification_8_9.json`.
+Detailed tables: `RESULTS.md` and `verification_8_9/RESULTS.md`.

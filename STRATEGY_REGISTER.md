@@ -21,8 +21,8 @@
 | 5 | PSAR always-in-futures | Unchanged source with local adapter; aligned + raw variants | Bounded 2021-10-01 through 2024-10-31; partial sessions | Primary: 39.28% WR; +₹246,233.09; max DD ₹304,357.55 | Estimated margin ₹1.19–2.05 lakh/lot; ₹20,000 insufficient |
 | 6 | expiry-lottery-option-buy | Original trade-log recomputation + bounded unchanged-source genuine-data chunk | Original NIFTY log 2021-10-14 through 2026-09-22; genuine chunk 2021-10-14 through 2021-12-30 (12 sessions) | Original: 16.6667% WR; −₹30,974.29. Chunk fixed_shift1: 6 trades, 0% WR, −₹3,833.24 (exact original match) | Chunk variants retain source fixed 65 × 2 = 130 and official NSE lot 50 × 2 = 100 |
 | 7 | writer-flow-otm-buy | Original trade-log recomputation + bounded unchanged-source genuine-data chunk | Original NIFTY log 2021-10-01 through 2026-09-30; Q4 2021 chunk 2021-10-01 through 2021-12-30 (62 regular sessions) | Original: 38.6364% WR; +₹8,376.53. Chunk fixed_shift1: 68 trades, 39.7059% WR, +₹27,542.08 (59/68 exact matches) | Chunk fixed lot 65; official lot 50 variant +₹20,445.46 |
-| 8 | p123 OTM puts | Unchanged-source offline cached rerun | US stocks 2020-11-23 through 2025-11-17; 155 executed / 324 skipped | 37.4194% WR; −$14,435.00; PF 0.5209 | Source $100,000 paper capital; not NSE margin or live proof |
-| 9 | bhairava-1dte-monday-555 | Claim/audit inspection only | Selected 2026 Monday sessions plus 15 non-traded rows | 100% WR claim rejected as proof; exit diagnostic +₹32,629.07 | ₹20,000 ROI claim unverified; no live capital approval |
+| 8 | p123 OTM puts | Unchanged-source offline cached rerun + parser/cache audit | US stocks 2020-11-23 through 2025-11-17; 492 raw rows, 13 zero-quantity exclusions, 155 executed / 324 skipped | 37.4194% WR; −$14,435.00; PF 0.5209; not independently verified | Source $100,000 paper capital; not NSE margin or live proof |
+| 9 | bhairava-1dte-monday-555 | Claim/audit inspection + bounded Upstox 1m candle-range diagnostic | 24 exact contracts through 2026-07-20; 13 claims uncovered; selected 2026 Monday sessions plus 15 non-traded rows | 100% WR claim rejected as proof; 17/24 causal range sequences; exit diagnostic +₹32,629.07 | ₹20,000 ROI claim unverified; no live capital approval |
 | 10 | filtered-opening-range-option-buy | Original trade-log recomputation + two bounded unchanged-source genuine-data chunks | Original NIFTY log 2021-10-01 through 2026-09-30; initial Q4 chunk and HF multi-expiry Q4 diagnostic (61 in-window sessions) | Original: 41.5829% WR; −₹205,661.73. Initial fixed_shift1: 25 trades, +₹13,706.30 (12/41 exact). HF chain-completed fixed_shift1: 42 trades, +₹3,788.71 (16/41 price/time; coverage/IV/futures-limited) | Not deep OTM; neither chunk is full-period validation |
 | 11 | swing-high-break-call | Original trade-log recomputation + two bounded unchanged-source genuine-data chunks | Original NIFTY log 2021-10-05 through 2026-09-29; initial Q4 chunk and HF multi-expiry Q4 diagnostic (61 in-window sessions) | Original: 40.6417% WR; −₹6,003.07. Initial fixed_shift1: 15 trades, −₹7,588.63 (15/18 exact). HF fixed_shift1: 18 trades, −₹8,333.14 (**18/18 exact**) | Not deep OTM; bounded negative result, no multi-instrument pass |
 
@@ -128,23 +128,25 @@ Detailed evidence links are below. These are historical research results, not li
 - **Source:** [craigmediaservices/p123_options_backtesting @ 79a687c](https://github.com/craigmediaservices/p123_options_backtesting/tree/79a687c885aca61b7311fb84cd46f661c22db096).
 - **Rules/classification:** speculative OTM put buying on US stocks, 90–150 DTE and strikes 15–25% below price; asymmetric payoff with many small losses and few large wins.
 - **Test/coverage:** unchanged source offline cached rerun; two runs had identical output hashes. Executed range 2020-11-23 through 2025-11-17.
-- **Genuine-data blocker:** the included ThetaData cache has 10,591 quotes, 136 of 196 input symbols and 199 quote dates; full coverage is absent. Deep-dive public alternatives were paid/limited and did not provide authorized complete intraday quotes/expirations/strikes. No new full genuine-data backtest is claimed.
+- **Parser reconciliation:** raw input has **492 rows**; the source parser excludes **13 zero-quantity rows**, leaving **479 analyzed positions**. The 479 summary rows are exactly 155 executed + 324 skipped; the omissions are exactly the zero-quantity rows.
+- **Genuine-data blocker:** the included ThetaData cache has 10,591 quotes, 136 of 196 input symbols and 199 quote dates; full coverage is absent. IV/delta/gamma/theta/vega/OI are all zero. Deep-dive public alternatives were paid/limited and did not provide authorized complete historical quotes/expirations/strikes for the actual input symbols. No new full genuine-data backtest is claimed.
 - **Result:** **479 input positions, 155 executed, 324 skipped (67.6409%); 58 wins / 97 losses, 37.4194% WR, −$14,435.00 net, PF 0.5209**.
 - **Drawdown methods:** source-reported **−$14,550.60 / −14.55%**; independent stable exit-date ordering **−$14,502.60 / −14.50%**; position-order **−$15,506.00**. These are kept separate because same-date ordering differs.
 - **Capital:** source $100,000 is paper capital, not NSE margin or live-trading approval.
 - **Status:** rejected for negative result and high skip rate; US-stock evidence is not an NSE/multi-instrument pass.
-- **Evidence:** `backtest/deep_otm/source/p123_*`, cache hashes, and `backtest/deep_otm/RESULTS.md`.
+- **Evidence:** `backtest/deep_otm/source/p123_*`, cache hashes, `backtest/deep_otm/verification_8_9/`, `harness/data/deep_otm_verification_8_9.json`, and `backtest/deep_otm/RESULTS.md`.
 
 ### #9 bhairava-1dte-monday-555
 
 - **Source:** [ca-manmohan/bhairava-1dte-monday-555 @ 4cb1612](https://github.com/ca-manmohan/bhairava-1dte-monday-555/tree/4cb16121fcf9bd97007f493777b5392062a8d2fb).
 - **Claim:** README claims **100% WR (37/37), 0.00% max drawdown, +980.3% ROI on INR 20,000**.
 - **Audit:** 37 selected Monday rows plus 15 separately listed non-traded rows; `pts_captured` differs from `exit_px - start_px` by more than 0.02 in **15/37 rows**.
-- **Genuine-data blocker:** raw Top-10 constituent 1-minute data and complete option chains are unavailable. HF `stocks_options/` contains sparse stock-option rows, and candidate Kaggle constituent datasets do not provide the exact constituent weights/signal implementation needed for causal replay. A causal genuine-data backtest cannot be run from the included files.
-- **CSV-recomputed audit fields (not independent proof):** 1-lot net ₹33,643.56; 20k net ₹196,058.72; 24-lot net ₹823,535.50; all 37 wins / 0 losses.
+- **Bounded real-data diagnostic:** third-party Upstox 1-minute candles from `rissin/nse-options-intraday` covered **24 exact contracts × 375 bars** through 2026-07-20; 13 claims remain uncovered. Entry close exactly matches the ledger in **5/24**, entry price is inside the entry bar in **23/24**, and a candle-range entry → peak → exit sequence exists in **17/24**. Timestamp sensitivity gives 17/24, 17/24 and 16/24 causal sequences at −1/raw/+1 minute. This is a consistency diagnostic, not official fill proof.
+- **Genuine-data blocker:** raw Top-10 constituent 1-minute data and complete exact-expiry option chains for all 37 claims remain unavailable. The source has no complete causal raw-data → signal → entry → exit implementation; selected audit rows and a different fixed-15m replay are not causal proof.
+- **CSV-recomputed audit fields (not independent proof):** 1-lot net ₹33,643.56; 20k net ₹196,058.72; CSV 24-lot field ₹823,535.50 and engine formula ₹790,055.50; all 37 wins / 0 losses. `pts_captured` differs from exit-minus-entry in 15/37 rows and `max_gain_pct < 45` in 22/37 rows.
 - **Actual exit-based diagnostic:** using `(exit_px - start_px) * 75 - 65`, **37 wins / 0 losses, net ₹32,629.07, worst ₹115.00**. This is diagnostic only.
-- **Status:** unverified and rejected as proof; selected sessions and inconsistent fields require full raw data, causal replay, all sessions including non-traded days, and independent verification.
-- **Evidence:** `backtest/deep_otm/source/bhairava_*` and `backtest/deep_otm/RESULTS.md`.
+- **Status:** unverified and rejected as proof; the bounded candle diagnostic found inconsistencies but cannot validate signals, ratchet exits, fills, all sessions, or ROI. Full raw constituents, exact chains, causal replay and all sessions including non-traded days remain required.
+- **Evidence:** `backtest/deep_otm/source/bhairava_*`, `backtest/deep_otm/verification_8_9/`, `harness/data/deep_otm_verification_8_9.json`, and `backtest/deep_otm/RESULTS.md`.
 
 ### #10 filtered-opening-range-option-buy
 
@@ -231,8 +233,8 @@ User requested that this concept be tested first. It is recorded as a **research
 | #5 PSAR | NIFTY futures research | **NOT MET — 2–4 instrument consistency tests pending** |
 | #6 expiry-lottery | NIFTY original-log + bounded 12-session genuine chunk; negative expectancy | **NOT MET — rejected; no multi-instrument test** |
 | #7 writer-flow OTM | NIFTY original-log + bounded Q4 genuine chunk; positive but timestamp/coverage limited | **NOT MET — research only** |
-| #8 p123 OTM puts | Partial US-stock offline cache; public alternatives inspected; no new full genuine backtest | **NOT MET — not NSE or multi-instrument evidence** |
-| #9 Bhairava | selected-session audit; sparse stock-option/candidate constituent sources; exact causal inputs missing | **NOT MET — unverified claim rejected as proof** |
+| #8 p123 OTM puts | Partial US-stock offline cache + 492→479 parser/cache audit; public alternatives inspected; no new full genuine backtest | **NOT MET — not NSE or multi-instrument evidence** |
+| #9 Bhairava | selected-session audit + bounded 24-contract Upstox candle diagnostic; exact causal inputs still missing | **NOT MET — unverified claim rejected as proof** |
 | #10 filtered ORB | NIFTY original-log + initial and HF chain-completed Q4 diagnostics; timestamp/coverage-limited / not deep OTM | **NOT MET — rejected** |
 | #11 swing break call | NIFTY original-log + HF Q4 diagnostic; 18/18 exact but negative / not deep OTM | **NOT MET — rejected** |
 

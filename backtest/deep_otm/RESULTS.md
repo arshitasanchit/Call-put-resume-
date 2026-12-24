@@ -63,8 +63,9 @@ Each table uses the original log's `date` field. Max DD and worst trade are reco
 
 ## p123 unchanged-source offline cached rerun
 
-- Input positions: **479**; executed: **155**; skipped: **324** (**67.6409%**).
-- Executed put results: **58 wins / 97 losses, 37.4194% WR, −$14,435.00 net, PF 0.5209**.
+- Raw input rows: **492**; source parser excludes **13 zero-quantity rows**; analyzed/summary positions: **479**; executed: **155**; skipped: **324** (**67.6409%**).
+- The 13 omitted rows are exactly the zero-quantity rows; see `verification_8_9/data/p123_zero_quantity_rows.csv`.
+- Executed put results: **58 wins / 97 losses, 37.4194% WR, −$14,435.00 net, PF 0.5209**. This remains an offline cached result, not a new full genuine-data backtest; cache Greeks/OI are zero.
 - Premium paid: **$177,741.75**; recomputed proceeds: **$163,306.75**.
 - Skip reasons: no tradable strikes/liquidity filter **122**; premium exceeds limit **135**; no expirations available **60**; no expirations in 90–150 DTE **7**.
 - Executed date range: **2020-11-23 through 2025-11-17**.
@@ -88,15 +89,18 @@ Each table uses the original log's `date` field. Max DD and worst trade are reco
 - The difference is same-date ordering/pandas quicksort methodology, not a change to underlying position P&L. Do not force these values to be identical or hide the difference.
 - `aggregate_stats.csv` also contains a combined-return max-DD field and a zero proceeds field caused by an absent source field. The proceeds value above is recomputed as total cost + total put P&L.
 
-## Bhairava claim audit — not independent proof
+## Bhairava bounded real-data diagnostic and claim audit — not independent proof
 
+- Third-party Upstox 1-minute candles covered **24 exact contracts × 375 bars** through 2026-07-20; **13 claims** remain uncovered.
+- Entry close exactly matches the ledger in **5/24** cases; entry price is inside the entry bar in **23/24**; a candle-range entry → peak → exit sequence exists in **17/24**. Timestamp sensitivity gives **17/24, 17/24, 16/24** causal sequences at −1/raw/+1 minute.
+- A fixed-15-minute close replay on the covered subset gives 24/24 positive trades and +₹74,004.75 before costs, but it uses predetermined ledger entry times and a different exit rule; it is **not validation** of the source strategy.
 - README claim: **100% WR (37/37), 0.00% max drawdown, +980.3% ROI on INR 20,000**.
 - Included audit has **37 selected Monday rows** and a separate **15-row non-traded audit**, all marked `is_traded=False`.
 - `pts_captured` differs from `exit_px - start_px` by more than 0.02 in **15/37 rows**.
-- CSV-recomputed audit fields (not independent proof): 1-lot net ₹33,643.56; 20k net ₹196,058.72; 24-lot net ₹823,535.50; all shown as 37 wins / 0 losses. README displays the 20k claim as ₹196,058.72.
+- CSV-recomputed audit fields (not independent proof): 1-lot net ₹33,643.56; 20k net ₹196,058.72; CSV 24-lot field ₹823,535.50 and engine formula ₹790,055.50; all shown as 37 wins / 0 losses. README displays the 20k claim as ₹196,058.72.
 - Actual exit-based diagnostic using `(exit_px - start_px) * 75 - 65`: **37 wins / 0 losses, net ₹32,629.07, worst ₹115.00**.
 - Tier counts: OTM 2 (ATM ±100) **30**; ATM fallback **3**; near-OTM 1 fallback **4**.
-- Because sessions are selected and fields are inconsistent, this is **unverified and rejected as proof** of a high-WR strategy.
+- Because sessions are selected, fields are inconsistent, exact causal inputs are missing for all sessions, and the bounded candle diagnostic does not reproduce a causal strategy, this is **unverified and rejected as proof** of a high-WR strategy. See `verification_8_9/RESULTS.md`.
 
 ## Screened sources without a verified deep-OTM buying result
 

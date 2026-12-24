@@ -176,6 +176,16 @@ Scope: `arshitasanchit/Call-put-resume-`. Bot-1 ki purani detailed history puran
 - Full claim table and official links: `TECH_STACK_AUDIT.md`; memory: `memory/2026-12-24/promotional-tech-stack-audit.md`.
 - Substantive delivery: PR #1 commit `48017207a7bc27379b5cd4d6030f4efb6adbe76f`. Next resume step is authorized original-lake/full ThetaData/Bhairava causal data and a second genuinely different instrument. Multi-instrument gate **NOT MET**; bot **NOT_READY_NOT_APPROVED**.
 
+## 2026-12-24 — Candidates #8/#9 bounded genuine-data verification
+
+- #8 p123 ka 492→479 discrepancy resolve hua: source parser **13 zero-quantity rows** filter karta hai; **479 analyzed = 155 executed + 324 skipped**. Existing offline cached result **37.4194% WR / −$14,435.00 / PF 0.5209** preserve kiya, lekin ise new full genuine-data backtest mat mana. Cache Greeks/OI zero hain; actual input symbols ke liye complete authorized ThetaData coverage abhi missing hai.
+- #9 Bhairava ke liye HF range-request route se **24 exact contracts × 375 one-minute bars** ka derived coverage ledger banaya (2026-01-05 through 2026-07-20); **13 claims uncovered**. Raw 1-minute CSVs commit nahi kiye; restore manifest + hashes included hain. Third-party Upstox candles hain, official fill proof nahi.
+- Covered diagnostics: entry close exact **5/24**, entry in bar **23/24**, causal entry→peak→exit range sequence **17/24**. Timestamp sensitivity **17/24, 17/24, 16/24** at −1/raw/+1. Fixed-15m replay **24/24 positive / +₹74,004.75 before costs** sirf different-exit diagnostic hai, validation nahi.
+- Source engine arithmetic selected ledger se **₹33,643.56 / ₹196,058.72** reproduce hota hai, lekin `pts_captured` mismatch **15/37** aur `max_gain_pct <45` **22/37** rows me hain. **100% WR / 0% DD / +980.3% ROI claim unverified aur proof ke roop mein reject** rahi.
+- Bundle: `backtest/deep_otm/verification_8_9/`; staged evidence: `harness/data/deep_otm_verification_8_9.json`; memory: `memory/2026-12-24/deep-otm-verification-8-9.md`.
+- Verification: `python3 backtest/deep_otm/verification_8_9/scripts/verify_results.py --stage` → **PASS**; central `recompute_metrics.py` bhi **PASS**.
+- Resume point: #8 authorized ThetaData coverage; #9 raw constituents + complete exact-expiry chains + causal signal/exit rules + all sessions. Multi-instrument gate **NOT MET**; bot **NOT_READY_NOT_APPROVED**; no live trading.
+
 ## Resume point
 
 Authoritative exact next step: `STATE.json` → `next_action`. Detailed session logs: `memory/2026-12-24/`.

@@ -1,0 +1,290 @@
+{
+  "url": "https://huggingface.co/datasets/rissin/nse-options-intraday/resolve/main/upstox_intraday/NIFTY/NIFTY_2026.parquet?download=true",
+  "size": 394805617,
+  "columns": [
+    "date",
+    "expiry",
+    "strike",
+    "option_type",
+    "timestamp",
+    "open",
+    "high",
+    "low",
+    "close",
+    "volume"
+  ],
+  "range_requests": 20,
+  "bytes_downloaded": 160871738,
+  "groups": [
+    {
+      "row_group": 1,
+      "bytes_downloaded": 9313688,
+      "range_requests": 3,
+      "saved": [
+        {
+          "file": "2026-01-05_2026-01-06_26400_CE.csv",
+          "rows": 375,
+          "start": 1701518,
+          "end": 1701892
+        },
+        {
+          "file": "2026-04-13_2026-04-13_23900_PE.csv",
+          "rows": 375,
+          "start": 1755899,
+          "end": 1756273
+        }
+      ]
+    },
+    {
+      "row_group": 5,
+      "bytes_downloaded": 8862792,
+      "range_requests": 4,
+      "saved": [
+        {
+          "file": "2026-02-02_2026-02-03_24800_CE.csv",
+          "rows": 375,
+          "start": 5910080,
+          "end": 5910454
+        },
+        {
+          "file": "2026-04-20_2026-04-21_24350_CE.csv",
+          "rows": 375,
+          "start": 5441549,
+          "end": 5441923
+        }
+      ]
+    },
+    {
+      "row_group": 6,
+      "bytes_downloaded": 9017238,
+      "range_requests": 5,
+      "saved": [
+        {
+          "file": "2026-01-12_2026-01-13_25700_CE.csv",
+          "rows": 375,
+          "start": 7127732,
+          "end": 7128106
+        },
+        {
+          "file": "2026-05-18_2026-05-19_23600_CE.csv",
+          "rows": 375,
+          "start": 7329497,
+          "end": 7329871
+        }
+      ]
+    },
+    {
+      "row_group": 8,
+      "bytes_downloaded": 8733861,
+      "range_requests": 6,
+      "saved": [
+        {
+          "file": "2026-03-09_2026-03-10_23850_CE.csv",
+          "rows": 375,
+          "start": 8885074,
+          "end": 8885448
+        }
+      ]
+    },
+    {
+      "row_group": 9,
+      "bytes_downloaded": 9206841,
+      "range_requests": 7,
+      "saved": [
+        {
+          "file": "2026-02-16_2026-02-17_25350_CE.csv",
+          "rows": 375,
+          "start": 9534456,
+          "end": 9534830
+        },
+        {
+          "file": "2026-05-11_2026-05-12_23800_PE.csv",
+          "rows": 375,
+          "start": 9921149,
+          "end": 9921523
+        }
+      ]
+    },
+    {
+      "row_group": 10,
+      "bytes_downloaded": 9001498,
+      "range_requests": 8,
+      "saved": [
+        {
+          "file": "2026-05-25_2026-05-26_24050_CE.csv",
+          "rows": 375,
+          "start": 10851028,
+          "end": 10851402
+        }
+      ]
+    },
+    {
+      "row_group": 12,
+      "bytes_downloaded": 8864817,
+      "range_requests": 9,
+      "saved": [
+        {
+          "file": "2026-05-04_2026-05-05_24100_PE.csv",
+          "rows": 375,
+          "start": 12835680,
+          "end": 12836054
+        }
+      ]
+    },
+    {
+      "row_group": 15,
+      "bytes_downloaded": 8814949,
+      "range_requests": 10,
+      "saved": [
+        {
+          "file": "2026-03-02_2026-03-02_24750_CE.csv",
+          "rows": 375,
+          "start": 16063467,
+          "end": 16063841
+        }
+      ]
+    },
+    {
+      "row_group": 18,
+      "bytes_downloaded": 9172792,
+      "range_requests": 11,
+      "saved": [
+        {
+          "file": "2026-03-16_2026-03-17_23250_CE.csv",
+          "rows": 375,
+          "start": 19407958,
+          "end": 19408332
+        }
+      ]
+    },
+    {
+      "row_group": 19,
+      "bytes_downloaded": 9625095,
+      "range_requests": 12,
+      "saved": [
+        {
+          "file": "2026-03-30_2026-03-30_22350_PE.csv",
+          "rows": 375,
+          "start": 20797364,
+          "end": 20797738
+        }
+      ]
+    },
+    {
+      "row_group": 21,
+      "bytes_downloaded": 9099029,
+      "range_requests": 13,
+      "saved": [
+        {
+          "file": "2026-04-06_2026-04-07_22750_CE.csv",
+          "rows": 375,
+          "start": 23038873,
+          "end": 23039247
+        },
+        {
+          "file": "2026-04-27_2026-04-28_23950_PE.csv",
+          "rows": 375,
+          "start": 22569014,
+          "end": 22569388
+        }
+      ]
+    },
+    {
+      "row_group": 22,
+      "bytes_downloaded": 9413794,
+      "range_requests": 14,
+      "saved": [
+        {
+          "file": "2026-01-19_2026-01-20_25650_CE.csv",
+          "rows": 375,
+          "start": 23806691,
+          "end": 23807065
+        }
+      ]
+    },
+    {
+      "row_group": 26,
+      "bytes_downloaded": 8965399,
+      "range_requests": 15,
+      "saved": [
+        {
+          "file": "2026-02-23_2026-02-24_25750_CE.csv",
+          "rows": 375,
+          "start": 27655470,
+          "end": 27655844
+        }
+      ]
+    },
+    {
+      "row_group": 31,
+      "bytes_downloaded": 8414722,
+      "range_requests": 16,
+      "saved": [
+        {
+          "file": "2026-06-15_2026-06-16_23900_PE.csv",
+          "rows": 375,
+          "start": 32726997,
+          "end": 32727371
+        }
+      ]
+    },
+    {
+      "row_group": 33,
+      "bytes_downloaded": 8560313,
+      "range_requests": 17,
+      "saved": [
+        {
+          "file": "2026-06-01_2026-06-02_23500_PE.csv",
+          "rows": 375,
+          "start": 35176453,
+          "end": 35176827
+        }
+      ]
+    },
+    {
+      "row_group": 35,
+      "bytes_downloaded": 8447753,
+      "range_requests": 18,
+      "saved": [
+        {
+          "file": "2026-06-08_2026-06-09_23050_PE.csv",
+          "rows": 375,
+          "start": 36808567,
+          "end": 36808941
+        },
+        {
+          "file": "2026-07-13_2026-07-14_24150_CE.csv",
+          "rows": 375,
+          "start": 37246563,
+          "end": 37246937
+        }
+      ]
+    },
+    {
+      "row_group": 36,
+      "bytes_downloaded": 8844726,
+      "range_requests": 19,
+      "saved": [
+        {
+          "file": "2026-06-29_2026-06-30_24050_PE.csv",
+          "rows": 375,
+          "start": 37858107,
+          "end": 37858481
+        }
+      ]
+    },
+    {
+      "row_group": 37,
+      "bytes_downloaded": 8370163,
+      "range_requests": 20,
+      "saved": [
+        {
+          "file": "2026-07-20_2026-07-21_24300_CE.csv",
+          "rows": 375,
+          "start": 39632343,
+          "end": 39632717
+        }
+      ]
+    }
+  ]
+}

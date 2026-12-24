@@ -311,6 +311,15 @@ def main():
     candidates = {name: nifty_metrics(config) for name, config in NIFTY_SOURCES.items()}
     candidates["p123_options_backtesting"] = p123_metrics()
     candidates["bhairava-1dte-monday-555"] = bhairava_metrics()
+    verification_root = ROOT / "verification_8_9"
+    if (verification_root / "results" / "p123_audit.json").exists():
+        candidates["p123_options_backtesting"]["bounded_verification_audit"] = json.loads(
+            (verification_root / "results" / "p123_audit.json").read_text()
+        )
+    if (verification_root / "results" / "bhairava_summary.json").exists():
+        candidates["bhairava-1dte-monday-555"]["bounded_real_data_diagnostic"] = json.loads(
+            (verification_root / "results" / "bhairava_summary.json").read_text()
+        )
     chunk_root = ROOT / "kaggle_nifty_genuine_chunk"
     chunk_results = chunk_root / "results"
     chunk_variants = {}
@@ -401,8 +410,8 @@ def main():
                 },
                 "limitations": limitations[short_name],
             }
-        candidates["p123_options_backtesting"]["genuine_data_blocker"] = "Full ThetaData coverage is unavailable; the included cache is partial and is not a new full genuine-data backtest."
-        candidates["bhairava-1dte-monday-555"]["genuine_data_blocker"] = "Raw Top-10 constituent 1-minute data and complete option chains are unavailable; selected audit rows are not causal proof."
+        candidates["p123_options_backtesting"]["genuine_data_blocker"] = "Full ThetaData coverage is unavailable; the included cache is partial, its Greeks/OI are zero, and it is not a new full genuine-data backtest."
+        candidates["bhairava-1dte-monday-555"]["genuine_data_blocker"] = "Raw Top-10 constituent 1-minute data and complete exact-expiry chains for all 37 claims remain unavailable; the bounded 24-contract candle diagnostic is not causal proof."
     assert candidates["expiry-lottery-option-buy"]["trades"] == 108
     assert candidates["expiry-lottery-option-buy"]["wins"] == 18
     assert candidates["expiry-lottery-option-buy"]["losses"] == 90
@@ -426,12 +435,18 @@ def main():
     assert candidates["bhairava-1dte-monday-555"]["pts_captured_vs_exit_entry_mismatch_count"] == 15
     assert candidates["bhairava-1dte-monday-555"]["csv_recomputed_audit_fields"]["pnl_20k"]["net"] == 196058.72
     assert candidates["bhairava-1dte-monday-555"]["actual_exit_based_diagnostic"]["net"] == 32629.07
+    if "bounded_verification_audit" in candidates["p123_options_backtesting"]:
+        assert candidates["p123_options_backtesting"]["bounded_verification_audit"]["raw_input_rows"] == 492
+        assert candidates["p123_options_backtesting"]["bounded_verification_audit"]["zero_quantity_rows_excluded_by_source_parser"] == 13
+    if "bounded_real_data_diagnostic" in candidates["bhairava-1dte-monday-555"]:
+        assert candidates["bhairava-1dte-monday-555"]["bounded_real_data_diagnostic"]["covered_contracts"] == 24
+        assert candidates["bhairava-1dte-monday-555"]["bounded_real_data_diagnostic"]["causal_peak_then_exit"] == 17
     payload = {
         "research": "Deep OTM Leveraged Option Buying",
         "research_date": RESEARCH_DATE,
         "status": "research_screen_complete_no_verified_high_wr_deep_otm_buying_candidate",
         "bot_status": "NOT_READY_NOT_APPROVED",
-        "method": "Source inspection, original trade-log recomputation, and unchanged-source offline cached rerun; no independent full-period NSE option-chain backtest claimed.",
+        "method": "Source inspection, original trade-log recomputation, unchanged-source offline cached rerun, and bounded #8/#9 real-data diagnostics; no independent full-period or multi-instrument validation claimed.",
         "candidates": candidates,
         "screened_sources": SCREENED_SOURCES,
     }
