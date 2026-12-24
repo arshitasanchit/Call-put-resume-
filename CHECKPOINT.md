@@ -209,6 +209,14 @@ Scope: `arshitasanchit/Call-put-resume-`. Bot-1 ki purani detailed history puran
 - Substantive delivery commit: `efe07a3dc0178e4c167b364401c29b18a3d7a756`; exact resume metadata update follows; draft PR #1 branch `vibe/rulebook-72a178`.
 - **Decision:** #9 100% WR remains unverified/rejected as proof; #8 remains unverified; multi-instrument gate **NOT MET**; bot **NOT_READY_NOT_APPROVED**.
 
+## 2026-12-24 — YouTube data-source search follow-up
+
+- Naye YouTube results verify kiye: Data For Traders Upstox expired F&O API aur Dhan expired-options videos potential historical routes hain, lekin **free nahi maanenge**. Official Upstox docs expired-instruments APIs ko **Upstox Plus plan** ke liye exclusive batati hain; Dhan ko account/API access aur applicable data charges/pricing verify karni hogi.
+- Truly free/useful routes: NSE bhavcopy **EOD** data official daily cross-check/lot verification ke liye, aur limited **15-minute** Google Drive option-chart samples diagnostics ke liye. Dono exact 1-minute full-chain #9 backtest ka replacement nahi hain.
+- StocksRin/FNOAnalysis account/subscription signals hain; MaticAlgos direct pages private/unverified hain; webfun tutorial real-time/affiliated-broker account par depend karta hai. Inhe verified free historical source nahi mana.
+- Detailed links/table: `memory/2026-12-24/youtube-data-source-search.md`. Koi signup, payment, API key ya full download nahi kiya.
+- Current #9 free lead ab bhi public Kaggle raw-tick datasets hain; Dhan/Upstox sirf explicit user approval par authorized account route ho sakte hain. #9 100% WR claim unverified/rejected as proof; bot `NOT_READY_NOT_APPROVED`; multi-instrument gate `NOT_MET`.
+
 ## Resume point
 
 Authoritative exact next step: `STATE.json` → `next_action`. Detailed session logs: `memory/2026-12-24/`.

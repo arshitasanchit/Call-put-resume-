@@ -127,3 +127,9 @@ Full tables: `backtest/RESULTS.md`. Session evidence: `memory/2026-12-24/expiry-
 - #9 public raw-tick lead: `vaibhav9401/nifty-raw-ticks-2026-<date>` covers **7/8** previously uncovered dates; 2026-09-28 returned HTTP 403. Bounded time-sorted Range probes were used; no full multi-GB JSONL or raw tick rows were committed.
 - Six exact target metadata records were found. Dataset lot size **65** conflicts with the source engine **75**, so official NSE lot verification is required. Entry probes (2026-10-12 and 2026-11-16) are diagnostics only, not full-trade or 100% WR proof.
 - Evidence: `backtest/deep_otm/verification_8_9/data/free_source_search.json`; verifier `python3 backtest/deep_otm/verification_8_9/scripts/verify_free_source_search.py` → PASS. Multi-instrument gate **NOT MET**; bot **NOT_READY_NOT_APPROVED**.
+
+## YouTube data-source follow-up (2026-12-24)
+
+- YouTube se mile expired-data routes: Upstox expired-instruments APIs **Upstox Plus** ke liye exclusive hain; Dhan expired-options API account/API access aur pricing/coverage verification chahiye. Inhe free source nahi mana.
+- Free/useful alternatives: NSE bhavcopy **EOD** data official daily/lot cross-check ke liye; limited **15-minute** Drive samples sirf diagnostics ke liye. Exact #9 1-minute replay ka gap ab bhi open hai.
+- Detailed source table: `memory/2026-12-24/youtube-data-source-search.md`. #9 claim unverified/rejected as proof; multi-instrument gate **NOT MET**; bot **NOT_READY_NOT_APPROVED**.

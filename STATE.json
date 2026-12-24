@@ -1,11 +1,11 @@
 {
-  "last_exp": "free-source-search-and-bounded-entry-probes-8-9",
-  "next_exp": "bounded-free-source-full-replay-and-authorized-p123-coverage",
+  "last_exp": "youtube-data-source-search-8-9",
+  "next_exp": "authorized-expired-options-data-and-bounded-replay",
   "last_round_commit": "efe07a3dc0178e4c167b364401c29b18a3d7a756",
   "last_round_branch": "vibe/rulebook-72a178",
-  "next_action": "Free-source search is complete: public vaibhav9401 raw-tick datasets cover 7 of the 8 uncovered #9 dates (2026-09-28 was HTTP 403), and two bounded entry-minute probes were completed without full-file downloads. These are data-access leads and diagnostics only, not full-trade or 100% WR proof. Next: approve bounded range-based restore or provide authorized complete exact-expiry chains and all-session Top-10 constituents for #9; verify official NSE lot size (dataset metadata 65 versus source engine 75), causal post_surge/signal/exit/ratchet rules, fills and costs. #8 still requires authorized ThetaData/P123 actual-symbol coverage. Then validate a second genuinely different instrument (preferably four total) with OOS evidence. No payment, deployment or live trading. Bot remains NOT_READY_NOT_APPROVED.",
-  "pending_user": "For full #9 replay, approve bounded range-based restore from the public raw-tick source or provide authorized complete exact-expiry chains and all-session Top-10 constituent data. #8 requires authorized ThetaData/P123 coverage for the actual input symbols. Do not purchase data or act on the promotional ad without explicit approval.",
-  "data_status": "Original, extended and free-source #8/#9 evidence is delivered in PR #1. #8 remains not independently verified. #9 extended option coverage is 29/37 with 8 uncovered; public raw-tick leads cover 7 of those 8 dates, but full replay, official lot/fill/cost and causal signal validation remain incomplete. Entry probes do not prove 100% WR. Raw remote archives and raw 1-minute CSVs remain external; multi-instrument gate NOT MET; bot NOT_READY_NOT_APPROVED.",
+  "next_action": "Free-source search is complete: public vaibhav9401 raw-tick datasets cover 7 of the 8 uncovered #9 dates (2026-09-28 was HTTP 403), and two bounded entry-minute probes were completed without full-file downloads. These are data-access leads and diagnostics only, not full-trade or 100% WR proof. Next: approve bounded range-based restore or provide authorized complete exact-expiry chains and all-session Top-10 constituents for #9; verify official NSE lot size (dataset metadata 65 versus source engine 75), causal post_surge/signal/exit/ratchet rules, fills and costs. #8 still requires authorized ThetaData/P123 actual-symbol coverage. Then validate a second genuinely different instrument (preferably four total) with OOS evidence. No payment, deployment or live trading. Bot remains NOT_READY_NOT_APPROVED. YouTube follow-up complete: Upstox expired-instruments APIs require Upstox Plus; Dhan expired-options API needs account/API access and pricing/coverage verification. Free NSE bhavcopy is EOD-only and 15-minute Drive samples are insufficient for exact #9 1-minute replay. No payment/signup without explicit approval.",
+  "pending_user": "For full #9 replay, approve bounded range-based restore from the public raw-tick source or provide authorized complete exact-expiry chains and all-session Top-10 constituent data. #8 requires authorized ThetaData/P123 coverage for the actual input symbols. Do not purchase data or act on the promotional ad without explicit approval. If you want to pursue Dhan/Upstox expired-data APIs, explicitly approve the account/pricing/coverage check first; no purchase or signup has been performed.",
+  "data_status": "Original, extended and free-source #8/#9 evidence is delivered in PR #1. #8 remains not independently verified. #9 extended option coverage is 29/37 with 8 uncovered; public raw-tick leads cover 7 of those 8 dates, but full replay, official lot/fill/cost and causal signal validation remain incomplete. Entry probes do not prove 100% WR. Raw remote archives and raw 1-minute CSVs remain external; multi-instrument gate NOT MET; bot NOT_READY_NOT_APPROVED. YouTube source audit also complete: broker expired-data APIs are account/paid-gated; free NSE EOD and limited 15-minute samples do not close the #9 intraday gap.",
   "bot_status": "NOT_READY_NOT_APPROVED",
   "multi_instrument_gate": "minimum_2_preferably_4_consistent_results_required; candidates_1_to_11_not_met",
   "rulebook": "AGENTS.md",
@@ -256,6 +256,15 @@
       "causal_signal_exit_fill_cost_validation": "NOT_PASS",
       "delivery_commit": "efe07a3dc0178e4c167b364401c29b18a3d7a756"
     },
-    "staged_evidence_free_source": "harness/data/deep_otm_free_source_search.json"
+    "staged_evidence_free_source": "harness/data/deep_otm_free_source_search.json",
+    "youtube_followup": {
+      "status": "completed_free_vs_paid_source_audit_no_new_data_downloaded",
+      "memory": "memory/2026-12-24/youtube-data-source-search.md",
+      "upstox": "expired_instruments_require_upstox_plus_not_free",
+      "dhan": "expired_options_five_year_minute_ohlc_iv_oi_claim_requires_account_and_pricing_verification",
+      "nse": "free_eod_bhavcopy_for_official_crosscheck_not_1m_full_chain",
+      "limited_free_samples": "15_minute_drive_samples_not_sufficient_for_exact_9_replay",
+      "next_input": "Explicit user approval for Dhan pricing/exact-eight-date coverage check or bounded public raw-tick restore; no payment or signup without approval"
+    }
   }
 }

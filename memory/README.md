@@ -23,6 +23,7 @@ Har cheez jo hum kar rahe hain, yahan log hoti hai taaki naya session chat se na
 | 2026-12-24 | [deep-otm-verification-8-9.md](2026-12-24/deep-otm-verification-8-9.md) | #8 p123 parser/cache reconciliation and #9 Bhairava bounded Upstox 1m diagnostics, exact coverage, inconsistencies, verification and remaining data gates |
 | 2026-12-24 | [deep-otm-extended-verification.md](2026-12-24/deep-otm-extended-verification.md) | Extended #9 exact-contract coverage (29/37), second public parquet source (feed provenance not independently documented), four-session constituent pre-entry diagnostics, #8 focused actual-symbol search and remaining proof gates |
 | 2026-12-24 | [free-source-search-8-9.md](2026-12-24/free-source-search-8-9.md) | Free public raw-tick/YouTube source search for #8/#9, exact target metadata, bounded entry probes, lot/provenance caveats and remaining validation gates |
+| 2026-12-24 | [youtube-data-source-search.md](2026-12-24/youtube-data-source-search.md) | YouTube NIFTY options data sources: free NSE EOD/limited samples versus Upstox Plus and Dhan account/paid-plan routes, official documentation checks and resume gates |
 | 2026-12-24 | [resume-session-rules-audit.md](2026-12-24/resume-session-rules-audit.md) | Naye session ka repo-se resume aur AGENTS.md rules compliance audit (saare checks PASS) |
 | 2026-12-24 | [pre-continue-rules-memory-audit.md](2026-12-24/pre-continue-rules-memory-audit.md) | Pre-continue AGENTS.md rules, memory durability aur existing-settings audit |
 
