@@ -1,0 +1,201 @@
+{
+  "bundle": "backtest/deep_otm/hf_multi_expiry_q4/",
+  "status": "bounded_public_data_diagnostic_not_full_validation",
+  "raw_data_committed": false,
+  "coverage": {
+    "in_window_sessions": 61,
+    "lookback_days": 75,
+    "combined_rows": 3655189,
+    "duplicate_keys": 0,
+    "excluded_sessions": [
+      "2021-11-04"
+    ],
+    "count_correction": "Earlier 62 metadata count included 2021-12-31 outside the stated Q4 end date."
+  },
+  "inputs": {
+    "hf_option_files": 14,
+    "kaggle_files": 210,
+    "hf_index_sha256": "613864738250107807354c17c7092986960220ac3062b830c65cc5f9ec16fcf7",
+    "manifest": "data/input_manifest.json"
+  },
+  "variants": {
+    "filtered-orb_fixed_shift0": {
+      "strategy": "filtered-orb",
+      "metrics": {
+        "trades": 42,
+        "wins": 18,
+        "losses": 24,
+        "flat": 0,
+        "wr": 42.8571,
+        "net_pnl": -11110.32,
+        "gross_profit": 49319.52,
+        "gross_loss": 60429.84,
+        "profit_factor": 0.8161,
+        "max_drawdown": 23054.75,
+        "worst": -5978.67,
+        "best": 5284.88,
+        "exit_reasons": {
+          "spot back to OR mid": 19,
+          "spot target": 13,
+          "time": 4,
+          "trail": 3,
+          "premium stop": 3
+        }
+      },
+      "exact_original_matches": 3,
+      "exact_price_time_matches": 3,
+      "original_symbol_date_matches": 9,
+      "result_only_count": 39,
+      "original_only_count": 38
+    },
+    "filtered-orb_fixed_shift1": {
+      "strategy": "filtered-orb",
+      "metrics": {
+        "trades": 42,
+        "wins": 23,
+        "losses": 19,
+        "flat": 0,
+        "wr": 54.7619,
+        "net_pnl": 3788.71,
+        "gross_profit": 54135.39,
+        "gross_loss": 50346.68,
+        "profit_factor": 1.0753,
+        "max_drawdown": 24397.39,
+        "worst": -3619.13,
+        "best": 4663.41,
+        "exit_reasons": {
+          "spot target": 16,
+          "spot back to OR mid": 14,
+          "time": 5,
+          "trail": 4,
+          "premium stop": 3
+        }
+      },
+      "exact_original_matches": 16,
+      "exact_price_time_matches": 16,
+      "original_symbol_date_matches": 16,
+      "result_only_count": 26,
+      "original_only_count": 25
+    },
+    "filtered-orb_official_shift1": {
+      "strategy": "filtered-orb",
+      "metrics": {
+        "trades": 42,
+        "wins": 23,
+        "losses": 19,
+        "flat": 0,
+        "wr": 54.7619,
+        "net_pnl": 2457.08,
+        "gross_profit": 41392.17,
+        "gross_loss": 38935.09,
+        "profit_factor": 1.0631,
+        "max_drawdown": 18887.0,
+        "worst": -2794.83,
+        "best": 3576.35,
+        "exit_reasons": {
+          "spot target": 16,
+          "spot back to OR mid": 14,
+          "time": 5,
+          "trail": 4,
+          "premium stop": 3
+        }
+      },
+      "exact_original_matches": 0,
+      "exact_price_time_matches": 16,
+      "original_symbol_date_matches": 16,
+      "result_only_count": 26,
+      "original_only_count": 25
+    },
+    "swing-break_fixed_shift0": {
+      "strategy": "swing-break",
+      "metrics": {
+        "trades": 17,
+        "wins": 5,
+        "losses": 12,
+        "flat": 0,
+        "wr": 29.4118,
+        "net_pnl": -8876.53,
+        "gross_profit": 10471.54,
+        "gross_loss": 19348.07,
+        "profit_factor": 0.5412,
+        "max_drawdown": 10765.14,
+        "worst": -3551.92,
+        "best": 3597.95,
+        "exit_reasons": {
+          "below C": 11,
+          "1:2 target": 4,
+          "time": 2
+        }
+      },
+      "exact_original_matches": 1,
+      "exact_price_time_matches": 1,
+      "original_symbol_date_matches": 9,
+      "result_only_count": 16,
+      "original_only_count": 17
+    },
+    "swing-break_fixed_shift1": {
+      "strategy": "swing-break",
+      "metrics": {
+        "trades": 18,
+        "wins": 6,
+        "losses": 12,
+        "flat": 0,
+        "wr": 33.3333,
+        "net_pnl": -8333.14,
+        "gross_profit": 11926.76,
+        "gross_loss": 20259.9,
+        "profit_factor": 0.5887,
+        "max_drawdown": 9901.3,
+        "worst": -3671.01,
+        "best": 3523.93,
+        "exit_reasons": {
+          "below C": 10,
+          "1:2 target": 4,
+          "time": 4
+        }
+      },
+      "exact_original_matches": 18,
+      "exact_price_time_matches": 18,
+      "original_symbol_date_matches": 18,
+      "result_only_count": 0,
+      "original_only_count": 0
+    },
+    "swing-break_official_shift1": {
+      "strategy": "swing-break",
+      "metrics": {
+        "trades": 18,
+        "wins": 6,
+        "losses": 12,
+        "flat": 0,
+        "wr": 33.3333,
+        "net_pnl": -6606.03,
+        "gross_profit": 9109.12,
+        "gross_loss": 15715.15,
+        "profit_factor": 0.5796,
+        "max_drawdown": 7714.35,
+        "worst": -2834.74,
+        "best": 2699.83,
+        "exit_reasons": {
+          "below C": 10,
+          "1:2 target": 4,
+          "time": 4
+        }
+      },
+      "exact_original_matches": 0,
+      "exact_price_time_matches": 18,
+      "original_symbol_date_matches": 18,
+      "result_only_count": 0,
+      "original_only_count": 0
+    }
+  },
+  "original_comparisons_sha256": "9e64f3fa4c34d2f744fa32566cf58b004fa3f2a4b73ee5209df06679ef732bb2",
+  "source_manifest_sha256": "e9368bab7fee7bb294719566d7d5808def4b93bd2fadc5fd636f1c3f6df8065b",
+  "limitations": [
+    "Daily HF-decoded IndiaVIX is not original intraday lake VIX.",
+    "Full 252-sample IV-rank history and authorized original-lake futures/VIX are unavailable.",
+    "Public HF/Kaggle bars are not claimed as byte-identical original-lake data.",
+    "#10 is not deep OTM; #11 is not deep OTM.",
+    "Multi-instrument gate NOT MET; bot NOT_READY_NOT_APPROVED."
+  ],
+  "verification": "python3 backtest/deep_otm/hf_multi_expiry_q4/verify_results.py"
+}

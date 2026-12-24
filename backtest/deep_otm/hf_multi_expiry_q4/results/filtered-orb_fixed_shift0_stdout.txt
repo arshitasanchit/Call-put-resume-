@@ -1,0 +1,1 @@
+  skipped: {'no strike passes filters': 12, 'chase': 1, 'no chain': 2, 'no breakout': 1, 'iv rank': 2, 'gap': 1}

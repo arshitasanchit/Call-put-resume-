@@ -27,7 +27,10 @@ The original strategy repository's requirements point to `sachin80d/india-stockm
 
 ## Pending
 
-- Package the bounded scripts, URL/byte/SHA256 manifests, compact results and verifier under `backtest/deep_otm/hf_multi_expiry_q4/`; do not commit raw parquet/CSV archives.
+- Packaged the bounded scripts, URL/byte/SHA256 manifests, compact results and verifier under `backtest/deep_otm/hf_multi_expiry_q4/`; raw parquet/CSV archives are not committed.
+- `prepare_data.py` reproduced the same 75-day/3,655,189-row coverage with zero duplicate keys; the packaged #11 fixed_shift1 trade log was byte-identical to the verified result.
+- Compact verifier passes without raw data; with `HF_DIR` and `GENUINE_DATA`, all 14 HF files, NIFTY index and 210 Kaggle inputs also pass hash verification.
+- Coverage correction: the stated Q4 window contains **61** in-window sessions; the earlier metadata count of 62 included 2021-12-31 outside the end date. The 75-day lookback file is retained for expiry-label resolution.
 - Verify advertised tech-stack claims against official documentation/pricing; no signup, payment, DM, comment or app deployment.
 - Update `STATE.json`, `CHECKPOINT.md`, `RESTORE.md`, `STRATEGY_REGISTER.md`, `JOURNEY.md`, `harness/data/` and PR #1 after evidence packaging.
 - Bot remains `NOT_READY_NOT_APPROVED`; multi-instrument gate remains NOT MET; no live trading approved.
