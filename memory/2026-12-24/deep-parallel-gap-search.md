@@ -61,3 +61,5 @@ Substantive delivery commit: `9b7354b15ecec297b7b368b8c9213bd6bdc367b6`; exact r
 - The source `is_traded=False` rows mean **cash/no-trade**, not exchange holidays. Nine claimed dates overlap that source no-trade list: 2026-03-09, 04-06, 05-11, 05-18, 05-25, 06-01, 06-08, 06-15 and 07-27. This is a material ledger-consistency warning.
 - `post_surge`, Omega, ratchet exits, fills and costs remain unavailable because the source engine has no complete causal raw-data-to-signal implementation. These are pre-entry diagnostics, not a full backtest or proof of 100% WR.
 - Verification: `python3 backtest/deep_otm/verification_8_9/scripts/verify_all_constituents.py --stage` and raw addyfu/mirror hash verification → **PASS**. Staged evidence: `harness/data/deep_otm_all_constituents.json`; derived manifest: `data/all_constituents_derived_manifest.json`.
+
+Substantive delivery commit for combined constituent diagnostics: `dbcd79c8f8b2d2bca248cd6deb4cf51713217caf`; exact resume metadata update follows.
