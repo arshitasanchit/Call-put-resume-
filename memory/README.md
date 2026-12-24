@@ -18,6 +18,7 @@ Har cheez jo hum kar rahe hain, yahan log hoti hai taaki naya session chat se na
 | 2026-12-24 | [deep-otm-research.md](2026-12-24/deep-otm-research.md) | Deep-OTM research screen, candidates #6–#11, recomputed logs, offline cached rerun, claim audit, rejected sources and next evidence gate |
 | 2026-12-24 | [deep-otm-kaggle-nifty-chunk.md](2026-12-24/deep-otm-kaggle-nifty-chunk.md) | Candidate #6 bounded unchanged-source genuine NIFTY chunk, four variants, exact original match, official verification, timestamp sensitivity and resume point |
 | 2026-12-24 | [deep-otm-genuine-candidates.md](2026-12-24/deep-otm-genuine-candidates.md) | Candidates #7/#10/#11 bounded Q4 genuine NIFTY diagnostics, raw/F1+1 and fixed/official-lot results, original comparisons, coverage limits and #8/#9 data blockers |
+| 2026-12-24 | [deep-otm-hf-chain-completion.md](2026-12-24/deep-otm-hf-chain-completion.md) | HF multi-expiry chain recovery, #11 exact Q4 reproduction, #10 coverage-limited variants, #8/#9 blockers and original-lake data finding |
 | 2026-12-24 | [resume-session-rules-audit.md](2026-12-24/resume-session-rules-audit.md) | Naye session ka repo-se resume aur AGENTS.md rules compliance audit (saare checks PASS) |
 | 2026-12-24 | [pre-continue-rules-memory-audit.md](2026-12-24/pre-continue-rules-memory-audit.md) | Pre-continue AGENTS.md rules, memory durability aur existing-settings audit |
 
