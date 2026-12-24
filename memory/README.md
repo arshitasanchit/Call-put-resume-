@@ -26,6 +26,7 @@ Har cheez jo hum kar rahe hain, yahan log hoti hai taaki naya session chat se na
 | 2026-12-24 | [youtube-data-source-search.md](2026-12-24/youtube-data-source-search.md) | YouTube NIFTY options data sources: free NSE EOD/limited samples versus Upstox Plus and Dhan account/paid-plan routes, official documentation checks and resume gates |
 | 2026-12-24 | [addyfu-genuine-restoration.md](2026-12-24/addyfu-genuine-restoration.md) | Public addyfu 1-minute restoration for #9: 7 new exact contracts, 36/37 combined coverage, official NSE high/low/lot verification and remaining Nov 16 gate |
 | 2026-12-24 | [deep-parallel-gap-search.md](2026-12-24/deep-parallel-gap-search.md) | Bounded 20-worker/50-chunk public metadata search for remaining #8/#9 data gaps; explicit timeouts and fail-closed validation gates |
+| 2026-12-24 | [new-sandbox-resume.md](2026-12-24/new-sandbox-resume.md) | New-sandbox resume guide, restore scripts, sanitized search evidence, raw-data recovery policy and exact next actions |
 | 2026-12-24 | [resume-session-rules-audit.md](2026-12-24/resume-session-rules-audit.md) | Naye session ka repo-se resume aur AGENTS.md rules compliance audit (saare checks PASS) |
 | 2026-12-24 | [pre-continue-rules-memory-audit.md](2026-12-24/pre-continue-rules-memory-audit.md) | Pre-continue AGENTS.md rules, memory durability aur existing-settings audit |
 

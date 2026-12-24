@@ -154,3 +154,9 @@ Full tables: `backtest/RESULTS.md`. Session evidence: `memory/2026-12-24/expiry-
 - Evaluated source-invariant diagnostic passed **0 sessions at −1, raw and +1 minute**. Direction gate passed **15/31, 10/31, 13/32** respectively; velocity gate **0/31, 1/31, 1/32**. **17 shift failures** are preserved, not hidden.
 - Nine claimed dates overlap the source cash/no-trade list (`is_traded=False`): 2026-03-09, 04-06, 05-11, 05-18, 05-25, 06-01, 06-08, 06-15 and 07-27. This is a ledger-consistency warning, not an exchange-holiday claim.
 - Evidence: `backtest/deep_otm/verification_8_9/results/all_constituents/summary.json`; staged `harness/data/deep_otm_all_constituents.json`; verifier `verify_all_constituents.py --stage` → PASS. #9 remains unverified/rejected as proof; causal signal/exit/fill/cost implementation and multi-instrument/OOS gates remain open; bot **NOT_READY_NOT_APPROVED**.
+
+## New-sandbox resume bundle (2026-12-24)
+
+- Root `RESUME.md` + `scripts/verify_resume_bundle.py` added for one-command new-sandbox verification. Restore scripts for addyfu, mirror Top-10 and bounded public search are committed; sanitized 50-task search evidence is in `data/deep_parallel_search_results.json`.
+- `STATE.json` now points to `RESUME.md` and records the raw-data recovery policy. Raw archives/1-minute files remain external; new sandbox must restore targeted files through manifests with hash verification, never depend on old `/tmp` scratch.
+- Current next actions unchanged: #9 causal signal/exit/ratchet + warmup + fills/costs, #8 authorized ThetaData/P123 coverage, and minimum two (preferably four) instruments with OOS evidence. Bot remains **NOT_READY_NOT_APPROVED**.

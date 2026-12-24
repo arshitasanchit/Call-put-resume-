@@ -3,7 +3,7 @@
   "next_exp": "causal-bhairava-signal-spec-and-execution-validation",
   "last_round_commit": "dbcd79c8f8b2d2bca248cd6deb4cf51713217caf",
   "last_round_branch": "vibe/rulebook-72a178",
-  "next_action": "Combined constituent restore now covers file-level data for 37/37 claimed sessions: 31 addyfu minute files (295,757,751 bytes, release-digest verified) plus ten mirror Top-10 parquet files. 32 sessions have valid pre-entry evaluations; 2026-09-28 is partial; five early entries lack the required 30-minute warmup (2026-02-23, 04-20, 06-29, 10-12, 10-19), with 17 shift failures preserved. Evaluated source-invariant diagnostic passes 0 shifts at -1/raw/+1; direction gate 15/31, 10/31, 13/32 and velocity gate 0/31, 1/31, 1/32. Nine claimed dates overlap the source cash/no-trade list (is_traded=False is not an exchange holiday). Exact option-contract diagnostic coverage remains 37/37 and official NSE high/low/lot checks remain 8/8. Next: provide and verify the causal post_surge/signal/exit/ratchet specification and warmup rules without lookahead, then fills/costs and independent replay; #8 still requires authorized ThetaData/P123 actual-symbol coverage. Validate a second genuinely different instrument (preferably four total) with OOS evidence before bot readiness. No payment, deployment or live trading. Bot remains NOT_READY_NOT_APPROVED; multi-instrument gate NOT_MET.",
+  "next_action": "Combined constituent restore now covers file-level data for 37/37 claimed sessions: 31 addyfu minute files (295,757,751 bytes, release-digest verified) plus ten mirror Top-10 parquet files. 32 sessions have valid pre-entry evaluations; 2026-09-28 is partial; five early entries lack the required 30-minute warmup (2026-02-23, 04-20, 06-29, 10-12, 10-19), with 17 shift failures preserved. Evaluated source-invariant diagnostic passes 0 shifts at -1/raw/+1; direction gate 15/31, 10/31, 13/32 and velocity gate 0/31, 1/31, 1/32. Nine claimed dates overlap the source cash/no-trade list (is_traded=False is not an exchange holiday). Exact option-contract diagnostic coverage remains 37/37 and official NSE high/low/lot checks remain 8/8. Next: provide and verify the causal post_surge/signal/exit/ratchet specification and warmup rules without lookahead, then fills/costs and independent replay; #8 still requires authorized ThetaData/P123 actual-symbol coverage. Validate a second genuinely different instrument (preferably four total) with OOS evidence before bot readiness. No payment, deployment or live trading. Bot remains NOT_READY_NOT_APPROVED; multi-instrument gate NOT_MET. Naye sandbox/chat mein pehle RESUME.md padho; /tmp ya purane sandbox scratch par depend NAHI karna.",
   "pending_user": "Provide the causal Bhairava signal/exit/ratchet specification, warmup/lookback rules and authorized execution/fill/cost evidence; #8 still requires authorized ThetaData/P123 actual-symbol coverage. No payment, signup, deployment or live trading without explicit approval.",
   "data_status": "Original, extended, addyfu, VED and combined constituent #9 evidence is delivered in PR #1. Exact option-contract diagnostic coverage is 37/37; constituent source files cover 37/37 claimed sessions, with 32 evaluated, five early-warmup failures and one partial. Evaluated source-invariant diagnostic passes 0 shifts. #9 100% WR remains unverified/rejected as proof; #8 remains not independently verified. Raw remote archives and raw 1-minute CSVs remain external; multi-instrument gate NOT MET; bot NOT_READY_NOT_APPROVED.",
   "bot_status": "NOT_READY_NOT_APPROVED",
@@ -409,5 +409,23 @@
       "verifier": "python3 backtest/deep_otm/verification_8_9/scripts/verify_all_constituents.py --stage",
       "delivery_commit": "dbcd79c8f8b2d2bca248cd6deb4cf51713217caf"
     }
+  },
+  "resume_guide": "RESUME.md",
+  "resume_bundle_version": "2026-12-24-new-sandbox-v1",
+  "new_sandbox": {
+    "repository": "arshitasanchit/Call-put-resume-",
+    "pull_request": "https://github.com/arshitasanchit/Call-put-resume-/pull/1",
+    "branch": "vibe/rulebook-72a178",
+    "read_order": [
+      "AGENTS.md",
+      "STATE.json",
+      "STRATEGY_REGISTER.md",
+      "CHECKPOINT.md",
+      "RESTORE.md",
+      "memory/README.md",
+      "RESUME.md"
+    ],
+    "raw_data_policy": "Raw multi-GB archives and raw 1-minute files remain external; restore only targeted files using committed manifests and hash-verifying scripts. /tmp and old sandbox scratch are not dependencies.",
+    "verification_command": "python3 backtest/deep_otm/verification_8_9/scripts/verify_resume_bundle.py --stage"
   }
 }

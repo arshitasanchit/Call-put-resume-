@@ -1,0 +1,127 @@
+# New-sandbox resume guide
+
+Research date: 2026-12-24  
+Repository: `arshitasanchit/Call-put-resume-`  
+Draft PR: https://github.com/arshitasanchit/Call-put-resume-/pull/1  
+Branch: `vibe/rulebook-72a178`
+
+Ye guide naye sandbox/chat ke liye hai. Chat transcripts par depend NAHI karna; repo ke scripts, manifests, derived evidence aur memory logs se resume karna.
+
+## 1. Clone aur checkout
+
+```bash
+gh repo clone arshitasanchit/Call-put-resume- /workspace/github__arshitasanchit__Call-put-resume- -- --depth 1
+cd /workspace/github__arshitasanchit__Call-put-resume-
+gh pr checkout 1 --repo arshitasanchit/Call-put-resume-
+```
+
+Agar repo already cloned hai to `git fetch origin` ke baad usi PR checkout command se latest branch le lena. Clone mein TLS CA error aaye to environment ke proxy CA bundle ko `SSL_CERT_FILE` mein set karna; certificate verification disable NAHI karna.
+
+## 2. Pehle ye files padho
+
+1. `AGENTS.md` — common rulebook.
+2. `STATE.json` — exact current resume-point.
+3. `STRATEGY_REGISTER.md` — sab candidates ke results, coverage, capital aur limitations.
+4. `CHECKPOINT.md` — project diary.
+5. `RESTORE.md` — imported/unimportable data aur recovery ledger.
+6. `memory/README.md` aur `memory/2026-12-24/deep-parallel-gap-search.md` — latest detailed work log.
+7. `backtest/deep_otm/verification_8_9/README.md` — #8/#9 evidence aur reproduction details.
+8. `harness/data/` — staged machine-readable evidence.
+
+## 3. Current verified snapshot
+
+- #9 exact option-contract diagnostic coverage: **37/37**; causal entry→peak→exit **29/37**; official NSE high/low and lot checks for eight target dates **8/8**, lot **65**.
+- Combined Top-10 constituent source files cover **37/37 claimed sessions at file level**. **32 sessions** have valid pre-entry evaluations; **2026-09-28** is partial; five early entries lack the required 30-minute warmup: **2026-02-23, 04-20, 06-29, 10-12, 10-19**. **17 shift failures** are preserved.
+- Evaluated source-invariant diagnostic passes **0 shifts at −1/raw/+1 minute**. This is a pre-entry diagnostic, not a full causal backtest.
+- #9 100% WR claim remains **unverified/rejected as proof**. #8 p123 remains not independently verified. Bot is **NOT_READY_NOT_APPROVED**; multi-instrument gate is **NOT_MET**.
+- Raw multi-GB archives and raw 1-minute CSV/parquet files are intentionally **not committed**. Their URLs, byte counts and SHA256 hashes are in the manifests below.
+
+## 4. Offline verification — raw data ke bina
+
+From repository root:
+
+```bash
+python3 backtest/deep_otm/verification_8_9/scripts/verify_resume_bundle.py --stage
+python3 backtest/deep_otm/verification_8_9/scripts/verify_results.py --stage
+python3 backtest/deep_otm/verification_8_9/scripts/verify_extended_results.py --stage
+python3 backtest/deep_otm/verification_8_9/scripts/verify_free_source_search.py
+python3 backtest/deep_otm/verification_8_9/scripts/verify_addyfu_results.py --stage
+python3 backtest/deep_otm/verification_8_9/scripts/verify_ved_results.py --stage
+python3 backtest/deep_otm/verification_8_9/scripts/verify_all_constituents.py --stage
+python3 backtest/deep_otm/recompute_metrics.py
+```
+
+Sab commands ka expected result **PASS** hai. #9 ka claim phir bhi unverified rahega; verification data integrity/derived evidence check karta hai, strategy approval nahi.
+
+## 5. Raw data restore — jab genuinely required ho
+
+`/tmp` ya kisi purane sandbox ka scratch directory resume dependency nahi hai. Naye sandbox mein sirf targeted files restore karna; multi-GB wholesale download NAHI.
+
+### Restore manifests
+
+- Original/extended option contracts: `data/bhairava_contract_manifest.json`, `data/bhairava_extended_contract_manifest.json`, `source_manifest.json`, `extended_source_manifest.json`.
+- Addyfu options and official NSE files: `data/addyfu_download_manifest.json`, `data/addyfu_official_manifest.json`.
+- VED Nov-16 exact contract: `data/ved_download_manifest.json`.
+- Combined constituent inputs: `data/addyfu_minute_all_manifest.json`, `data/mvignesh_top10_manifest.json`.
+- Sanitized 50-task public search evidence: `data/deep_parallel_search_results.json` and `data/deep_parallel_search_manifest.json`.
+
+### Addyfu minute files
+
+```bash
+python3 backtest/deep_otm/verification_8_9/scripts/restore_addyfu_minute.py \
+  --output-dir /path/to/addyfu-minute-all \
+  --manifest-out /path/to/addyfu_minute_all_manifest.json \
+  --workers 4
+```
+
+Script release API SHA256 digest verify karta hai, monthly bounded chunks use karta hai aur maximum four concurrent downloads rakhta hai. Missing assets fail-closed record hote hain.
+
+### Mirror Top-10 files
+
+```bash
+python3 backtest/deep_otm/verification_8_9/scripts/restore_mvignesh_top10.py \
+  --output-dir /path/to/mvignesh-stocks \
+  --manifest-out /path/to/mvignesh_top10_manifest.json \
+  --workers 4
+```
+
+### VED live-expiry tar
+
+```bash
+gh release download data-v1 \
+  --repo Ved-Aghera-15/dhan-nifty-sensex-options-1min \
+  --pattern dhan_live_expiry_contracts.tar \
+  --dir /path/to/ved
+```
+
+The analyzer verifies the tar and member hashes before extraction.
+
+### Combined constituent analyzer
+
+Use a Python environment that already has pandas, numpy, scipy and pyarrow; do not install packages without approval.
+
+```bash
+ADDYFU_MINUTE_PARQUET_DIR=/path/to/addyfu-minute-all \
+ADDYFU_MINUTE_MANIFEST=/path/to/addyfu_minute_all_manifest.json \
+MVIGNESH_PARQUET_DIR=/path/to/mvignesh-stocks \
+MVIGNESH_MANIFEST=/path/to/mvignesh_top10_manifest.json \
+/path/to/python backtest/deep_otm/verification_8_9/scripts/analyze_all_constituents.py
+python3 backtest/deep_otm/verification_8_9/scripts/verify_all_constituents.py --stage
+```
+
+VED option analyzer ke liye exact environment variables aur command `backtest/deep_otm/verification_8_9/README.md` mein hain.
+
+## 6. Rules aur agla exact kaam
+
+- Metadata search: maximum **20 workers**, per-host caps; downloads: maximum **4 concurrent**, explicit timeouts, cache/resume checks.
+- Koi multi-GB wholesale download, CAPTCHA/login/access-control bypass, payment, signup, deployment ya live trading NAHI.
+- Missing prices, constituents, fills, lots, margins, costs ya causal rules invent NAHI; fail closed.
+- Har milestone par `STATE.json`, `CHECKPOINT.md`, `RESTORE.md`, `STRATEGY_REGISTER.md`, `harness/data/` aur `memory/` update; `[mid-round]` commits aur existing draft PR update.
+- Agla #9 gate: causal `post_surge`/signal/exit/ratchet specification, warmup/lookback rules without lookahead, fills/costs aur independent replay.
+- #8 ke liye authorized ThetaData/P123 actual-symbol coverage required.
+- Bot readiness ke liye minimum **2 genuinely different instruments, preferably 4**, consistent results aur OOS validation required.
+- Purani repo `arshitasanchit/-tradebot-call-put` ka full ~13.3 GB clone NAHI karna; targeted API/blob-less reads use karna. Uske existing draft PR #17 ko bhi latest evidence ke saath update karna ho to pehle uski branch/head verify karna.
+
+## 7. Delivery
+
+Naya kaam isi targeted draft PR #1 ke `vibe/rulebook-72a178` branch par update karna. Direct `main`/`master` push NAHI. Har delivery ke baad PR head, body, verifiers aur secret/raw-artifact scans verify karna.

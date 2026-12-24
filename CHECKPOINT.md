@@ -247,6 +247,13 @@ Scope: `arshitasanchit/Call-put-resume-`. Bot-1 ki purani detailed history puran
 - Verifier: `python3 backtest/deep_otm/verification_8_9/scripts/verify_all_constituents.py --stage` and raw addyfu/mirror hash checks → **PASS**. Staged evidence: `harness/data/deep_otm_all_constituents.json`; memory: `memory/2026-12-24/deep-parallel-gap-search.md`.
 - **Decision:** source-data coverage improved substantially, but #9 remains **unverified/rejected as proof**. Causal signal specification, early-warmup handling, ratchet exits, fills/costs, #8 authorized coverage and multi-instrument/OOS gates remain open. Bot **NOT_READY_NOT_APPROVED**.
 
+## 2026-12-24 — New-sandbox resume bundle
+
+- Root `RESUME.md` banaya: clone/checkout, read order, current snapshot, offline verifiers, targeted raw restore commands, rules aur delivery steps. Naya session chats ya purane `/tmp` scratch par depend NAHI karega.
+- Naye recovery scripts add kiye: `restore_addyfu_minute.py`, `restore_mvignesh_top10.py`, `search_deep_gaps.py` aur `verify_resume_bundle.py`. Sanitized 50-task metadata results bhi `data/deep_parallel_search_results.json` mein store kiye; koi market-data rows/credentials/raw parquet commit nahi hue.
+- `STATE.json`, `README.md`, `RESTORE.md`, `STRATEGY_REGISTER.md` aur `memory/README.md` resume guide se link hue; detailed log `memory/2026-12-24/new-sandbox-resume.md` mein hai.
+- Verification: `python3 backtest/deep_otm/verification_8_9/scripts/verify_resume_bundle.py --stage` aur saare purane/naye raw/derived verifiers → **PASS**. Current resume-point aur next gates wahi rahenge: #9 causal signal/warmup/fills/costs, #8 authorized coverage, multi-instrument/OOS gate.
+
 ## Resume point
 
 Authoritative exact next step: `STATE.json` → `next_action`. Detailed session logs: `memory/2026-12-24/`.

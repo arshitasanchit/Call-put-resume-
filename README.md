@@ -4,7 +4,7 @@ Is repository ka purpose current NIFTY expiry-day short-put work aur deep-OTM re
 
 ## Rulebook & resume
 
-- Pehle `AGENTS.md` (common rulebook), `STATE.json` (exact resume-point) aur `memory/README.md` padho.
+- Pehle `RESUME.md` (new-sandbox bootstrap), `AGENTS.md` (common rulebook), `STATE.json` (exact resume-point) aur `memory/README.md` padho.
 - Naye rules `AGENTS.md` me add honge; har kaam ka detailed log `memory/YYYY-MM-DD/` me rahega.
 - `CHECKPOINT.md` = diary, `RESTORE.md` = import/recovery ledger, `harness/data/` = staged evidence.
 - `STRATEGY_REGISTER.md` = sab strategies ke tests, coverage, results, capital aur next steps ka central register.
@@ -18,13 +18,14 @@ Is repository ka purpose current NIFTY expiry-day short-put work aur deep-OTM re
 
 ## Start yahan se
 
-1. `STRATEGY.md` — exact expiry-put rules, assumptions, lot sizes.
-2. `backtest/RESULTS.md` — verified 2020–2024 aggregate results aur conclusion.
-3. `backtest/README.md` — scripts, data restore aur rerun instructions.
-4. `backtest/options_lab/RESULTS.md` — candidate #1 exact backtest 2017–2026 with coverage and holdout.
-5. `chats/` — dono original chat transcripts, secret-scan ke baad.
-6. `backtest/psar/RESULTS.md` — candidate #5 PSAR bounded rerun, year-wise results, capital guidance aur data-coverage limitations.
-7. `backtest/deep_otm/RESULTS.md` — deep-OTM research screen, candidates #6–#11, recomputed logs, claim audit aur rejected sources.
+1. `RESUME.md` — naye sandbox/chat ke liye clone, restore, verification aur exact resume steps.
+2. `STRATEGY.md` — exact expiry-put rules, assumptions, lot sizes.
+3. `backtest/RESULTS.md` — verified 2020–2024 aggregate results aur conclusion.
+4. `backtest/README.md` — scripts, data restore aur rerun instructions.
+5. `backtest/options_lab/RESULTS.md` — candidate #1 exact backtest 2017–2026 with coverage and holdout.
+6. `chats/` — dono original chat transcripts, secret-scan ke baad.
+7. `backtest/psar/RESULTS.md` — candidate #5 PSAR bounded rerun, year-wise results, capital guidance aur data-coverage limitations.
+8. `backtest/deep_otm/RESULTS.md` — deep-OTM research screen, candidates #6–#11, recomputed logs, claim audit aur rejected sources.
 
 ## Current verified snapshot
 
