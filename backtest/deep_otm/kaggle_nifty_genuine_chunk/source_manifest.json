@@ -1,0 +1,86 @@
+{
+  "strategy": "expiry-lottery-option-buy",
+  "source_commit": "f604428801c86eeb5807e729c1ed82e035f24f4a",
+  "source_files": [
+    {
+      "path": "source/strategies/costs.py",
+      "bytes": 3084,
+      "sha256": "1ac3753d7a4ddd36fab88a68410d48c17b57c7b9c6d415fdc62ad94c33f978a3"
+    },
+    {
+      "path": "source/strategies/expiry-lottery-option-buy/backtest.py",
+      "bytes": 4442,
+      "sha256": "77817fecfb968a33468a7e44c180cfbc4114d16c53149ff2777be5c7817a229d"
+    },
+    {
+      "path": "source/strategies/expiry-lottery-option-buy/strategy.json",
+      "bytes": 1796,
+      "sha256": "673b458be05b648cf5076202edf782af6278f4b96675319d26ff2106a9433808"
+    },
+    {
+      "path": "source/strategies/fut_common.py",
+      "bytes": 17300,
+      "sha256": "9993e5ec00f95e96d25862fcc132ced82e522caeabc6463509f78b3cf79daf61"
+    },
+    {
+      "path": "source/strategies/greeks.py",
+      "bytes": 1621,
+      "sha256": "6e569eda3d272b8ff9c625efc222ecd197f410e80539b067ebf82c8610a702c2"
+    },
+    {
+      "path": "source/strategies/intra_options.py",
+      "bytes": 6141,
+      "sha256": "1c612196eaf1edc21d6a831a3c53fcdbe2200b69b0917d2ef8c480c5df6d058f"
+    },
+    {
+      "path": "source/strategies/listed_expiries.py",
+      "bytes": 241,
+      "sha256": "ab9f33914492b4dc793f4856ea9d16361102bb4960ba038a9f28b06f2b74972c"
+    },
+    {
+      "path": "source/strategies/nse_fo_bhavcopy.py",
+      "bytes": 247,
+      "sha256": "d7b0e0d70f4632df43ad794e0e9c8af4bde3da7ed95c205e182fe9064761b60d"
+    },
+    {
+      "path": "source/strategies/nse_participant_oi.py",
+      "bytes": 212,
+      "sha256": "8fb72dd7f95a1d018a7fc06230298f4db4b986a2d33f3cdae51c8831d4a33e9e"
+    },
+    {
+      "path": "source/strategies/pos_options.py",
+      "bytes": 8195,
+      "sha256": "471207ee63df6ecc7ddbd9aa9028acbdbf2eb353b26c22c9def9e33497ab55e8"
+    },
+    {
+      "path": "source/strategies/ta.py",
+      "bytes": 4212,
+      "sha256": "f33867747991e7b58faf9dc184e60e645ffdab5f903e1ac8fcad8f71c5a359c0"
+    },
+    {
+      "path": "run_kaggle_nifty.py",
+      "bytes": 5661,
+      "sha256": "b87e69f43f682b19a168f15d94017eeb1f318a7bd24ccae7cc35fe5e76fe209d"
+    },
+    {
+      "path": "verify_official.py",
+      "bytes": 7797,
+      "sha256": "cb5603b4fa15d5ce611d813817a366c4ecfb75684bd47a6fdcc8027115b9bd36"
+    },
+    {
+      "path": "compare_original.py",
+      "bytes": 4400,
+      "sha256": "e0198729f9a78a2365671e99e96e15f315f95d66471365fa814022145c5a91dc"
+    },
+    {
+      "path": "verify_results.py",
+      "bytes": 3114,
+      "sha256": "b1d3e51efd2d01d7e83aab0707cafe14210e8ef4b627797038712ef960ddc06e"
+    }
+  ],
+  "raw_market_data_committed": false,
+  "input_manifests": [
+    "data/kaggle_input_manifest.json",
+    "data/official_input_manifest.json"
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "original_trades": [
+    {
+      "date": "2021-10-14",
+      "entry_time": "2021-10-14 14:05:00",
+      "exit_time": "2021-10-14 15:25:00",
+      "side": "long",
+      "exit_reason": "time",
+      "symbol": "NIFTY14OCT2118350CE",
+      "qty": "130",
+      "orders": "2",
+      "entry_px": "3.9",
+      "exit_px": "0.05",
+      "gross_pnl": "-500.5",
+      "slippage": "7.32",
+      "brokerage": "47.2",
+      "taxes": "0.34",
+      "net_pnl": "-555.36",
+      "margin": "507"
+    },
+    {
+      "date": "2021-10-21",
+      "entry_time": "2021-10-21 14:05:00",
+      "exit_time": "2021-10-21 15:25:00",
+      "side": "long",
+      "exit_reason": "time",
+      "symbol": "NIFTY21OCT2118000PE",
+      "qty": "130",
+      "orders": "2",
+      "entry_px": "7.4",
+      "exit_px": "0.05",
+      "gross_pnl": "-955.5",
+      "slippage": "7.32",
+      "brokerage": "47.2",
+      "taxes": "0.64",
+      "net_pnl": "-1010.66",
+      "margin": "962"
+    },
+    {
+      "date": "2021-10-28",
+      "entry_time": "2021-10-28 14:01:00",
+      "exit_time": "2021-10-28 15:25:00",
+      "side": "long",
+      "exit_reason": "time",
+      "symbol": "NIFTY28OCT2117850PE",
+      "qty": "130",
+      "orders": "2",
+      "entry_px": "4.65",
+      "exit_px": "1.1",
+      "gross_pnl": "-461.5",
+      "slippage": "7.32",
+      "brokerage": "47.2",
+      "taxes": "0.56",
+      "net_pnl": "-516.58",
+      "margin": "604"
+    },
+    {
+      "date": "2021-11-03",
+      "entry_time": "2021-11-03 14:29:00",
+      "exit_time": "2021-11-03 15:25:00",
+      "side": "long",
+      "exit_reason": "time",
+      "symbol": "NIFTY03NOV2117700PE",
+      "qty": "130",
+      "orders": "2",
+      "entry_px": "3.9",
+      "exit_px": "0.05",
+      "gross_pnl": "-500.5",
+      "slippage": "7.32",
+      "brokerage": "47.2",
+      "taxes": "0.34",
+      "net_pnl": "-555.36",
+      "margin": "507"
+    },
+    {
+      "date": "2021-11-11",
+      "entry_time": "2021-11-11 14:11:00",
+      "exit_time": "2021-11-11 15:25:00",
+      "side": "long",
+      "exit_reason": "time",
+      "symbol": "NIFTY11NOV2117700PE",
+      "qty": "130",
+      "orders": "2",
+      "entry_px": "3.95",
+      "exit_px": "0.05",
+      "gross_pnl": "-507.0",
+      "slippage": "7.32",
+      "brokerage": "47.2",
+      "taxes": "0.35",
+      "net_pnl": "-561.87",
+      "margin": "514"
+    },
+    {
+      "date": "2021-11-25",
+      "entry_time": "2021-11-25 14:26:00",
+      "exit_time": "2021-11-25 15:25:00",
+      "side": "long",
+      "exit_reason": "time",
+      "symbol": "NIFTY25NOV2117600CE",
+      "qty": "130",
+      "orders": "2",
+      "entry_px": "4.5",
+      "exit_px": "0.05",
+      "gross_pnl": "-578.5",
+      "slippage": "7.32",
+      "brokerage": "47.2",
+      "taxes": "0.39",
+      "net_pnl": "-633.41",
+      "margin": "585"
+    }
+  ],
+  "variants": {
+    "fixed_shift0": {
+      "trades": 7,
+      "wins": 0,
+      "losses": 7,
+      "net_pnl": -3842.8,
+      "original_symbol_date_matches": 6,
+      "exact_original_matches": 0,
+      "exact_original_dates": [],
+      "exact_price_time_matches": 0,
+      "exact_price_time_dates": [],
+      "result_only": [
+        {
+          "date": "2021-12-02",
+          "symbol": "NIFTY02DEC2117400CE",
+          "entry_time": "2021-12-02 14:30:00",
+          "net_pnl": "-113.62"
+        }
+      ],
+      "original_only": []
+    },
+    "fixed_shift1": {
+      "trades": 6,
+      "wins": 0,
+      "losses": 6,
+      "net_pnl": -3833.24,
+      "original_symbol_date_matches": 6,
+      "exact_original_matches": 6,
+      "exact_original_dates": [
+        "2021-10-14",
+        "2021-10-21",
+        "2021-10-28",
+        "2021-11-03",
+        "2021-11-11",
+        "2021-11-25"
+      ],
+      "exact_price_time_matches": 6,
+      "exact_price_time_dates": [
+        "2021-10-14",
+        "2021-10-21",
+        "2021-10-28",
+        "2021-11-03",
+        "2021-11-11",
+        "2021-11-25"
+      ],
+      "result_only": [],
+      "original_only": []
+    },
+    "official_shift0": {
+      "trades": 7,
+      "wins": 0,
+      "losses": 7,
+      "net_pnl": -3032.23,
+      "original_symbol_date_matches": 6,
+      "exact_original_matches": 0,
+      "exact_original_dates": [],
+      "exact_price_time_matches": 0,
+      "exact_price_time_dates": [],
+      "result_only": [
+        {
+          "date": "2021-12-02",
+          "symbol": "NIFTY02DEC2117400CE",
+          "entry_time": "2021-12-02 14:30:00",
+          "net_pnl": "-98.29"
+        }
+      ],
+      "original_only": []
+    },
+    "official_shift1": {
+      "trades": 6,
+      "wins": 0,
+      "losses": 6,
+      "net_pnl": -3014.0,
+      "original_symbol_date_matches": 6,
+      "exact_original_matches": 0,
+      "exact_original_dates": [],
+      "exact_price_time_matches": 6,
+      "exact_price_time_dates": [
+        "2021-10-14",
+        "2021-10-21",
+        "2021-10-28",
+        "2021-11-03",
+        "2021-11-11",
+        "2021-11-25"
+      ],
+      "result_only": [],
+      "original_only": []
+    }
+  },
+  "breakout_ledger": [
+    {
+      "date": "2021-10-14",
+      "raw_first_breakout": "2021-10-14 14:04:00",
+      "f1_plus1_first_breakout": "2021-10-14 14:05:00"
+    },
+    {
+      "date": "2021-10-21",
+      "raw_first_breakout": "2021-10-21 14:04:00",
+      "f1_plus1_first_breakout": "2021-10-21 14:05:00"
+    },
+    {
+      "date": "2021-10-28",
+      "raw_first_breakout": "2021-10-28 14:00:00",
+      "f1_plus1_first_breakout": "2021-10-28 14:01:00"
+    },
+    {
+      "date": "2021-11-03",
+      "raw_first_breakout": "2021-11-03 14:28:00",
+      "f1_plus1_first_breakout": "2021-11-03 14:29:00"
+    },
+    {
+      "date": "2021-11-11",
+      "raw_first_breakout": "2021-11-11 14:10:00",
+      "f1_plus1_first_breakout": "2021-11-11 14:11:00"
+    },
+    {
+      "date": "2021-11-18",
+      "raw_first_breakout": null,
+      "f1_plus1_first_breakout": null
+    },
+    {
+      "date": "2021-11-25",
+      "raw_first_breakout": "2021-11-25 14:25:00",
+      "f1_plus1_first_breakout": "2021-11-25 14:26:00"
+    },
+    {
+      "date": "2021-12-02",
+      "raw_first_breakout": "2021-12-02 14:30:00",
+      "f1_plus1_first_breakout": "2021-12-02 14:31:00"
+    },
+    {
+      "date": "2021-12-09",
+      "raw_first_breakout": null,
+      "f1_plus1_first_breakout": null
+    },
+    {
+      "date": "2021-12-16",
+      "raw_first_breakout": "2021-12-16 14:45:00",
+      "f1_plus1_first_breakout": "2021-12-16 14:46:00"
+    },
+    {
+      "date": "2021-12-23",
+      "raw_first_breakout": null,
+      "f1_plus1_first_breakout": null
+    },
+    {
+      "date": "2021-12-30",
+      "raw_first_breakout": null,
+      "f1_plus1_first_breakout": null
+    }
+  ]
+}

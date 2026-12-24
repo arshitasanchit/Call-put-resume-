@@ -128,6 +128,18 @@ Scope: `arshitasanchit/Call-put-resume-`. Bot-1 ki purani detailed history puran
 - Verification: `python3 backtest/deep_otm/recompute_metrics.py` → **VERIFIED: deep-OTM research metrics, year-wise results, and source hashes match**.
 - Substantive delivery: PR #1 commit `d5f379847c784dd44725527b0051cb93364f73d4`; PR #17 commit `391e047506d64092db29b8e84cb7009f8b9beeeb`; all 42 files verified byte-for-byte on both branches. This metadata update records the exact resume-point.
 
+## 2026-12-24 — Candidate #6 bounded genuine NIFTY chunk
+
+- Recreated and verified the previously uncommitted bounded #6 genuine-data chunk after the sandbox reset; no full 13.3 GB old-repo clone was made.
+- Unchanged source commit `f604428801c86eeb5807e729c1ed82e035f24f4a`; local adapter changed data loading only. Coverage: **12 NIFTY expiry sessions, 2021-10-14 through 2021-12-30**, using Kaggle individual CSVs plus official NSE F&O bhavcopy verification.
+- Variant results: `fixed_shift0` **7 trades / 0 wins / −₹3,842.80**; `fixed_shift1` **6 / 0 / −₹3,833.24**; `official_shift0` **7 / 0 / −₹3,032.23**; `official_shift1` **6 / 0 / −₹3,014.00**. Original window log: **6 trades / 0 wins / −₹3,833.24**.
+- `fixed_shift1` exactly reproduces all **6/6** original trades including qty/net. `official_shift1` matches all 6 on time/side/prices/exit reason; qty/net differ because verified official NSE lot 50 replaces source fixed 65.
+- Timestamp sensitivity retained: raw variants add a `2021-12-02` trade at `14:30:00`; F1 +1 moves first breakout to `14:31:00`, outside `ENTRY_END=14:30:00`. Earlier transcript claim of 7 trades in both variants was incorrect; raw has 7, F1 +1 has 6.
+- Official verification: **13/13** traded-contract HIGH/LOW matches; **12/12** session near-month futures HIGH/LOW matches; derived lots consistent with NSE lot **50**.
+- Bundle: `backtest/deep_otm/kaggle_nifty_genuine_chunk/`; staged evidence: `harness/data/deep_otm_kaggle_nifty_chunk.json`; memory: `memory/2026-12-24/deep-otm-kaggle-nifty-chunk.md`.
+- Verification: `python3 backtest/deep_otm/kaggle_nifty_genuine_chunk/verify_results.py` → **VERIFIED: variant metrics, original comparisons, official checks, and source hashes match**.
+- Status: #6 remains rejected for negative expectancy; multi-instrument gate **NOT MET**; bot **NOT_READY_NOT_APPROVED**; no live trading approved.
+
 ## Resume point
 
 Authoritative exact next step: `STATE.json` → `next_action`. Detailed session logs: `memory/2026-12-24/`.

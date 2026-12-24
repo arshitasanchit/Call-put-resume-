@@ -113,6 +113,23 @@ Each table uses the original log's `date` field. Max DD and worst trade are reco
 | [Cao-YMGG/Zero-or-Hero](https://github.com/Cao-YMGG/Zero-or-Hero) | not_verified_here | SPY paper-trading repository; not an independently verified NSE deep-OTM backtest. |
 | [M0-AR/price-action-zero-to-hero-live-benchmark-2026](https://github.com/M0-AR/price-action-zero-to-hero-live-benchmark-2026) | equities_not_options | Price-action equity benchmark, not an options-buying strategy. |
 
+## #6 bounded genuine-data NIFTY chunk (2026-12-24)
+
+Unchanged source at commit `f604428801c86eeb5807e729c1ed82e035f24f4a`, local data adapter only, **12 NIFTY expiry sessions from 2021-10-14 through 2021-12-30**. Kaggle individual CSVs were verified against official NSE F&O bhavcopy; raw CSVs/archives are not committed.
+
+| Variant | Lot / F1 timestamps | Trades | Wins / losses | Net P&L |
+|---|---|---:|---:|---:|
+| `fixed_shift0` | Source fixed 65 × 2 = 130 / raw | 7 | 0 / 7 | −₹3,842.80 |
+| `fixed_shift1` | Source fixed 65 × 2 = 130 / F1 +1 minute | 6 | 0 / 6 | −₹3,833.24 |
+| `official_shift0` | Official NSE lot 50 × 2 = 100 / raw | 7 | 0 / 7 | −₹3,032.23 |
+| `official_shift1` | Official NSE lot 50 × 2 = 100 / F1 +1 minute | 6 | 0 / 6 | −₹3,014.00 |
+
+- Original log in this window: **6 trades, 0 wins / 6 losses, −₹3,833.24**. `fixed_shift1` exactly reproduces all **6/6** original trades; `official_shift1` matches all 6 on entry/exit time, side, prices and exit reason, with qty/net differing because official lot 50 replaces source fixed 65.
+- Timestamp sensitivity: raw variants include an additional `2021-12-02` trade at `14:30:00`; F1 +1 moves first breakout to `14:31:00`, outside `ENTRY_END=14:30:00`, so it is excluded.
+- Official verification: **13/13** traded-contract HIGH/LOW matches; **12/12** session near-month futures HIGH/LOW matches; derived lots consistent with NSE lot **50**.
+- Evidence: `backtest/deep_otm/kaggle_nifty_genuine_chunk/` and `harness/data/deep_otm_kaggle_nifty_chunk.json`. Standalone verifier: `python3 backtest/deep_otm/kaggle_nifty_genuine_chunk/verify_results.py`.
+- Limitation: bounded single-underlying chunk only; not full-period, multi-instrument, OOS, or live-trading proof.
+
 ## Final research decision
 
-No candidate in this screen passes the deep-OTM high-WR evidence gate or the multi-instrument/bot-ready gate. The correct next step is to obtain genuine full-period NSE deep-OTM option-chain data and run a causal, costed, fail-closed test on at least two (preferably four) instruments with out-of-sample validation. Until then: **research only; bot `NOT_READY_NOT_APPROVED`; no live trading approved**.
+No candidate in this screen passes the deep-OTM high-WR evidence gate or the multi-instrument/bot-ready gate. Candidate #6 now also has a verified bounded 12-session genuine NIFTY chunk, but it is negative and does not change the decision. The correct next step is to expand bounded genuine NIFTY chunks only for diagnostics and to obtain genuine full-period NSE deep-OTM option-chain data for a second genuinely different instrument, then run causal, costed, fail-closed tests on at least two (preferably four) instruments with out-of-sample validation. Until then: **research only; bot `NOT_READY_NOT_APPROVED`; no live trading approved**.

@@ -91,6 +91,73 @@
           "max_drawdown": 7317.14,
           "worst": -1316.1
         }
+      },
+      "bounded_genuine_data_chunk": {
+        "status": "bounded_genuine_data_chunk_complete_negative_not_full_validation",
+        "bundle": "backtest/deep_otm/kaggle_nifty_genuine_chunk/",
+        "staged_evidence": "harness/data/deep_otm_kaggle_nifty_chunk.json",
+        "source_commit": "f604428801c86eeb5807e729c1ed82e035f24f4a",
+        "strategy_rules_unchanged": true,
+        "adapter_scope": "local data loading only",
+        "sessions": 12,
+        "date_min": "2021-10-14",
+        "date_max": "2021-12-30",
+        "variants": {
+          "fixed_shift0": {
+            "trades": 7,
+            "wins": 0,
+            "losses": 7,
+            "net_pnl_inr": -3842.8,
+            "lot": "source fixed 65 x 2 = 130",
+            "f1_timestamps": "raw"
+          },
+          "fixed_shift1": {
+            "trades": 6,
+            "wins": 0,
+            "losses": 6,
+            "net_pnl_inr": -3833.24,
+            "lot": "source fixed 65 x 2 = 130",
+            "f1_timestamps": "plus 1 minute",
+            "exact_original_matches": 6
+          },
+          "official_shift0": {
+            "trades": 7,
+            "wins": 0,
+            "losses": 7,
+            "net_pnl_inr": -3032.23,
+            "lot": "official NSE lot 50 x 2 = 100",
+            "f1_timestamps": "raw"
+          },
+          "official_shift1": {
+            "trades": 6,
+            "wins": 0,
+            "losses": 6,
+            "net_pnl_inr": -3014.0,
+            "lot": "official NSE lot 50 x 2 = 100",
+            "f1_timestamps": "plus 1 minute",
+            "exact_price_time_matches": 6
+          }
+        },
+        "original_log_window": {
+          "trades": 6,
+          "wins": 0,
+          "losses": 6,
+          "net_pnl_inr": -3833.24
+        },
+        "timestamp_sensitivity": "Raw variants add a 2021-12-02 trade at 14:30; F1 +1 moves first breakout to 14:31, outside ENTRY_END=14:30, so it is excluded.",
+        "official_verification": {
+          "trade_checks": 13,
+          "trades_with_high_low_match": 13,
+          "futures_rows_checked": 36,
+          "futures_with_high_low_match": 12,
+          "verified_lot": 50
+        },
+        "raw_data_committed": false,
+        "input_manifests": [
+          "backtest/deep_otm/kaggle_nifty_genuine_chunk/data/kaggle_input_manifest.json",
+          "backtest/deep_otm/kaggle_nifty_genuine_chunk/data/official_input_manifest.json"
+        ],
+        "limitations": "Bounded single-underlying chunk only; not full-period, multi-instrument, OOS, or live-trading proof."
       }
     },
     "writer-flow-otm-buy": {

@@ -72,3 +72,12 @@ Full tables: `backtest/RESULTS.md`. Session evidence: `memory/2026-12-24/expiry-
 - This was source inspection, original-log recomputation, an unchanged-source offline cached rerun, and a claim audit—not an independent full-period NSE option-chain backtest. No live trade was executed.
 - Deep-OTM evidence gate added to `AGENTS.md`: raw exit-based logs, all sessions including non-traded days, skip rate, PF/net/max DD/worst trade/loss frequency, costs and OOS where available are required; WR alone and selected-session/peak-price claims are not proof.
 - Full evidence: `backtest/deep_otm/`; staged JSON: `harness/data/deep_otm_research.json`; detailed memory log: `memory/2026-12-24/deep-otm-research.md`.
+
+## Candidate #6 bounded genuine NIFTY chunk (2026-12-24)
+
+- Unchanged `expiry-lottery-option-buy` source rerun through a local data adapter on **12 NIFTY expiry sessions, 2021-10-14 through 2021-12-30**, using Kaggle individual CSVs and official NSE bhavcopy verification. Raw CSVs/archives are not committed; targeted restore manifests are included.
+- Variants: `fixed_shift0` **7 trades / 0 wins / −₹3,842.80**; `fixed_shift1` **6 / 0 / −₹3,833.24**; `official_shift0` **7 / 0 / −₹3,032.23**; `official_shift1` **6 / 0 / −₹3,014.00**. Original window log: **6 trades / 0 wins / −₹3,833.24**.
+- `fixed_shift1` exactly reproduces all **6/6** original trades; `official_shift1` matches time/side/prices/exit reason with official lot 50. Raw variants add a `2021-12-02` trade because F1 +1 moves the breakout to `14:31`, outside the `14:30` entry cutoff.
+- Official verification: **13/13** traded-contract HIGH/LOW matches and **12/12** near-month futures HIGH/LOW matches; derived lots consistent with NSE lot **50**.
+- This bounded single-underlying chunk is negative and does not change #6's rejected status. Multi-instrument gate remains **NOT MET**; bot **NOT_READY_NOT_APPROVED**.
+- Evidence: `backtest/deep_otm/kaggle_nifty_genuine_chunk/`; staged JSON: `harness/data/deep_otm_kaggle_nifty_chunk.json`; memory: `memory/2026-12-24/deep-otm-kaggle-nifty-chunk.md`.

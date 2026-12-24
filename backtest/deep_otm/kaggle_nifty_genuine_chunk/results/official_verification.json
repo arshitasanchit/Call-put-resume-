@@ -1,0 +1,826 @@
+{
+  "sessions": [
+    {
+      "date": "2021-10-14",
+      "official_option_rows": 2155,
+      "official_futures_rows": 3,
+      "underlying_settle": 18338.55,
+      "underlying_settle_values": [
+        "18338.55"
+      ],
+      "derived_lot_median": 49.9576,
+      "derived_lot_min": 24.5385,
+      "derived_lot_max": 61.6492,
+      "lot_sample_count": 815
+    },
+    {
+      "date": "2021-10-21",
+      "official_option_rows": 2239,
+      "official_futures_rows": 3,
+      "underlying_settle": 18178.1,
+      "underlying_settle_values": [
+        "18178.1"
+      ],
+      "derived_lot_median": 50.4856,
+      "derived_lot_min": 22.0045,
+      "derived_lot_max": 62.4453,
+      "lot_sample_count": 827
+    },
+    {
+      "date": "2021-10-28",
+      "official_option_rows": 2169,
+      "official_futures_rows": 3,
+      "underlying_settle": 17857.25,
+      "underlying_settle_values": [
+        "17857.25"
+      ],
+      "derived_lot_median": 50.9774,
+      "derived_lot_min": 27.9998,
+      "derived_lot_max": 64.1218,
+      "lot_sample_count": 850
+    },
+    {
+      "date": "2021-11-03",
+      "official_option_rows": 2113,
+      "official_futures_rows": 3,
+      "underlying_settle": 17829.2,
+      "underlying_settle_values": [
+        "17829.2"
+      ],
+      "derived_lot_median": 50.8995,
+      "derived_lot_min": 22.4418,
+      "derived_lot_max": 64.5851,
+      "lot_sample_count": 774
+    },
+    {
+      "date": "2021-11-11",
+      "official_option_rows": 2075,
+      "official_futures_rows": 3,
+      "underlying_settle": 17873.6,
+      "underlying_settle_values": [
+        "17873.6"
+      ],
+      "derived_lot_median": 50.8312,
+      "derived_lot_min": 23.7861,
+      "derived_lot_max": 64.4482,
+      "lot_sample_count": 726
+    },
+    {
+      "date": "2021-11-18",
+      "official_option_rows": 2043,
+      "official_futures_rows": 3,
+      "underlying_settle": 17764.8,
+      "underlying_settle_values": [
+        "17764.8"
+      ],
+      "derived_lot_median": 50.9511,
+      "derived_lot_min": 23.9237,
+      "derived_lot_max": 65.0769,
+      "lot_sample_count": 773
+    },
+    {
+      "date": "2021-11-25",
+      "official_option_rows": 2099,
+      "official_futures_rows": 3,
+      "underlying_settle": 17536.25,
+      "underlying_settle_values": [
+        "17536.25"
+      ],
+      "derived_lot_median": 51.1163,
+      "derived_lot_min": 24.2424,
+      "derived_lot_max": 66.7922,
+      "lot_sample_count": 824
+    },
+    {
+      "date": "2021-12-02",
+      "official_option_rows": 2191,
+      "official_futures_rows": 3,
+      "underlying_settle": 17401.65,
+      "underlying_settle_values": [
+        "17401.65"
+      ],
+      "derived_lot_median": 50.8195,
+      "derived_lot_min": 22.9863,
+      "derived_lot_max": 67.893,
+      "lot_sample_count": 859
+    },
+    {
+      "date": "2021-12-09",
+      "official_option_rows": 2189,
+      "official_futures_rows": 3,
+      "underlying_settle": 17516.85,
+      "underlying_settle_values": [
+        "17516.85"
+      ],
+      "derived_lot_median": 50.6933,
+      "derived_lot_min": 22.8443,
+      "derived_lot_max": 66.9359,
+      "lot_sample_count": 835
+    },
+    {
+      "date": "2021-12-16",
+      "official_option_rows": 2139,
+      "official_futures_rows": 3,
+      "underlying_settle": 17248.4,
+      "underlying_settle_values": [
+        "17248.4"
+      ],
+      "derived_lot_median": 51.199,
+      "derived_lot_min": 23.1941,
+      "derived_lot_max": 68.7013,
+      "lot_sample_count": 761
+    },
+    {
+      "date": "2021-12-23",
+      "official_option_rows": 2223,
+      "official_futures_rows": 3,
+      "underlying_settle": 17072.6,
+      "underlying_settle_values": [
+        "17072.6"
+      ],
+      "derived_lot_median": 50.9043,
+      "derived_lot_min": 23.4311,
+      "derived_lot_max": 70.0355,
+      "lot_sample_count": 808
+    },
+    {
+      "date": "2021-12-30",
+      "official_option_rows": 2167,
+      "official_futures_rows": 3,
+      "underlying_settle": 17203.95,
+      "underlying_settle_values": [
+        "17203.95"
+      ],
+      "derived_lot_median": 50.7766,
+      "derived_lot_min": 23.2508,
+      "derived_lot_max": 69.101,
+      "lot_sample_count": 814
+    }
+  ],
+  "trades": [
+    {
+      "variant": "fixed_shift0_trades.csv",
+      "date": "2021-10-14",
+      "symbol": "NIFTY14OCT2118350CE",
+      "kaggle_high": 12.65,
+      "kaggle_low": 0.05,
+      "official_matches": [
+        {
+          "official_high": 12.65,
+          "official_low": 0.05,
+          "high_match": true,
+          "low_match": true,
+          "official_settle": 18338.55,
+          "kaggle_high": 12.65,
+          "kaggle_low": 0.05,
+          "derived_lot": 50.0445
+        }
+      ],
+      "derived_lot_values": [
+        50.04452222890274
+      ]
+    },
+    {
+      "variant": "fixed_shift0_trades.csv",
+      "date": "2021-10-21",
+      "symbol": "NIFTY21OCT2118000PE",
+      "kaggle_high": 15.5,
+      "kaggle_low": 0.05,
+      "official_matches": [
+        {
+          "official_high": 15.5,
+          "official_low": 0.05,
+          "high_match": true,
+          "low_match": true,
+          "official_settle": 18178.1,
+          "kaggle_high": 15.5,
+          "kaggle_low": 0.05,
+          "derived_lot": 49.5265
+        }
+      ],
+      "derived_lot_values": [
+        49.52652756681017
+      ]
+    },
+    {
+      "variant": "fixed_shift0_trades.csv",
+      "date": "2021-10-28",
+      "symbol": "NIFTY28OCT2117850PE",
+      "kaggle_high": 14.8,
+      "kaggle_low": 0.05,
+      "official_matches": [
+        {
+          "official_high": 14.8,
+          "official_low": 0.05,
+          "high_match": true,
+          "low_match": true,
+          "official_settle": 17857.25,
+          "kaggle_high": 14.8,
+          "kaggle_low": 0.05,
+          "derived_lot": 49.9898
+        }
+      ],
+      "derived_lot_values": [
+        49.98979215246943
+      ]
+    },
+    {
+      "variant": "fixed_shift0_trades.csv",
+      "date": "2021-11-03",
+      "symbol": "NIFTY03NOV2117700PE",
+      "kaggle_high": 9.55,
+      "kaggle_low": 0.05,
+      "official_matches": [
+        {
+          "official_high": 9.55,
+          "official_low": 0.05,
+          "high_match": true,
+          "low_match": true,
+          "official_settle": 17829.2,
+          "kaggle_high": 9.55,
+          "kaggle_low": 0.05,
+          "derived_lot": 49.6476
+        }
+      ],
+      "derived_lot_values": [
+        49.64759520743185
+      ]
+    },
+    {
+      "variant": "fixed_shift0_trades.csv",
+      "date": "2021-11-11",
+      "symbol": "NIFTY11NOV2117700PE",
+      "kaggle_high": 13.5,
+      "kaggle_low": 0.05,
+      "official_matches": [
+        {
+          "official_high": 13.5,
+          "official_low": 0.05,
+          "high_match": true,
+          "low_match": true,
+          "official_settle": 17873.6,
+          "kaggle_high": 13.5,
+          "kaggle_low": 0.05,
+          "derived_lot": 49.5264
+        }
+      ],
+      "derived_lot_values": [
+        49.52635843614434
+      ]
+    },
+    {
+      "variant": "fixed_shift0_trades.csv",
+      "date": "2021-11-25",
+      "symbol": "NIFTY25NOV2117600CE",
+      "kaggle_high": 13.0,
+      "kaggle_low": 0.05,
+      "official_matches": [
+        {
+          "official_high": 13.0,
+          "official_low": 0.05,
+          "high_match": true,
+          "low_match": true,
+          "official_settle": 17536.25,
+          "kaggle_high": 13.0,
+          "kaggle_low": 0.05,
+          "derived_lot": 50.1936
+        }
+      ],
+      "derived_lot_values": [
+        50.193561990557725
+      ]
+    },
+    {
+      "variant": "fixed_shift0_trades.csv",
+      "date": "2021-12-02",
+      "symbol": "NIFTY02DEC2117400CE",
+      "kaggle_high": 12.0,
+      "kaggle_low": 0.55,
+      "official_matches": [
+        {
+          "official_high": 12.0,
+          "official_low": 0.55,
+          "high_match": true,
+          "low_match": true,
+          "official_settle": 17401.65,
+          "kaggle_high": 12.0,
+          "kaggle_low": 0.55,
+          "derived_lot": 50.0067
+        }
+      ],
+      "derived_lot_values": [
+        50.00674816789528
+      ]
+    },
+    {
+      "variant": "fixed_shift1_trades.csv",
+      "date": "2021-10-14",
+      "symbol": "NIFTY14OCT2118350CE",
+      "kaggle_high": 12.65,
+      "kaggle_low": 0.05,
+      "official_matches": [
+        {
+          "official_high": 12.65,
+          "official_low": 0.05,
+          "high_match": true,
+          "low_match": true,
+          "official_settle": 18338.55,
+          "kaggle_high": 12.65,
+          "kaggle_low": 0.05,
+          "derived_lot": 50.0445
+        }
+      ],
+      "derived_lot_values": [
+        50.04452222890274
+      ]
+    },
+    {
+      "variant": "fixed_shift1_trades.csv",
+      "date": "2021-10-21",
+      "symbol": "NIFTY21OCT2118000PE",
+      "kaggle_high": 15.5,
+      "kaggle_low": 0.05,
+      "official_matches": [
+        {
+          "official_high": 15.5,
+          "official_low": 0.05,
+          "high_match": true,
+          "low_match": true,
+          "official_settle": 18178.1,
+          "kaggle_high": 15.5,
+          "kaggle_low": 0.05,
+          "derived_lot": 49.5265
+        }
+      ],
+      "derived_lot_values": [
+        49.52652756681017
+      ]
+    },
+    {
+      "variant": "fixed_shift1_trades.csv",
+      "date": "2021-10-28",
+      "symbol": "NIFTY28OCT2117850PE",
+      "kaggle_high": 14.8,
+      "kaggle_low": 0.05,
+      "official_matches": [
+        {
+          "official_high": 14.8,
+          "official_low": 0.05,
+          "high_match": true,
+          "low_match": true,
+          "official_settle": 17857.25,
+          "kaggle_high": 14.8,
+          "kaggle_low": 0.05,
+          "derived_lot": 49.9898
+        }
+      ],
+      "derived_lot_values": [
+        49.98979215246943
+      ]
+    },
+    {
+      "variant": "fixed_shift1_trades.csv",
+      "date": "2021-11-03",
+      "symbol": "NIFTY03NOV2117700PE",
+      "kaggle_high": 9.55,
+      "kaggle_low": 0.05,
+      "official_matches": [
+        {
+          "official_high": 9.55,
+          "official_low": 0.05,
+          "high_match": true,
+          "low_match": true,
+          "official_settle": 17829.2,
+          "kaggle_high": 9.55,
+          "kaggle_low": 0.05,
+          "derived_lot": 49.6476
+        }
+      ],
+      "derived_lot_values": [
+        49.64759520743185
+      ]
+    },
+    {
+      "variant": "fixed_shift1_trades.csv",
+      "date": "2021-11-11",
+      "symbol": "NIFTY11NOV2117700PE",
+      "kaggle_high": 13.5,
+      "kaggle_low": 0.05,
+      "official_matches": [
+        {
+          "official_high": 13.5,
+          "official_low": 0.05,
+          "high_match": true,
+          "low_match": true,
+          "official_settle": 17873.6,
+          "kaggle_high": 13.5,
+          "kaggle_low": 0.05,
+          "derived_lot": 49.5264
+        }
+      ],
+      "derived_lot_values": [
+        49.52635843614434
+      ]
+    },
+    {
+      "variant": "fixed_shift1_trades.csv",
+      "date": "2021-11-25",
+      "symbol": "NIFTY25NOV2117600CE",
+      "kaggle_high": 13.0,
+      "kaggle_low": 0.05,
+      "official_matches": [
+        {
+          "official_high": 13.0,
+          "official_low": 0.05,
+          "high_match": true,
+          "low_match": true,
+          "official_settle": 17536.25,
+          "kaggle_high": 13.0,
+          "kaggle_low": 0.05,
+          "derived_lot": 50.1936
+        }
+      ],
+      "derived_lot_values": [
+        50.193561990557725
+      ]
+    }
+  ],
+  "futures": [
+    {
+      "date": "2021-10-14",
+      "expiry": "2021-10-28",
+      "official_high": 18365.9,
+      "official_low": 18240.0,
+      "kaggle_high": 18365.9004,
+      "kaggle_low": 18240.0,
+      "high_match": true,
+      "low_match": true
+    },
+    {
+      "date": "2021-10-14",
+      "expiry": "2021-11-25",
+      "official_high": 18397.9,
+      "official_low": 18275.65,
+      "kaggle_high": 18365.9004,
+      "kaggle_low": 18240.0,
+      "high_match": false,
+      "low_match": false
+    },
+    {
+      "date": "2021-10-14",
+      "expiry": "2021-12-30",
+      "official_high": 18454.95,
+      "official_low": 18316.55,
+      "kaggle_high": 18365.9004,
+      "kaggle_low": 18240.0,
+      "high_match": false,
+      "low_match": false
+    },
+    {
+      "date": "2021-10-21",
+      "expiry": "2021-10-28",
+      "official_high": 18366.0,
+      "official_low": 18077.5,
+      "kaggle_high": 18366.0,
+      "kaggle_low": 18077.5,
+      "high_match": true,
+      "low_match": true
+    },
+    {
+      "date": "2021-10-21",
+      "expiry": "2021-11-25",
+      "official_high": 18409.65,
+      "official_low": 18128.0,
+      "kaggle_high": 18366.0,
+      "kaggle_low": 18077.5,
+      "high_match": false,
+      "low_match": false
+    },
+    {
+      "date": "2021-10-21",
+      "expiry": "2021-12-30",
+      "official_high": 18486.35,
+      "official_low": 18218.2,
+      "kaggle_high": 18366.0,
+      "kaggle_low": 18077.5,
+      "high_match": false,
+      "low_match": false
+    },
+    {
+      "date": "2021-10-28",
+      "expiry": "2021-10-28",
+      "official_high": 18205.9,
+      "official_low": 17849.3,
+      "kaggle_high": 18205.9004,
+      "kaggle_low": 17849.3008,
+      "high_match": true,
+      "low_match": true
+    },
+    {
+      "date": "2021-10-28",
+      "expiry": "2021-11-25",
+      "official_high": 18234.0,
+      "official_low": 17860.0,
+      "kaggle_high": 18205.9004,
+      "kaggle_low": 17849.3008,
+      "high_match": false,
+      "low_match": false
+    },
+    {
+      "date": "2021-10-28",
+      "expiry": "2021-12-30",
+      "official_high": 18282.95,
+      "official_low": 17935.05,
+      "kaggle_high": 18205.9004,
+      "kaggle_low": 17849.3008,
+      "high_match": false,
+      "low_match": false
+    },
+    {
+      "date": "2021-11-03",
+      "expiry": "2021-11-25",
+      "official_high": 18019.8,
+      "official_low": 17770.0,
+      "kaggle_high": 18019.8008,
+      "kaggle_low": 17770.0,
+      "high_match": true,
+      "low_match": true
+    },
+    {
+      "date": "2021-11-03",
+      "expiry": "2021-12-30",
+      "official_high": 18080.0,
+      "official_low": 17836.65,
+      "kaggle_high": 18019.8008,
+      "kaggle_low": 17770.0,
+      "high_match": false,
+      "low_match": false
+    },
+    {
+      "date": "2021-11-03",
+      "expiry": "2022-01-27",
+      "official_high": 18125.0,
+      "official_low": 17893.9,
+      "kaggle_high": 18019.8008,
+      "kaggle_low": 17770.0,
+      "high_match": false,
+      "low_match": false
+    },
+    {
+      "date": "2021-11-11",
+      "expiry": "2021-11-25",
+      "official_high": 17985.0,
+      "official_low": 17807.1,
+      "kaggle_high": 17985.0,
+      "kaggle_low": 17807.0996,
+      "high_match": true,
+      "low_match": true
+    },
+    {
+      "date": "2021-11-11",
+      "expiry": "2021-12-30",
+      "official_high": 18035.0,
+      "official_low": 17878.55,
+      "kaggle_high": 17985.0,
+      "kaggle_low": 17807.0996,
+      "high_match": false,
+      "low_match": false
+    },
+    {
+      "date": "2021-11-11",
+      "expiry": "2022-01-27",
+      "official_high": 18099.85,
+      "official_low": 17950.0,
+      "kaggle_high": 17985.0,
+      "kaggle_low": 17807.0996,
+      "high_match": false,
+      "low_match": false
+    },
+    {
+      "date": "2021-11-18",
+      "expiry": "2021-11-25",
+      "official_high": 17944.0,
+      "official_low": 17692.1,
+      "kaggle_high": 17944.0,
+      "kaggle_low": 17692.0996,
+      "high_match": true,
+      "low_match": true
+    },
+    {
+      "date": "2021-11-18",
+      "expiry": "2021-12-30",
+      "official_high": 18000.0,
+      "official_low": 17755.0,
+      "kaggle_high": 17944.0,
+      "kaggle_low": 17692.0996,
+      "high_match": false,
+      "low_match": false
+    },
+    {
+      "date": "2021-11-18",
+      "expiry": "2022-01-27",
+      "official_high": 18064.2,
+      "official_low": 17825.05,
+      "kaggle_high": 17944.0,
+      "kaggle_low": 17692.0996,
+      "high_match": false,
+      "low_match": false
+    },
+    {
+      "date": "2021-11-25",
+      "expiry": "2021-11-25",
+      "official_high": 17558.0,
+      "official_low": 17320.5,
+      "kaggle_high": 17558.0,
+      "kaggle_low": 17320.5,
+      "high_match": true,
+      "low_match": true
+    },
+    {
+      "date": "2021-11-25",
+      "expiry": "2021-12-30",
+      "official_high": 17619.0,
+      "official_low": 17381.7,
+      "kaggle_high": 17558.0,
+      "kaggle_low": 17320.5,
+      "high_match": false,
+      "low_match": false
+    },
+    {
+      "date": "2021-11-25",
+      "expiry": "2022-01-27",
+      "official_high": 17690.7,
+      "official_low": 17406.95,
+      "kaggle_high": 17558.0,
+      "kaggle_low": 17320.5,
+      "high_match": false,
+      "low_match": false
+    },
+    {
+      "date": "2021-12-02",
+      "expiry": "2021-12-30",
+      "official_high": 17444.45,
+      "official_low": 17170.0,
+      "kaggle_high": 17444.4492,
+      "kaggle_low": 17170.0,
+      "high_match": true,
+      "low_match": true
+    },
+    {
+      "date": "2021-12-02",
+      "expiry": "2022-01-27",
+      "official_high": 17495.05,
+      "official_low": 17233.55,
+      "kaggle_high": 17444.4492,
+      "kaggle_low": 17170.0,
+      "high_match": false,
+      "low_match": false
+    },
+    {
+      "date": "2021-12-02",
+      "expiry": "2022-02-24",
+      "official_high": 17525.0,
+      "official_low": 17286.7,
+      "kaggle_high": 17444.4492,
+      "kaggle_low": 17170.0,
+      "high_match": false,
+      "low_match": false
+    },
+    {
+      "date": "2021-12-09",
+      "expiry": "2021-12-30",
+      "official_high": 17590.9,
+      "official_low": 17416.6,
+      "kaggle_high": 17590.9004,
+      "kaggle_low": 17416.5996,
+      "high_match": true,
+      "low_match": true
+    },
+    {
+      "date": "2021-12-09",
+      "expiry": "2022-01-27",
+      "official_high": 17639.8,
+      "official_low": 17472.85,
+      "kaggle_high": 17590.9004,
+      "kaggle_low": 17416.5996,
+      "high_match": false,
+      "low_match": false
+    },
+    {
+      "date": "2021-12-09",
+      "expiry": "2022-02-24",
+      "official_high": 17674.0,
+      "official_low": 17511.0,
+      "kaggle_high": 17590.9004,
+      "kaggle_low": 17416.5996,
+      "high_match": false,
+      "low_match": false
+    },
+    {
+      "date": "2021-12-16",
+      "expiry": "2021-12-30",
+      "official_high": 17400.0,
+      "official_low": 17233.0,
+      "kaggle_high": 17400.0,
+      "kaggle_low": 17233.0,
+      "high_match": true,
+      "low_match": true
+    },
+    {
+      "date": "2021-12-16",
+      "expiry": "2022-01-27",
+      "official_high": 17446.0,
+      "official_low": 17292.25,
+      "kaggle_high": 17400.0,
+      "kaggle_low": 17233.0,
+      "high_match": false,
+      "low_match": false
+    },
+    {
+      "date": "2021-12-16",
+      "expiry": "2022-02-24",
+      "official_high": 17485.35,
+      "official_low": 17340.0,
+      "kaggle_high": 17400.0,
+      "kaggle_low": 17233.0,
+      "high_match": false,
+      "low_match": false
+    },
+    {
+      "date": "2021-12-23",
+      "expiry": "2021-12-30",
+      "official_high": 17150.0,
+      "official_low": 17040.55,
+      "kaggle_high": 17150.0,
+      "kaggle_low": 17040.5508,
+      "high_match": true,
+      "low_match": true
+    },
+    {
+      "date": "2021-12-23",
+      "expiry": "2022-01-27",
+      "official_high": 17225.0,
+      "official_low": 17095.3,
+      "kaggle_high": 17150.0,
+      "kaggle_low": 17040.5508,
+      "high_match": false,
+      "low_match": false
+    },
+    {
+      "date": "2021-12-23",
+      "expiry": "2022-02-24",
+      "official_high": 17240.0,
+      "official_low": 17099.0,
+      "kaggle_high": 17150.0,
+      "kaggle_low": 17040.5508,
+      "high_match": false,
+      "low_match": false
+    },
+    {
+      "date": "2021-12-30",
+      "expiry": "2021-12-30",
+      "official_high": 17258.9,
+      "official_low": 17151.6,
+      "kaggle_high": 17258.9004,
+      "kaggle_low": 17151.5996,
+      "high_match": true,
+      "low_match": true
+    },
+    {
+      "date": "2021-12-30",
+      "expiry": "2022-01-27",
+      "official_high": 17316.9,
+      "official_low": 17200.0,
+      "kaggle_high": 17258.9004,
+      "kaggle_low": 17151.5996,
+      "high_match": false,
+      "low_match": false
+    },
+    {
+      "date": "2021-12-30",
+      "expiry": "2022-02-24",
+      "official_high": 17364.0,
+      "official_low": 17258.7,
+      "kaggle_high": 17258.9004,
+      "kaggle_low": 17151.5996,
+      "high_match": false,
+      "low_match": false
+    }
+  ],
+  "summary": {
+    "trade_checks": 13,
+    "trades_with_official_match": 13,
+    "trades_with_high_low_match": 13,
+    "derived_lot_values": [
+      49.5264,
+      49.5265,
+      49.6476,
+      49.9898,
+      50.0067,
+      50.0445,
+      50.1936
+    ],
+    "futures_rows_checked": 36,
+    "futures_with_high_low_match": 12
+  }
+}

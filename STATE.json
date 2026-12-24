@@ -1,11 +1,11 @@
 {
-  "last_exp": "deep-otm-leveraged-option-buying-research-screen",
-  "next_exp": "genuine-multi-instrument-deep-otm-option-chain-validation",
+  "last_exp": "deep-otm-candidate-6-kaggle-nifty-genuine-chunk",
+  "next_exp": "expand-bounded-genuine-nifty-chunks-and-identify-second-instrument",
   "last_round_commit": "d5f379847c784dd44725527b0051cb93364f73d4",
   "last_round_branch": "vibe/rulebook-72a178",
-  "next_action": "Deep-OTM research screen complete: no verified high-WR deep-OTM buying candidate was found. Candidates #6-#11 are registered with original-log recomputation, p123 unchanged-source offline cached rerun, and Bhairava claim audit; this was not an independent full-period NSE option-chain backtest and no live trade was executed. Next step: obtain authorized genuine full-period NSE deep-OTM option chains (expiry, strike, lot multiplier, unit premium, liquidity, margin and costs), then run causal fail-closed tests on at least two genuinely different instruments, preferably four, including all sessions/non-traded days, skip rates, actual exit-based P&L after costs, PF/net/max DD/worst trade/loss frequency and OOS/holdout validation. Require consistent cross-instrument direction and broad WR/net/DD behaviour; never hide a failing instrument. Selected-session audits, peak-price claims and WR alone are not proof; there is no universal 200-loss tolerance. All candidates #6-#11 remain research-only and the multi-instrument/bot-ready gate is NOT MET. Bot remains NOT_READY_NOT_APPROVED; no bot development, deployment or live trading is approved.",
-  "pending_user": "Provide or authorize genuine full-period NSE deep-OTM option-chain data and confirm the first 2-4 research instruments for causal multi-instrument validation; real-money trading remains not approved until every gate passes.",
-  "data_status": "Deep-OTM evidence imported: four NIFTY original trade logs recomputed; p123 unchanged-source offline cached rerun completed twice with identical output hashes; Bhairava selected-session claim audit inspected. No independent full-period NSE option-chain backtest is claimed. Full-period genuine NSE deep-OTM chains, Bhairava raw causal replay data, and p123 full coverage beyond the small offline cache remain external-data restore items in RESTORE.md. Raw multi-GB archives are not committed.",
+  "next_action": "Candidate #6 bounded genuine-data NIFTY chunk is complete and verified: 12 sessions from 2021-10-14 through 2021-12-30, unchanged source rules with a local data adapter. fixed_shift1 exactly reproduces all 6 original Q4 trades (0 wins / 6 losses, net -Rs3,833.24); official_shift1 matches all 6 on time/side/prices/exit reason with verified official NSE lot 50 (net -Rs3,014.00). Raw variants contain one additional 2021-12-02 trade because F1 +1 minute moves the breakout to 14:31, outside ENTRY_END=14:30. Official verification passed 13/13 traded-contract HIGH/LOW checks and 12/12 near-month futures HIGH/LOW checks; derived lots are consistent with NSE lot 50. Evidence: backtest/deep_otm/kaggle_nifty_genuine_chunk/ and harness/data/deep_otm_kaggle_nifty_chunk.json. This is still a bounded single-underlying negative result, not full-period or multi-instrument validation. Next step: expand bounded genuine NIFTY weekly chunks only for #6 diagnostics and identify a second genuinely different instrument with complete genuine contract data for the required multi-instrument gate. #6 remains rejected for negative expectancy; candidates #7-#11 remain research-only; multi-instrument gate is NOT MET; bot remains NOT_READY_NOT_APPROVED; no bot development, deployment or live trading is approved.",
+  "pending_user": "Choose next research priority: expand #6 bounded genuine NIFTY chunks for timestamp/coverage diagnostics, or start second-instrument genuine contract-data discovery for the multi-instrument gate. Real-money trading remains not approved until every gate passes.",
+  "data_status": "Deep-OTM evidence imported: four NIFTY original trade logs recomputed; p123 unchanged-source offline cached rerun completed twice with identical output hashes; Bhairava selected-session claim audit inspected; candidate #6 bounded 12-session genuine NIFTY chunk completed with unchanged source rules, four variants, exact original-log comparison and official NSE verification. No independent full-period NSE option-chain backtest is claimed. Raw Kaggle/NSE CSVs and archives remain external scratch restore items with URL/byte/SHA256 manifests; raw multi-GB archives are not committed.",
   "bot_status": "NOT_READY_NOT_APPROVED",
   "multi_instrument_gate": "minimum_2_preferably_4_consistent_results_required; candidates_1_to_11_not_met",
   "rulebook": "AGENTS.md",
@@ -15,5 +15,34 @@
   "last_round_commit_pr17": "391e047506d64092db29b8e84cb7009f8b9beeeb",
   "small_capital_rule": "integer_lots_only; fractional_lots_not_assumed; capital_below_one_lot_plus_margin_and_costs_is_paper_trading_only",
   "leverage_concept_rule": "high_notional_low_premium_research_hypothesis_first; not_a_profit_guarantee; live_trading_not_approved",
-  "deep_otm_research": "research_screen_complete_no_verified_high_wr_deep_otm_buying_candidate; candidates_6_to_11_registered; evidence_and_restore_ledgers_updated"
+  "deep_otm_research": "research_screen_complete_no_verified_high_wr_deep_otm_buying_candidate; candidates_6_to_11_registered; candidate_6_bounded_genuine_nifty_chunk_verified_negative; evidence_and_restore_ledgers_updated",
+  "candidate_6_genuine_chunk": {
+    "status": "bounded_genuine_data_chunk_complete_negative_not_full_validation",
+    "bundle": "backtest/deep_otm/kaggle_nifty_genuine_chunk/",
+    "staged_evidence": "harness/data/deep_otm_kaggle_nifty_chunk.json",
+    "sessions": 12,
+    "date_min": "2021-10-14",
+    "date_max": "2021-12-30",
+    "fixed_shift1": {
+      "trades": 6,
+      "wins": 0,
+      "losses": 6,
+      "net_pnl_inr": -3833.24,
+      "exact_original_matches": 6
+    },
+    "official_shift1": {
+      "trades": 6,
+      "wins": 0,
+      "losses": 6,
+      "net_pnl_inr": -3014.0,
+      "exact_price_time_matches": 6
+    },
+    "official_verification": {
+      "trade_high_low_matches": "13/13",
+      "session_futures_high_low_matches": "12/12",
+      "verified_lot": 50
+    },
+    "multi_instrument_gate": "NOT_MET",
+    "bot_status": "NOT_READY_NOT_APPROVED"
+  }
 }

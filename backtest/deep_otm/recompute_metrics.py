@@ -311,6 +311,60 @@ def main():
     candidates = {name: nifty_metrics(config) for name, config in NIFTY_SOURCES.items()}
     candidates["p123_options_backtesting"] = p123_metrics()
     candidates["bhairava-1dte-monday-555"] = bhairava_metrics()
+    chunk_root = ROOT / "kaggle_nifty_genuine_chunk"
+    chunk_results = chunk_root / "results"
+    chunk_variants = {}
+    chunk_summaries = {}
+    for name in ("fixed_shift0", "fixed_shift1", "official_shift0", "official_shift1"):
+        summary = json.loads((chunk_results / f"{name}_summary.json").read_text())
+        chunk_summaries[name] = summary
+        chunk_variants[name] = {
+            "trades": summary["trades"],
+            "wins": summary["wins"],
+            "losses": summary["losses"],
+            "net_pnl_inr": summary["net_pnl"],
+            "lot": "source fixed 65 x 2 = 130" if summary["lot_mode"] == "fixed" else "official NSE lot 50 x 2 = 100",
+            "f1_timestamps": "raw" if summary["shift_minutes"] == 0 else "plus 1 minute",
+        }
+    original_comparison = json.loads((chunk_results / "original_comparison.json").read_text())
+    chunk_variants["fixed_shift1"]["exact_original_matches"] = original_comparison["variants"]["fixed_shift1"]["exact_original_matches"]
+    chunk_variants["official_shift1"]["exact_price_time_matches"] = original_comparison["variants"]["official_shift1"]["exact_price_time_matches"]
+    original_trades = original_comparison["original_trades"]
+    original_net = round(sum(float(trade["net_pnl"]) for trade in original_trades), 2)
+    official_verification = json.loads((chunk_results / "official_verification.json").read_text())["summary"]
+    sessions = chunk_summaries["fixed_shift1"]["sessions"]
+    candidates["expiry-lottery-option-buy"]["bounded_genuine_data_chunk"] = {
+        "status": "bounded_genuine_data_chunk_complete_negative_not_full_validation",
+        "bundle": "backtest/deep_otm/kaggle_nifty_genuine_chunk/",
+        "staged_evidence": "harness/data/deep_otm_kaggle_nifty_chunk.json",
+        "source_commit": SACHIN_COMMIT,
+        "strategy_rules_unchanged": True,
+        "adapter_scope": "local data loading only",
+        "sessions": len(sessions),
+        "date_min": min(sessions),
+        "date_max": max(sessions),
+        "variants": chunk_variants,
+        "original_log_window": {
+            "trades": len(original_trades),
+            "wins": sum(float(trade["net_pnl"]) > 0 for trade in original_trades),
+            "losses": sum(float(trade["net_pnl"]) < 0 for trade in original_trades),
+            "net_pnl_inr": original_net,
+        },
+        "timestamp_sensitivity": "Raw variants add a 2021-12-02 trade at 14:30; F1 +1 moves first breakout to 14:31, outside ENTRY_END=14:30, so it is excluded.",
+        "official_verification": {
+            "trade_checks": official_verification["trade_checks"],
+            "trades_with_high_low_match": official_verification["trades_with_high_low_match"],
+            "futures_rows_checked": official_verification["futures_rows_checked"],
+            "futures_with_high_low_match": official_verification["futures_with_high_low_match"],
+            "verified_lot": 50,
+        },
+        "raw_data_committed": False,
+        "input_manifests": [
+            "backtest/deep_otm/kaggle_nifty_genuine_chunk/data/kaggle_input_manifest.json",
+            "backtest/deep_otm/kaggle_nifty_genuine_chunk/data/official_input_manifest.json",
+        ],
+        "limitations": "Bounded single-underlying chunk only; not full-period, multi-instrument, OOS, or live-trading proof.",
+    }
     assert candidates["expiry-lottery-option-buy"]["trades"] == 108
     assert candidates["expiry-lottery-option-buy"]["wins"] == 18
     assert candidates["expiry-lottery-option-buy"]["losses"] == 90

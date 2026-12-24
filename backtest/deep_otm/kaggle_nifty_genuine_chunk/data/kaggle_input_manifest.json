@@ -1,0 +1,236 @@
+{
+  "dataset": "ayushsacri/indian-nifty-and-banknifty-options-data-2020-2024",
+  "sessions": [
+    "2021-10-14",
+    "2021-10-21",
+    "2021-10-28",
+    "2021-11-03",
+    "2021-11-11",
+    "2021-11-18",
+    "2021-11-25",
+    "2021-12-02",
+    "2021-12-09",
+    "2021-12-16",
+    "2021-12-23",
+    "2021-12-30"
+  ],
+  "files": [
+    {
+      "name": "nifty_data/nifty_options/2021/10/nifty_options_14_10_2021.csv",
+      "file": "nifty_options_14_10_2021.csv",
+      "bytes": 2196781,
+      "sha256": "3288c369bd59abbc8ce97b8d708b1cf6fb276cfc158cfd750daf33171c92e36b"
+    },
+    {
+      "name": "nifty_data/nifty_fut/2021/10/nifty_fut_14_10_2021.csv",
+      "file": "nifty_fut_14_10_2021.csv",
+      "bytes": 32065,
+      "sha256": "eb06f2a91dd5677d72c30f4bb024e0f8d5e679b61a1e9aeb51044619fbfef4a4"
+    },
+    {
+      "name": "nifty_data/nifty_spot/2021/10/nifty_spot14_10_2021.csv",
+      "file": "nifty_spot14_10_2021.csv",
+      "bytes": 22927,
+      "sha256": "f94894e0694ccf5f1790c90d161b480bc9de1f61a350c98c0170f895cf63f59d"
+    },
+    {
+      "name": "nifty_data/nifty_options/2021/10/nifty_options_21_10_2021.csv",
+      "file": "nifty_options_21_10_2021.csv",
+      "bytes": 2251043,
+      "sha256": "5f5d56235b387ba30fcbb6128f95da87965a2dec6f21d0feebda2486bca1facf"
+    },
+    {
+      "name": "nifty_data/nifty_fut/2021/10/nifty_fut_21_10_2021.csv",
+      "file": "nifty_fut_21_10_2021.csv",
+      "bytes": 32066,
+      "sha256": "5ee8ddf5a4fbc93bd3b3d178606921f52824f23d5d1948abe47788d20116a798"
+    },
+    {
+      "name": "nifty_data/nifty_spot/2021/10/nifty_spot21_10_2021.csv",
+      "file": "nifty_spot21_10_2021.csv",
+      "bytes": 22903,
+      "sha256": "038d76efe4497ec18c9ed260e8df76262f61ac4367db5d3ab495423535a95790"
+    },
+    {
+      "name": "nifty_data/nifty_options/2021/10/nifty_options_28_10_2021.csv",
+      "file": "nifty_options_28_10_2021.csv",
+      "bytes": 2741200,
+      "sha256": "e58150e4e3d8749fc58dc0644997ad9e80998e54755b8eccb2affd22fbe7c456"
+    },
+    {
+      "name": "nifty_data/nifty_fut/2021/10/nifty_fut_28_10_2021.csv",
+      "file": "nifty_fut_28_10_2021.csv",
+      "bytes": 31865,
+      "sha256": "b017bf22998100581df5a6389c5b0e7913563a11532d76a4d4ba30652b99d567"
+    },
+    {
+      "name": "nifty_data/nifty_spot/2021/10/nifty_spot28_10_2021.csv",
+      "file": "nifty_spot28_10_2021.csv",
+      "bytes": 22919,
+      "sha256": "be221314a8450fe06eee4290907ac568c49f9d151d521b0878854d915e141329"
+    },
+    {
+      "name": "nifty_data/nifty_options/2021/11/nifty_options_03_11_2021.csv",
+      "file": "nifty_options_03_11_2021.csv",
+      "bytes": 2209493,
+      "sha256": "de413b74d7fa26c2cc36966084e2719898390736220b63a91a4231bcf6dc6008"
+    },
+    {
+      "name": "nifty_data/nifty_fut/2021/11/nifty_fut_03_11_2021.csv",
+      "file": "nifty_fut_03_11_2021.csv",
+      "bytes": 32061,
+      "sha256": "6e7e7c2154da5c6765e764aff8b67b3362eae05cbbccd9e9768e1c087800b58e"
+    },
+    {
+      "name": "nifty_data/nifty_spot/2021/11/nifty_spot03_11_2021.csv",
+      "file": "nifty_spot03_11_2021.csv",
+      "bytes": 22922,
+      "sha256": "2305be7d4e055103000a997274546b91800e66f89b20eacfaf6669dd43f3de66"
+    },
+    {
+      "name": "nifty_data/nifty_options/2021/11/nifty_options_11_11_2021.csv",
+      "file": "nifty_options_11_11_2021.csv",
+      "bytes": 2090384,
+      "sha256": "cf40b5170ab7e2f0f7130f660fe56e7a8eeb7ef2639be92d5348bff93b6e1ce5"
+    },
+    {
+      "name": "nifty_data/nifty_fut/2021/11/nifty_fut_11_11_2021.csv",
+      "file": "nifty_fut_11_11_2021.csv",
+      "bytes": 32128,
+      "sha256": "a8597bd142d94a7e5de6fd24c9fb33253a7e47bf28508889975bb2e5c9fd8075"
+    },
+    {
+      "name": "nifty_data/nifty_spot/2021/11/nifty_spot11_11_2021.csv",
+      "file": "nifty_spot11_11_2021.csv",
+      "bytes": 22921,
+      "sha256": "14146363b673e0d2eb21e16f87a63f66460f50af167bd4d66d0bdfa4e3463f30"
+    },
+    {
+      "name": "nifty_data/nifty_options/2021/11/nifty_options_18_11_2021.csv",
+      "file": "nifty_options_18_11_2021.csv",
+      "bytes": 2142351,
+      "sha256": "c7c7432bf16c9c85df47d0bb8be9d2b4fbe67dec78d613f7d2ffb76b238bc99e"
+    },
+    {
+      "name": "nifty_data/nifty_fut/2021/11/nifty_fut_18_11_2021.csv",
+      "file": "nifty_fut_18_11_2021.csv",
+      "bytes": 32004,
+      "sha256": "efe2022a7cf21ef8350855e814db2a1d581dc72a7783cd0b17e31b05a09e2479"
+    },
+    {
+      "name": "nifty_data/nifty_spot/2021/11/nifty_spot18_11_2021.csv",
+      "file": "nifty_spot18_11_2021.csv",
+      "bytes": 22937,
+      "sha256": "fdb5d0293040b78fd45e0d1b2a6270dba2f1a1ddd41b38ad60ad0d7b7cf310a6"
+    },
+    {
+      "name": "nifty_data/nifty_options/2021/11/nifty_options_25_11_2021.csv",
+      "file": "nifty_options_25_11_2021.csv",
+      "bytes": 2523343,
+      "sha256": "8e5d437b57b28b1c276729d68a7bd5e1202ed0f95f10dcbf2f51435ecd5a8717"
+    },
+    {
+      "name": "nifty_data/nifty_fut/2021/11/nifty_fut_25_11_2021.csv",
+      "file": "nifty_fut_25_11_2021.csv",
+      "bytes": 31651,
+      "sha256": "8cc0c618846ca77e148858dd894f03a721481c3cf91e6fd1fa6496da61df76db"
+    },
+    {
+      "name": "nifty_data/nifty_spot/2021/11/nifty_spot25_11_2021.csv",
+      "file": "nifty_spot25_11_2021.csv",
+      "bytes": 22889,
+      "sha256": "b3fe270c2e3d072d5da5fc325f997cc4dcd57edd3ab209bcc7d61aac6f3079d2"
+    },
+    {
+      "name": "nifty_data/nifty_options/2021/12/nifty_options_02_12_2021.csv",
+      "file": "nifty_options_02_12_2021.csv",
+      "bytes": 2348640,
+      "sha256": "19afdc38c77a7187564d45c4a4e4280e8dcd79e5be390ba58f8e68764825f3f7"
+    },
+    {
+      "name": "nifty_data/nifty_fut/2021/12/nifty_fut_02_12_2021.csv",
+      "file": "nifty_fut_02_12_2021.csv",
+      "bytes": 32115,
+      "sha256": "7d584cfa0636df1461eb2643a7db903083797e61b7b7bb8fcbeb3fba816f87dc"
+    },
+    {
+      "name": "nifty_data/nifty_spot/2021/12/nifty_spot02_12_2021.csv",
+      "file": "nifty_spot02_12_2021.csv",
+      "bytes": 22880,
+      "sha256": "df9adf6094598ca3824d409651d3b0761ffca183af7efa07c4a5a9cab75b246f"
+    },
+    {
+      "name": "nifty_data/nifty_options/2021/12/nifty_options_09_12_2021.csv",
+      "file": "nifty_options_09_12_2021.csv",
+      "bytes": 2261560,
+      "sha256": "607b3c4e295211475ba17bc18f7e2c8e2e8400714c8c2dc7f9252437c0f7fca5"
+    },
+    {
+      "name": "nifty_data/nifty_fut/2021/12/nifty_fut_09_12_2021.csv",
+      "file": "nifty_fut_09_12_2021.csv",
+      "bytes": 31887,
+      "sha256": "182dea3a80c515d8f8be99da2ae31a7423c3475b03f24d182c817097cb29555a"
+    },
+    {
+      "name": "nifty_data/nifty_spot/2021/12/nifty_spot09_12_2021.csv",
+      "file": "nifty_spot09_12_2021.csv",
+      "bytes": 22883,
+      "sha256": "fd17faedb2ac43dde097bba87719fd63b6c6e587daf87ae20291e851d4c8f897"
+    },
+    {
+      "name": "nifty_data/nifty_options/2021/12/nifty_options_16_12_2021.csv",
+      "file": "nifty_options_16_12_2021.csv",
+      "bytes": 2297738,
+      "sha256": "b63dcb7b113924779b27d230a02089cf8b56512b29f58e9b60a53661dfab2cc3"
+    },
+    {
+      "name": "nifty_data/nifty_fut/2021/12/nifty_fut_16_12_2021.csv",
+      "file": "nifty_fut_16_12_2021.csv",
+      "bytes": 32197,
+      "sha256": "18765f586cbf33fe863f04340999d1cdea872825d1bc762526fe9548d52f4bdb"
+    },
+    {
+      "name": "nifty_data/nifty_spot/2021/12/nifty_spot16_12_2021.csv",
+      "file": "nifty_spot16_12_2021.csv",
+      "bytes": 22877,
+      "sha256": "f5fb6975be42d09c2b8b7179f06914eca381446bbc0f5c45b3f2a0c8c19ce5eb"
+    },
+    {
+      "name": "nifty_data/nifty_options/2021/12/nifty_options_23_12_2021.csv",
+      "file": "nifty_options_23_12_2021.csv",
+      "bytes": 2329576,
+      "sha256": "74abe8c16830cf7e3df273cce041b3287adaf40fc785698df7716bbd5cb245aa"
+    },
+    {
+      "name": "nifty_data/nifty_fut/2021/12/nifty_fut_23_12_2021.csv",
+      "file": "nifty_fut_23_12_2021.csv",
+      "bytes": 31894,
+      "sha256": "ffc72dd64aeb0c2d6f72e96fd094ffe5ba1b1f622d6ade0152f39f47cf32f00d"
+    },
+    {
+      "name": "nifty_data/nifty_spot/2021/12/nifty_spot23_12_2021.csv",
+      "file": "nifty_spot23_12_2021.csv",
+      "bytes": 22928,
+      "sha256": "14bf43b1e4cf8b532882c2f30f45b8554b9a5bf936df3c23b69d175169220ade"
+    },
+    {
+      "name": "nifty_data/nifty_options/2021/12/nifty_options_30_12_2021.csv",
+      "file": "nifty_options_30_12_2021.csv",
+      "bytes": 2549048,
+      "sha256": "cee0ffb9a3a0b4d44c0e6e1e93151c07eeaf28a19e8b47aead908d6ebeba5e43"
+    },
+    {
+      "name": "nifty_data/nifty_fut/2021/12/nifty_fut_30_12_2021.csv",
+      "file": "nifty_fut_30_12_2021.csv",
+      "bytes": 31574,
+      "sha256": "35d5221d3e9dbc35e75fe5c53afc7a1e6c58e0565bee9d55362f643c82267747"
+    },
+    {
+      "name": "nifty_data/nifty_spot/2021/12/nifty_spot30_12_2021.csv",
+      "file": "nifty_spot30_12_2021.csv",
+      "bytes": 22886,
+      "sha256": "5f4299657aa718e651251b1b69c43669f4cab22ec0a35a9132a7f7b3619a73c5"
+    }
+  ],
+  "raw_data_committed": false
+}
