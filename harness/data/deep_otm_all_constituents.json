@@ -1,0 +1,65 @@
+{
+  "research": "Deep OTM candidate #9 — combined all-session Top-10 constituent diagnostic",
+  "research_date": "2026-12-24",
+  "bot_status": "NOT_READY_NOT_APPROVED",
+  "multi_instrument_gate": "NOT_MET",
+  "candidate_9": {
+    "status": "bounded_pre_entry_diagnostic_not_full_causal_backtest",
+    "claimed_sessions": 37,
+    "restored_sessions": 37,
+    "analyzed_sessions": 32,
+    "uncovered_dates": [],
+    "load_failed_dates": [],
+    "partial_dates": ["2026-09-28"],
+    "failed_dates": ["2026-02-23", "2026-04-20", "2026-06-29", "2026-10-12", "2026-10-19"],
+    "shift_failures": 17,
+    "timestamp_sensitivity": {
+      "-1": {
+        "sessions": 31,
+        "direction_gate_pass": 15,
+        "velocity_gate_pass": 0,
+        "breadth_gate_pass": 19,
+        "volume_shock_evaluable": 30,
+        "volume_shock_pass": 4,
+        "source_invariant_diagnostic_pass": 0
+      },
+      "0": {
+        "sessions": 31,
+        "direction_gate_pass": 10,
+        "velocity_gate_pass": 1,
+        "breadth_gate_pass": 13,
+        "volume_shock_evaluable": 30,
+        "volume_shock_pass": 2,
+        "source_invariant_diagnostic_pass": 0
+      },
+      "1": {
+        "sessions": 32,
+        "direction_gate_pass": 13,
+        "velocity_gate_pass": 1,
+        "breadth_gate_pass": 18,
+        "volume_shock_evaluable": 31,
+        "volume_shock_pass": 3,
+        "source_invariant_diagnostic_pass": 0
+      }
+    },
+    "claim_and_source_no_trade_overlap": [
+      "2026-03-09",
+      "2026-04-06",
+      "2026-05-11",
+      "2026-05-18",
+      "2026-05-25",
+      "2026-06-01",
+      "2026-06-08",
+      "2026-06-15",
+      "2026-07-27"
+    ],
+    "warning": "Mirror and addyfu are third-party candles. Five sessions lack the required 30-minute pre-entry warmup; one is partial. The source has no complete causal raw-data-to-signal implementation, so post_surge, Omega, ratchet exits, fills and costs remain unavailable. Source is_traded=False means cash/no-trade, not an exchange holiday."
+  },
+  "source_manifests": [
+    "backtest/deep_otm/verification_8_9/data/addyfu_minute_all_manifest.json",
+    "backtest/deep_otm/verification_8_9/data/mvignesh_top10_manifest.json"
+  ],
+  "derived_manifest": "backtest/deep_otm/verification_8_9/data/all_constituents_derived_manifest.json",
+  "verifier": "python3 backtest/deep_otm/verification_8_9/scripts/verify_all_constituents.py --stage",
+  "raw_market_data_committed": false
+}

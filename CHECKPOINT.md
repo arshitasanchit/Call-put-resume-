@@ -238,6 +238,15 @@ Scope: `arshitasanchit/Call-put-resume-`. Bot-1 ki purani detailed history puran
 - Verifier: `python3 backtest/deep_otm/verification_8_9/scripts/verify_ved_results.py --stage` → **PASS**; raw tar/member/options/official/minute hashes also **PASS**. Staged evidence: `harness/data/deep_otm_ved_verification.json`; memory: `memory/2026-12-24/deep-parallel-gap-search.md`.
 - **Decision:** data-coverage gap for the 37 exact option claims is closed at diagnostic level, but #9 remains **unverified/rejected as proof**. Causal rules, all-session constituents, fills/costs, #8 authorized coverage and multi-instrument/OOS gates remain open. Bot **NOT_READY_NOT_APPROVED**.
 
+## 2026-12-24 — Combined all-session Top-10 constituent diagnostic
+
+- Bounded monthly restore completed **31 addyfu minute files / 295,757,751 bytes**, all release-digest verified. Ten mirror Top-10 parquet files (~60 MB) filled early missing sessions; raw files remain external.
+- Combined mirror + addyfu sources cover **37/37 claimed sessions at file level**. **32 sessions** have at least one valid pre-entry evaluation; **2026-09-28** is partial; five early-entry sessions lack the required 30-minute warmup: **2026-02-23, 04-20, 06-29, 10-12, 10-19**. **17 shift failures** are preserved individually.
+- Evaluated shifts: direction gate **15/31 (−1), 10/31 (raw), 13/32 (+1)**; velocity gate **0/31, 1/31, 1/32**; source-invariant diagnostic **0 pass in every shift**. Volume shock pass **4/30, 2/30, 3/31** where evaluable.
+- Nine claimed dates overlap the source `is_traded=False` cash/no-trade list: **2026-03-09, 04-06, 05-11, 05-18, 05-25, 06-01, 06-08, 06-15, 07-27**. `is_traded=False` does not mean exchange holiday.
+- Verifier: `python3 backtest/deep_otm/verification_8_9/scripts/verify_all_constituents.py --stage` and raw addyfu/mirror hash checks → **PASS**. Staged evidence: `harness/data/deep_otm_all_constituents.json`; memory: `memory/2026-12-24/deep-parallel-gap-search.md`.
+- **Decision:** source-data coverage improved substantially, but #9 remains **unverified/rejected as proof**. Causal signal specification, early-warmup handling, ratchet exits, fills/costs, #8 authorized coverage and multi-instrument/OOS gates remain open. Bot **NOT_READY_NOT_APPROVED**.
+
 ## Resume point
 
 Authoritative exact next step: `STATE.json` → `next_action`. Detailed session logs: `memory/2026-12-24/`.

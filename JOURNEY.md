@@ -147,3 +147,10 @@ Full tables: `backtest/RESULTS.md`. Session evidence: `memory/2026-12-24/expiry-
 - Combined #9 exact-contract coverage is now **37/37**, with **29/37 causal entry→peak→exit sequences**. Fixed-15m predetermined-entry/different-exit diagnostic is **37/37 positive before costs** (₹108,542.25 at 75; ₹94,069.95 at official 65), but is not causal validation or 100% WR proof.
 - Addyfu minute data supplied Nov-16 Top-10 constituents (360 bars/stock). Source pre-entry direction/breadth gate passed **0/1 at −1, 0/1 raw, 1/1 at +1 minute**; causal `post_surge`/exit rules remain missing.
 - Evidence: `backtest/deep_otm/verification_8_9/results/bhairava_ved_combined_summary.json`; staged `harness/data/deep_otm_ved_verification.json`; verifier `verify_ved_results.py --stage` → PASS. #9 remains unverified/rejected as proof; multi-instrument gate **NOT MET**; bot **NOT_READY_NOT_APPROVED**.
+
+## Combined all-session constituent diagnostic (2026-12-24)
+
+- Bounded restore produced **31 digest-verified addyfu minute files (295,757,751 bytes)** plus ten mirror Top-10 parquet files. Combined sources cover **37/37 claimed sessions at file level**; **32 sessions** have valid pre-entry evaluations, **2026-09-28** is partial, and five early-entry sessions lack the required 30-minute warmup.
+- Evaluated source-invariant diagnostic passed **0 sessions at −1, raw and +1 minute**. Direction gate passed **15/31, 10/31, 13/32** respectively; velocity gate **0/31, 1/31, 1/32**. **17 shift failures** are preserved, not hidden.
+- Nine claimed dates overlap the source cash/no-trade list (`is_traded=False`): 2026-03-09, 04-06, 05-11, 05-18, 05-25, 06-01, 06-08, 06-15 and 07-27. This is a ledger-consistency warning, not an exchange-holiday claim.
+- Evidence: `backtest/deep_otm/verification_8_9/results/all_constituents/summary.json`; staged `harness/data/deep_otm_all_constituents.json`; verifier `verify_all_constituents.py --stage` → PASS. #9 remains unverified/rejected as proof; causal signal/exit/fill/cost implementation and multi-instrument/OOS gates remain open; bot **NOT_READY_NOT_APPROVED**.

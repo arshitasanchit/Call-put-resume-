@@ -1,0 +1,20 @@
+{
+  "raw_market_data_committed": false,
+  "files": [
+    {
+      "file": "data/all_constituents/constituent_diagnostic.csv",
+      "bytes": 31642,
+      "sha256": "defec3ab45ca53b0041e15f93f945205271cd2cb6c285467b038f89e49e174f5"
+    },
+    {
+      "file": "data/all_constituents/coverage.csv",
+      "bytes": 2674,
+      "sha256": "6233aa57cd00c0998431e82e27907cfbfe75fbd799fd56a78019aa3e80b2ab57"
+    },
+    {
+      "file": "results/all_constituents/summary.json",
+      "bytes": 2109,
+      "sha256": "635570b43959a9c13a9b83d8347dab24b362adc637f4d763f8af87cbe76ed521"
+    }
+  ]
+}

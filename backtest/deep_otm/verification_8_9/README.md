@@ -143,6 +143,29 @@ python3 backtest/deep_otm/verification_8_9/scripts/verify_ved_results.py --stage
 
 Evidence: `data/ved_download_manifest.json`, `data/addyfu_minute_download_manifest.json`, `data/ved_derived_manifest.json`, `results/bhairava_ved_combined_summary.json`, and `harness/data/deep_otm_ved_verification.json`.
 
+## Combined all-session Top-10 constituent diagnostic
+
+Bounded monthly restore produced **31 addyfu minute files (295,757,751 bytes)**, each verified against the release SHA256 digest, plus ten `mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror` Top-10 parquet files with computed hashes. The mirror README describes a repack of the MIT-licensed `shreyashautomation/nifty50-1min-data`; original provenance is unstated and survivorship bias applies. Combined mirror (through 2026-06-19, with addyfu fallback) and later addyfu sessions restore file-level data for **37/37 claimed sessions**.
+
+**32 sessions** produced at least one valid pre-entry evaluation. **2026-09-28** is partial; five early-entry sessions have no valid 30-minute warmup: **2026-02-23, 2026-04-20, 2026-06-29, 2026-10-12 and 2026-10-19**. There are **17 shift-level failures**, preserved individually instead of discarding valid shifts.
+
+| Shift | Sessions | Direction gate | Velocity gate | Breadth gate | Volume evaluable / pass | Source-invariant diagnostic |
+|---|---:|---:|---:|---:|---:|---:|
+| −1 minute | 31 | 15 | 0 | 19 | 30 / 4 | **0** |
+| Raw | 31 | 10 | 1 | 13 | 30 / 2 | **0** |
+| +1 minute | 32 | 13 | 1 | 18 | 31 / 3 | **0** |
+
+Nine claimed dates overlap the source `is_traded=False` cash/no-trade list: **2026-03-09, 04-06, 05-11, 05-18, 05-25, 06-01, 06-08, 06-15 and 07-27**. `is_traded=False` means cash/no-trade, not an exchange holiday. `post_surge`, Omega, ratchet exits, fills and costs remain unavailable because the source engine has no complete causal raw-data-to-signal implementation. These are pre-entry diagnostics, not a full backtest or proof of 100% WR.
+
+Reproduce with restored external inputs:
+
+```bash
+ADDYFU_MINUTE_PARQUET_DIR=/path/to/addyfu/minute ADDYFU_MINUTE_MANIFEST=/path/to/addyfu_minute_all_manifest.json MVIGNESH_PARQUET_DIR=/path/to/mvignesh/stocks MVIGNESH_MANIFEST=/path/to/mvignesh_top10_manifest.json /path/to/python backtest/deep_otm/verification_8_9/scripts/analyze_all_constituents.py
+python3 backtest/deep_otm/verification_8_9/scripts/verify_all_constituents.py --stage
+```
+
+Evidence: `data/addyfu_minute_all_manifest.json`, `data/mvignesh_top10_manifest.json`, `data/all_constituents_derived_manifest.json`, `results/all_constituents/summary.json`, and `harness/data/deep_otm_all_constituents.json`.
+
 ## Reproduction
 
 From the repository root:

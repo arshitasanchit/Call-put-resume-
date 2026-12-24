@@ -1,11 +1,11 @@
 {
-  "last_exp": "ved-nov16-restoration-9",
-  "next_exp": "causal-bhairava-validation-and-all-session-constituents",
+  "last_exp": "all-session-constituent-diagnostic-9",
+  "next_exp": "causal-bhairava-signal-spec-and-execution-validation",
   "last_round_commit": "9b7354b15ecec297b7b368b8c9213bd6bdc367b6",
   "last_round_branch": "vibe/rulebook-72a178",
-  "next_action": "VED hash-verified data-v1 restored exact NIFTY-Nov2026-25200-PE for 2026-11-16 (385 bars; official NSE high/low 124.0/42.0 and lot 65 match). Combined #9 exact-contract diagnostic coverage is 37/37 with 0 uncovered claims; causal entry→peak→exit is 29/37 (30/37 at -1, 29/37 raw, 28/37 at +1). Fixed-15m predetermined-entry/different-exit diagnostic is 37/37 positive before costs: net ₹108,542.25 at quantity 75 and ₹94,069.95 at official quantity 65; this is not causal validation or 100% WR proof. Official NSE high/low matches are 8/8 and lot 65 matches 8/8 for target dates. Addyfu minute data supplied Nov-16 Top-10 constituents (360 bars/stock); pre-entry direction/breadth gate passed 0/1 at -1, 0/1 raw, 1/1 at +1. Next: define and verify causal post_surge/signal/exit/ratchet rules, obtain all-session Top-10 constituents including non-traded days, fills and costs, then independently replay. #8 still requires authorized ThetaData/P123 actual-symbol coverage. Validate a second genuinely different instrument (preferably four total) with OOS evidence before bot readiness. No payment, deployment or live trading. Bot remains NOT_READY_NOT_APPROVED; multi-instrument gate NOT_MET.",
-  "pending_user": "Provide the causal Bhairava signal/exit/ratchet specification and authorized all-session Top-10 constituent coverage including non-traded days, plus authorized ThetaData/P123 actual-symbol coverage for #8. No payment, signup, deployment or live trading without explicit approval.",
-  "data_status": "Original, extended, addyfu and VED #9 evidence is delivered in PR #1. Exact option-contract diagnostic coverage is 37/37 through 2026-11-16; official NSE high/low matches 8/8 and lot 65 matches 8/8 for target dates. #9 100% WR remains unverified/rejected as proof because causal signals, ratchet exits, fills, costs and all-session constituents are incomplete. #8 remains not independently verified. Raw remote archives and raw 1-minute CSVs remain external; multi-instrument gate NOT MET; bot NOT_READY_NOT_APPROVED.",
+  "next_action": "Combined constituent restore now covers file-level data for 37/37 claimed sessions: 31 addyfu minute files (295,757,751 bytes, release-digest verified) plus ten mirror Top-10 parquet files. 32 sessions have valid pre-entry evaluations; 2026-09-28 is partial; five early entries lack the required 30-minute warmup (2026-02-23, 04-20, 06-29, 10-12, 10-19), with 17 shift failures preserved. Evaluated source-invariant diagnostic passes 0 shifts at -1/raw/+1; direction gate 15/31, 10/31, 13/32 and velocity gate 0/31, 1/31, 1/32. Nine claimed dates overlap the source cash/no-trade list (is_traded=False is not an exchange holiday). Exact option-contract diagnostic coverage remains 37/37 and official NSE high/low/lot checks remain 8/8. Next: provide and verify the causal post_surge/signal/exit/ratchet specification and warmup rules without lookahead, then fills/costs and independent replay; #8 still requires authorized ThetaData/P123 actual-symbol coverage. Validate a second genuinely different instrument (preferably four total) with OOS evidence before bot readiness. No payment, deployment or live trading. Bot remains NOT_READY_NOT_APPROVED; multi-instrument gate NOT_MET.",
+  "pending_user": "Provide the causal Bhairava signal/exit/ratchet specification, warmup/lookback rules and authorized execution/fill/cost evidence; #8 still requires authorized ThetaData/P123 actual-symbol coverage. No payment, signup, deployment or live trading without explicit approval.",
+  "data_status": "Original, extended, addyfu, VED and combined constituent #9 evidence is delivered in PR #1. Exact option-contract diagnostic coverage is 37/37; constituent source files cover 37/37 claimed sessions, with 32 evaluated, five early-warmup failures and one partial. Evaluated source-invariant diagnostic passes 0 shifts. #9 100% WR remains unverified/rejected as proof; #8 remains not independently verified. Raw remote archives and raw 1-minute CSVs remain external; multi-instrument gate NOT MET; bot NOT_READY_NOT_APPROVED.",
   "bot_status": "NOT_READY_NOT_APPROVED",
   "multi_instrument_gate": "minimum_2_preferably_4_consistent_results_required; candidates_1_to_11_not_met",
   "rulebook": "AGENTS.md",
@@ -15,7 +15,7 @@
   "last_round_commit_pr17": "391e047506d64092db29b8e84cb7009f8b9beeeb",
   "small_capital_rule": "integer_lots_only; fractional_lots_not_assumed; capital_below_one_lot_plus_margin_and_costs_is_paper_trading_only",
   "leverage_concept_rule": "high_notional_low_premium_research_hypothesis_first; not_a_profit_guarantee; live_trading_not_approved",
-  "deep_otm_research": "research_screen_complete_no_verified_high_wr_deep_otm_buying_candidate; candidates_6_to_11_registered; candidate_6_bounded_chunk_negative; candidates_7_10_11_initial_q4_diagnostics_complete; hf_multi_expiry_q4_bundle_delivered; bounded_verification_8_9_bundle_ready; p123_not_independently_verified; bhairava_100_percent_wr_claim_unverified_rejected_as_proof; multi_instrument_gate_not_met; free_source_search_complete_with_bounded_entry_probes_not_full_validation; addyfu_36_of_37_bounded_diagnostics_official_lot_65_verified_nov16_intraday_missing; ved_nov16_exact_contract_restored_37_of_37_bounded_diagnostics_causal_29_of_37_official_high_low_8_of_8_lot_65_8_of_8",
+  "deep_otm_research": "research_screen_complete_no_verified_high_wr_deep_otm_buying_candidate; candidates_6_to_11_registered; candidate_6_bounded_chunk_negative; candidates_7_10_11_initial_q4_diagnostics_complete; hf_multi_expiry_q4_bundle_delivered; bounded_verification_8_9_bundle_ready; p123_not_independently_verified; bhairava_100_percent_wr_claim_unverified_rejected_as_proof; multi_instrument_gate_not_met; free_source_search_complete_with_bounded_entry_probes_not_full_validation; addyfu_36_of_37_bounded_diagnostics_official_lot_65_verified_nov16_intraday_missing; ved_nov16_exact_contract_restored_37_of_37_bounded_diagnostics_causal_29_of_37_official_high_low_8_of_8_lot_65_8_of_8; all_session_constituents_37_source_32_evaluated_5_warmup_failures_1_partial_0_invariant_pass",
   "candidate_6_genuine_chunk": {
     "status": "bounded_genuine_data_chunk_complete_negative_not_full_validation",
     "bundle": "backtest/deep_otm/kaggle_nifty_genuine_chunk/",
@@ -162,7 +162,7 @@
       "public_search": "backtest/deep_otm/verification_8_9/data/p123_public_data_search.json"
     },
     "bhairava": {
-      "status": "unverified_rejected_as_proof_37_of_37_bounded_diagnostics",
+      "status": "unverified_rejected_as_proof_37_option_37_constituent_source_32_evaluated",
       "covered_contracts": 37,
       "bars_per_contract": [
         375,
@@ -174,7 +174,7 @@
       "entry_close_exact": "14/37",
       "causal_peak_then_exit": "29/37",
       "fixed_15m_replay": "combined diagnostic: 37/37 positive before costs at raw; -1/raw/+1 wins 34/37, 37/37, 37/37; official-lot-65 raw net ₹94,069.95; not validation",
-      "next_input": "Causal post_surge/signal/exit/ratchet specification, all-session Top-10 constituents including non-traded days, fills/costs and independent replay. Exact option-contract coverage is 37/37; #8 still requires authorized ThetaData/P123 actual-symbol coverage.",
+      "next_input": "Causal post_surge/signal/exit/ratchet specification, warmup/lookback rules without lookahead, fills/costs and independent replay. Combined constituent source coverage is 37/37; 32 sessions evaluated, five early-warmup failures and one partial. #8 still requires authorized ThetaData/P123 actual-symbol coverage.",
       "uncovered_dates": [],
       "entry_in_range": "36/37",
       "peak_bar_after_entry": "36/37",
@@ -212,6 +212,49 @@
           "1": "1/1"
         },
         "status": "pre_entry_diagnostic_only_post_surge_and_causal_exit_not_available"
+      },
+      "combined_all_session_constituents": {
+        "claimed_sessions": 37,
+        "restored_sessions": 37,
+        "analyzed_sessions": 32,
+        "partial_dates": [
+          "2026-09-28"
+        ],
+        "failed_dates": [
+          "2026-02-23",
+          "2026-04-20",
+          "2026-06-29",
+          "2026-10-12",
+          "2026-10-19"
+        ],
+        "shift_failures": 17,
+        "source_invariant_diagnostic_pass": {
+          "-1": 0,
+          "0": 0,
+          "1": 0
+        },
+        "direction_gate_pass": {
+          "-1": "15/31",
+          "0": "10/31",
+          "1": "13/32"
+        },
+        "velocity_gate_pass": {
+          "-1": "0/31",
+          "0": "1/31",
+          "1": "1/32"
+        },
+        "claim_and_source_no_trade_overlap": [
+          "2026-03-09",
+          "2026-04-06",
+          "2026-05-11",
+          "2026-05-18",
+          "2026-05-25",
+          "2026-06-01",
+          "2026-06-08",
+          "2026-06-15",
+          "2026-07-27"
+        ],
+        "status": "bounded_pre_entry_diagnostic_not_full_causal_backtest"
       }
     },
     "multi_instrument_gate": "NOT_MET",
@@ -334,6 +377,36 @@
       "derived_manifest": "backtest/deep_otm/verification_8_9/data/ved_derived_manifest.json",
       "verifier": "python3 backtest/deep_otm/verification_8_9/scripts/verify_ved_results.py --stage",
       "delivery_commit": "9b7354b15ecec297b7b368b8c9213bd6bdc367b6"
+    },
+    "all_constituents_verification": {
+      "status": "bounded_combined_source_restoration_and_pre_entry_diagnostic_complete_not_full_validation",
+      "bundle": "backtest/deep_otm/verification_8_9/",
+      "staged_evidence": "harness/data/deep_otm_all_constituents.json",
+      "claimed_sessions": 37,
+      "restored_sessions": 37,
+      "analyzed_sessions": 32,
+      "uncovered_dates": [],
+      "load_failed_dates": [],
+      "partial_dates": [
+        "2026-09-28"
+      ],
+      "failed_dates": [
+        "2026-02-23",
+        "2026-04-20",
+        "2026-06-29",
+        "2026-10-12",
+        "2026-10-19"
+      ],
+      "shift_failures": 17,
+      "source_invariant_diagnostic_pass": {
+        "-1": 0,
+        "0": 0,
+        "1": 0
+      },
+      "addyfu_manifest": "backtest/deep_otm/verification_8_9/data/addyfu_minute_all_manifest.json",
+      "mirror_manifest": "backtest/deep_otm/verification_8_9/data/mvignesh_top10_manifest.json",
+      "derived_manifest": "backtest/deep_otm/verification_8_9/data/all_constituents_derived_manifest.json",
+      "verifier": "python3 backtest/deep_otm/verification_8_9/scripts/verify_all_constituents.py --stage"
     }
   }
 }

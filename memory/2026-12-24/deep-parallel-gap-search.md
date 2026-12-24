@@ -44,3 +44,20 @@ Is request ko **lightweight public metadata/search chunks** ke roop mein interpr
 - #9 remains **unverified/rejected as proof**. Remaining gates: causal `post_surge`/signal/exit/ratchet specification, all-session Top-10 constituents including non-traded days, fills/costs, independent replay, #8 authorized actual-symbol coverage, and minimum two (preferably four) instruments with OOS evidence. Bot remains `NOT_READY_NOT_APPROVED`; multi-instrument gate `NOT_MET`.
 
 Substantive delivery commit: `9b7354b15ecec297b7b368b8c9213bd6bdc367b6`; exact resume metadata update follows.
+
+## Combined all-session constituent restoration and diagnostic
+
+- Addyfu monthly bounded restore completed **31 files / 295,757,751 bytes**, each verified against the release API SHA256 digest. Six claimed dates had no addyfu asset: 2026-01-05, 01-12, 02-16, 02-23, 03-09 and 03-16.
+- `mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror` supplied the ten Top-10 per-stock parquet files (about 60 MB), with computed hashes recorded. Its README describes a repack of the MIT-licensed `shreyashautomation/nifty50-1min-data`; original source is unstated and survivorship bias applies. Early missing dates have **375 bars/stock**.
+- Combined mirror (through 2026-06-19, with addyfu fallback) + addyfu later sessions restored source data for **37/37 claimed sessions**. **32 sessions** produced at least one valid pre-entry evaluation; **2026-09-28** is partial; five sessions have no valid 30-minute warmup: **2026-02-23, 04-20, 06-29, 10-12, 10-19**. There are **17 shift-level failures**, preserved individually rather than discarding valid shifts.
+- Evaluated-shift diagnostics:
+
+| Shift | Sessions | Direction gate | Velocity gate | Breadth gate | Volume evaluable / pass | Source-invariant diagnostic |
+|---|---:|---:|---:|---:|---:|---:|
+| −1 minute | 31 | 15 | 0 | 19 | 30 / 4 | **0** |
+| Raw | 31 | 10 | 1 | 13 | 30 / 2 | **0** |
+| +1 minute | 32 | 13 | 1 | 18 | 31 / 3 | **0** |
+
+- The source `is_traded=False` rows mean **cash/no-trade**, not exchange holidays. Nine claimed dates overlap that source no-trade list: 2026-03-09, 04-06, 05-11, 05-18, 05-25, 06-01, 06-08, 06-15 and 07-27. This is a material ledger-consistency warning.
+- `post_surge`, Omega, ratchet exits, fills and costs remain unavailable because the source engine has no complete causal raw-data-to-signal implementation. These are pre-entry diagnostics, not a full backtest or proof of 100% WR.
+- Verification: `python3 backtest/deep_otm/verification_8_9/scripts/verify_all_constituents.py --stage` and raw addyfu/mirror hash verification → **PASS**. Staged evidence: `harness/data/deep_otm_all_constituents.json`; derived manifest: `data/all_constituents_derived_manifest.json`.
