@@ -16,6 +16,7 @@ Har cheez jo hum kar rahe hain, yahan log hoti hai taaki naya session chat se na
 | 2026-12-24 | [strategy-register.md](2026-12-24/strategy-register.md) | Central register for all five strategies, tests, coverage, results, capital and ongoing registration rule |
 | 2026-12-24 | [multi-instrument-gate.md](2026-12-24/multi-instrument-gate.md) | Minimum two instruments, preferably four, consistent cross-instrument results, stock-options eligibility, small-capital calculations and bot-ready gate |
 | 2026-12-24 | [deep-otm-research.md](2026-12-24/deep-otm-research.md) | Deep-OTM research screen, candidates #6–#11, recomputed logs, offline cached rerun, claim audit, rejected sources and next evidence gate |
+| 2026-12-24 | [resume-session-rules-audit.md](2026-12-24/resume-session-rules-audit.md) | Naye session ka repo-se resume aur AGENTS.md rules compliance audit (saare checks PASS) |
 
 ## Rule
 
