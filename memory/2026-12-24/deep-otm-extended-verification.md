@@ -65,7 +65,7 @@ Raw time par sirf **2026-06-01** pass hua; 2026-05-25, 2026-06-08, 2026-06-15 fa
 - `python3 backtest/deep_otm/verification_8_9/scripts/verify_extended_results.py --stage` → **PASS** (18 extended files, 29-contract coverage, constituent diagnostics).
 - Portable scripts: `restore_manish_contracts.py`, `analyze_extended_bhairava.py`, `test_constituent_signals.py`, `verify_extended_results.py`.
 - Staged evidence: `harness/data/deep_otm_verification_8_9_extended.json`.
-- Delivery: existing draft PR #1, branch `vibe/rulebook-72a178`.
+- Delivery: existing draft PR #1, branch `vibe/rulebook-72a178`; substantive commit `b0d671bef07ce699085a007d0c1d4abc945db2af`.
 
 ## Resume point / gates
 

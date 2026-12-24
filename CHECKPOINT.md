@@ -194,6 +194,7 @@ Scope: `arshitasanchit/Call-put-resume-`. Bot-1 ki purani detailed history puran
 - Unchanged Top-10 constituent engine par raw Close/Volume ke saath **4 selected Mondays** test kiye (40 Kaggle CSVs; Yahoo Finance collected third-party data). Source direction/breadth gate: **2/4 at −1 minute, 1/4 at raw time, 1/4 at +1 minute**. Raw time par sirf **2026-06-01** pass hua. `post_surge`/Omega causal definition missing hai, isliye ye full signal backtest ya proof nahi hai.
 - #8 ka focused actual-symbol public search kiya: GME/AMC/MRNA/RIVN/SMCI/US historical quote queries me matching public HF dataset nahi mila; authorized ThetaData/P123 coverage ab bhi required hai. Koi payment/signup nahi kiya.
 - Verification: `python3 backtest/deep_otm/verification_8_9/scripts/verify_results.py --stage` aur `.../verify_extended_results.py --stage` → **PASS**. Staged extended evidence: `harness/data/deep_otm_verification_8_9_extended.json`; memory: `memory/2026-12-24/deep-otm-extended-verification.md`.
+- Substantive delivery commit: `b0d671bef07ce699085a007d0c1d4abc945db2af`; exact resume metadata update follows.
 - **Decision:** #8/#9 proof/approval gates ab bhi **NOT PASS**. #9 100% WR claim unverified/rejected as proof; multi-instrument gate **NOT MET**; bot **NOT_READY_NOT_APPROVED**.
 
 ## Resume point

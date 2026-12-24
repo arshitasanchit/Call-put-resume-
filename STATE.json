@@ -1,7 +1,7 @@
 {
   "last_exp": "deep-otm-extended-verification-8-9",
   "next_exp": "authorized-genuine-data-second-instrument-and-causal-bhairava-validation",
-  "last_round_commit": "27e534441ec8683cbd8e7c07883b0e8098ebf8ce",
+  "last_round_commit": "b0d671bef07ce699085a007d0c1d4abc945db2af",
   "last_round_branch": "vibe/rulebook-72a178",
   "next_action": "Extended #9 bounded diagnostics are delivered: 29/37 exact option contracts covered through 2026-09-21, 8 uncovered; unchanged Top-10 pre-entry constituent diagnostic run on four selected Mondays. #8 focused actual-symbol public search found no complete authorized historical quote source. Next: authorized ThetaData/P123 coverage for #8; complete exact-expiry chains, causal post_surge/signal/exit/ratchet rules, all-session and non-traded constituent coverage for #9; then a second genuinely different instrument. No payment, deployment or live trading. Bot remains NOT_READY_NOT_APPROVED.",
   "pending_user": "Provide authorized ThetaData/P123 coverage for the actual p123 input symbols, or authorized Bhairava raw Top-10 constituent data plus complete exact-expiry chains and causal signal/exit specification. A second genuinely different instrument is also required. Do not purchase data or act on the promotional ad without explicit approval.",
@@ -213,7 +213,7 @@
     },
     "multi_instrument_gate": "NOT_MET",
     "bot_status": "NOT_READY_NOT_APPROVED",
-    "delivery_commit": "27e534441ec8683cbd8e7c07883b0e8098ebf8ce",
+    "delivery_commit": "b0d671bef07ce699085a007d0c1d4abc945db2af",
     "delivery_pr": "https://github.com/arshitasanchit/Call-put-resume-/pull/1",
     "staged_evidence_extended": "harness/data/deep_otm_verification_8_9_extended.json"
   }
