@@ -23,8 +23,8 @@
 | 7 | writer-flow-otm-buy | Original trade-log recomputation + bounded unchanged-source genuine-data chunk | Original NIFTY log 2021-10-01 through 2026-09-30; Q4 2021 chunk 2021-10-01 through 2021-12-30 (62 regular sessions) | Original: 38.6364% WR; +₹8,376.53. Chunk fixed_shift1: 68 trades, 39.7059% WR, +₹27,542.08 (59/68 exact matches) | Chunk fixed lot 65; official lot 50 variant +₹20,445.46 |
 | 8 | p123 OTM puts | Unchanged-source offline cached rerun | US stocks 2020-11-23 through 2025-11-17; 155 executed / 324 skipped | 37.4194% WR; −$14,435.00; PF 0.5209 | Source $100,000 paper capital; not NSE margin or live proof |
 | 9 | bhairava-1dte-monday-555 | Claim/audit inspection only | Selected 2026 Monday sessions plus 15 non-traded rows | 100% WR claim rejected as proof; exit diagnostic +₹32,629.07 | ₹20,000 ROI claim unverified; no live capital approval |
-| 10 | filtered-opening-range-option-buy | Original trade-log recomputation + bounded unchanged-source genuine-data chunk | Original NIFTY log 2021-10-01 through 2026-09-30; Q4 2021 chunk 2021-10-01 through 2021-12-30 (62 regular sessions) | Original: 41.5829% WR; −₹205,661.73. Chunk fixed_shift1: 25 trades, 64.0000% WR, +₹13,706.30 (12/41 exact; 26 no-chain) | Not deep OTM; coverage-qualified diagnostic |
-| 11 | swing-high-break-call | Original trade-log recomputation + bounded unchanged-source genuine-data chunk | Original NIFTY log 2021-10-05 through 2026-09-29; Q4 2021 chunk 2021-10-01 through 2021-12-30 (62 regular sessions) | Original: 40.6417% WR; −₹6,003.07. Chunk fixed_shift1: 15 trades, 33.3333% WR, −₹7,588.63 (15/18 exact) | Not deep OTM; three next-weekly chains missing |
+| 10 | filtered-opening-range-option-buy | Original trade-log recomputation + two bounded unchanged-source genuine-data chunks | Original NIFTY log 2021-10-01 through 2026-09-30; initial Q4 chunk and HF multi-expiry Q4 diagnostic (61 in-window sessions) | Original: 41.5829% WR; −₹205,661.73. Initial fixed_shift1: 25 trades, +₹13,706.30 (12/41 exact). HF chain-completed fixed_shift1: 42 trades, +₹3,788.71 (16/41 price/time; coverage/IV/futures-limited) | Not deep OTM; neither chunk is full-period validation |
+| 11 | swing-high-break-call | Original trade-log recomputation + two bounded unchanged-source genuine-data chunks | Original NIFTY log 2021-10-05 through 2026-09-29; initial Q4 chunk and HF multi-expiry Q4 diagnostic (61 in-window sessions) | Original: 40.6417% WR; −₹6,003.07. Initial fixed_shift1: 15 trades, −₹7,588.63 (15/18 exact). HF fixed_shift1: 18 trades, −₹8,333.14 (**18/18 exact**) | Not deep OTM; bounded negative result, no multi-instrument pass |
 
 Detailed evidence links are below. These are historical research results, not live-trading proof or guaranteed returns.
 
@@ -128,7 +128,7 @@ Detailed evidence links are below. These are historical research results, not li
 - **Source:** [craigmediaservices/p123_options_backtesting @ 79a687c](https://github.com/craigmediaservices/p123_options_backtesting/tree/79a687c885aca61b7311fb84cd46f661c22db096).
 - **Rules/classification:** speculative OTM put buying on US stocks, 90–150 DTE and strikes 15–25% below price; asymmetric payoff with many small losses and few large wins.
 - **Test/coverage:** unchanged source offline cached rerun; two runs had identical output hashes. Executed range 2020-11-23 through 2025-11-17.
-- **Genuine-data blocker:** the included ThetaData cache has 10,591 quotes, 136 of 196 input symbols and 199 quote dates; full coverage is absent. No new full genuine-data backtest is claimed.
+- **Genuine-data blocker:** the included ThetaData cache has 10,591 quotes, 136 of 196 input symbols and 199 quote dates; full coverage is absent. Deep-dive public alternatives were paid/limited and did not provide authorized complete intraday quotes/expirations/strikes. No new full genuine-data backtest is claimed.
 - **Result:** **479 input positions, 155 executed, 324 skipped (67.6409%); 58 wins / 97 losses, 37.4194% WR, −$14,435.00 net, PF 0.5209**.
 - **Drawdown methods:** source-reported **−$14,550.60 / −14.55%**; independent stable exit-date ordering **−$14,502.60 / −14.50%**; position-order **−$15,506.00**. These are kept separate because same-date ordering differs.
 - **Capital:** source $100,000 is paper capital, not NSE margin or live-trading approval.
@@ -140,7 +140,7 @@ Detailed evidence links are below. These are historical research results, not li
 - **Source:** [ca-manmohan/bhairava-1dte-monday-555 @ 4cb1612](https://github.com/ca-manmohan/bhairava-1dte-monday-555/tree/4cb16121fcf9bd97007f493777b5392062a8d2fb).
 - **Claim:** README claims **100% WR (37/37), 0.00% max drawdown, +980.3% ROI on INR 20,000**.
 - **Audit:** 37 selected Monday rows plus 15 separately listed non-traded rows; `pts_captured` differs from `exit_px - start_px` by more than 0.02 in **15/37 rows**.
-- **Genuine-data blocker:** raw Top-10 constituent 1-minute data and complete option chains are unavailable; a causal genuine-data backtest cannot be run from the included files.
+- **Genuine-data blocker:** raw Top-10 constituent 1-minute data and complete option chains are unavailable. HF `stocks_options/` contains sparse stock-option rows, and candidate Kaggle constituent datasets do not provide the exact constituent weights/signal implementation needed for causal replay. A causal genuine-data backtest cannot be run from the included files.
 - **CSV-recomputed audit fields (not independent proof):** 1-lot net ₹33,643.56; 20k net ₹196,058.72; 24-lot net ₹823,535.50; all 37 wins / 0 losses.
 - **Actual exit-based diagnostic:** using `(exit_px - start_px) * 75 - 65`, **37 wins / 0 losses, net ₹32,629.07, worst ₹115.00**. This is diagnostic only.
 - **Status:** unverified and rejected as proof; selected sessions and inconsistent fields require full raw data, causal replay, all sessions including non-traded days, and independent verification.
@@ -152,10 +152,11 @@ Detailed evidence links are below. These are historical research results, not li
 - **Classification:** not deep OTM; source delta range 0.45–0.72.
 - **Test/coverage:** original trade-log recomputation, 2021-10-01 through 2026-09-30.
 - **Bounded genuine-data rerun:** unchanged source on 62 regular Q4 2021 sessions. `fixed_shift0`: 25 trades / 12 wins / +₹2,577.23; `fixed_shift1`: 25 / 16 / +₹13,706.30; `official_shift1`: 25 / 16 / +₹10,271.08.
-- **Coverage/comparison:** F1 `+1` has **12/41 exact original matches** and 26 `no chain` sessions. Each daily file has one expiry prefix; next-weekly/min-DTE chains and full IV-rank history are unavailable.
+- **Initial coverage/comparison:** F1 `+1` has **12/41 exact original matches** and 26 `no chain` sessions. Each daily Kaggle file has one expiry prefix.
+- **HF chain-completed diagnostic:** 14 targeted HF files restore additional expiry labels for the bounded Q4 window. Fixed `shift1`: **42 trades, 23 wins / 19 losses, 54.7619% WR, +₹3,788.71 net, PF 1.0753, max DD ₹24,397.39**; fixed `shift0`: **42 trades, 18 / 24, −₹11,110.32**; official lot-50 `shift1`: **42 / 23 / 19, +₹2,457.08**. Only **16/41** original Q4 trades match on price/time in fixed `shift1`; full IV-rank history and original-lake VIX/futures remain unavailable. The stated window has **61** in-window sessions; the earlier 62 metadata count included 2021-12-31 outside the window.
 - **Result:** **796 trades, 331 wins / 465 losses, 41.5829% WR, −₹205,661.73 net, PF 0.7919, max DD ₹241,349.36, worst −₹5,639.32**.
 - **Status:** rejected for not being deep OTM and negative expectancy. The bounded chunk is a coverage-qualified diagnostic, not an exact full-period reproduction.
-- **Evidence:** `backtest/deep_otm/source/filtered_orb.csv`, exact source files, `backtest/deep_otm/genuine_nifty_candidates/`, and `harness/data/deep_otm_genuine_candidates.json`.
+- **Evidence:** `backtest/deep_otm/source/filtered_orb.csv`, exact source files, `backtest/deep_otm/genuine_nifty_candidates/`, `backtest/deep_otm/hf_multi_expiry_q4/`, and `harness/data/deep_otm_hf_multi_expiry_q4.json`.
 
 ### #11 swing-high-break-call
 
@@ -163,10 +164,11 @@ Detailed evidence links are below. These are historical research results, not li
 - **Classification:** not deep OTM; source delta 0.5.
 - **Test/coverage:** original trade-log recomputation, 2021-10-05 through 2026-09-29.
 - **Bounded genuine-data rerun:** unchanged source on 62 regular Q4 2021 sessions. `fixed_shift0`: 15 trades / 4 wins / −₹8,886.43; `fixed_shift1`: 15 / 5 / −₹7,588.63; `official_shift1`: 15 / 5 / −₹6,000.67.
-- **Original comparison:** F1 `+1` has **15/18 exact original matches**. `2021-11-03`, `2021-12-02` and `2021-12-23` need next-weekly chains that are absent. `avoid_0dte=False` gives 18 trades / 6 wins / −₹10,863.36 but is diagnostic only.
+- **Initial original comparison:** F1 `+1` has **15/18 exact original matches**. `2021-11-03`, `2021-12-02` and `2021-12-23` needed next-weekly chains absent from the one-expiry adapter. `avoid_0dte=False` gives 18 trades / 6 wins / −₹10,863.36 but is diagnostic only.
+- **HF chain-completed result:** fixed `shift1` now gives **18 trades, 6 wins / 12 losses, 33.3333% WR, −₹8,333.14 net, PF 0.5887, max DD ₹9,901.30**, with **18/18 exact original Q4 matches on every field**. Fixed `shift0`: 17 trades / 5 wins / −₹8,876.53; official lot-50 `shift1`: 18 / 6 / 12, −₹6,606.03 with 18/18 price/time matches. This is a bounded exact Q4 reproduction, not full-period or multi-instrument validation.
 - **Result:** **374 trades, 152 wins / 222 losses, 40.6417% WR, −₹6,003.07 net, PF 0.9819, max DD ₹42,751.75, worst −₹5,060.41**.
 - **Status:** rejected for not being deep OTM and negative expectancy. The bounded chunk confirms negative results but is not full-period or multi-instrument validation.
-- **Evidence:** `backtest/deep_otm/source/swing_break_call.csv`, exact source files, `backtest/deep_otm/genuine_nifty_candidates/`, and `harness/data/deep_otm_genuine_candidates.json`.
+- **Evidence:** `backtest/deep_otm/source/swing_break_call.csv`, exact source files, `backtest/deep_otm/genuine_nifty_candidates/`, `backtest/deep_otm/hf_multi_expiry_q4/`, and `harness/data/deep_otm_hf_multi_expiry_q4.json`.
 
 ### Screened/rejected sources without verified deep-OTM buying evidence
 
@@ -195,7 +197,7 @@ Under the standard one-lot/backtest assumptions, **none of the original five str
 2. **#4 TPMR:** exact-reproduction backup; validate actual execution margin, basis and rollover before any live use.
 3. **#2/#3:** complete missing data and repeat validation before upgrading status.
 4. **#5 PSAR:** do not prioritize for live use until full F1 coverage, complete sessions and timestamp reconciliation are available.
-5. **#6–#11 deep-OTM screen:** no candidate passed. #6 has a verified bounded 12-session genuine NIFTY chunk, still negative. #7/#10/#11 now have bounded Q4 genuine-data diagnostics with explicit coverage/timestamp limitations; #8/#9 remain data-blocked. Next research requires genuine full-period NSE deep-OTM option chains, causal replay, all sessions including non-traded days, skip rates, costs, OOS validation, and minimum two (preferably four) instrument tests. Do not promote a high-WR claim without raw trade logs and exit-based P&L.
+5. **#6–#11 deep-OTM screen:** no candidate passed. #6 has a verified bounded 12-session genuine NIFTY chunk, still negative. #7/#10/#11 have initial bounded Q4 diagnostics; the HF multi-expiry bundle adds #11 an exact 18/18 Q4 reproduction (still negative) and #10 coverage-limited variants (timestamp-sensitive, not exact). #8/#9 remain data-blocked after the deep-dive. Next research requires genuine full-period NSE deep-OTM option chains, causal replay, all sessions including non-traded days, skip rates, costs, OOS validation, and minimum two (preferably four) instrument tests. Do not promote a high-WR claim without raw trade logs and exit-based P&L.
 
 ## Multi-instrument and small-capital gate — before any bot
 
@@ -229,10 +231,10 @@ User requested that this concept be tested first. It is recorded as a **research
 | #5 PSAR | NIFTY futures research | **NOT MET — 2–4 instrument consistency tests pending** |
 | #6 expiry-lottery | NIFTY original-log + bounded 12-session genuine chunk; negative expectancy | **NOT MET — rejected; no multi-instrument test** |
 | #7 writer-flow OTM | NIFTY original-log + bounded Q4 genuine chunk; positive but timestamp/coverage limited | **NOT MET — research only** |
-| #8 p123 OTM puts | Partial US-stock offline cache; no new full genuine backtest | **NOT MET — not NSE or multi-instrument evidence** |
-| #9 Bhairava | selected-session audit; raw constituent data missing | **NOT MET — unverified claim rejected as proof** |
-| #10 filtered ORB | NIFTY original-log + bounded Q4 genuine chunk; 26 no-chain / not deep OTM | **NOT MET — rejected** |
-| #11 swing break call | NIFTY original-log + bounded Q4 genuine chunk; 15/18 exact / not deep OTM | **NOT MET — rejected** |
+| #8 p123 OTM puts | Partial US-stock offline cache; public alternatives inspected; no new full genuine backtest | **NOT MET — not NSE or multi-instrument evidence** |
+| #9 Bhairava | selected-session audit; sparse stock-option/candidate constituent sources; exact causal inputs missing | **NOT MET — unverified claim rejected as proof** |
+| #10 filtered ORB | NIFTY original-log + initial and HF chain-completed Q4 diagnostics; timestamp/coverage-limited / not deep OTM | **NOT MET — rejected** |
+| #11 swing break call | NIFTY original-log + HF Q4 diagnostic; 18/18 exact but negative / not deep OTM | **NOT MET — rejected** |
 
 ## New-test registration template
 

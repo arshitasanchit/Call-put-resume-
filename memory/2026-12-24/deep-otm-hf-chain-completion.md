@@ -33,4 +33,5 @@ The original strategy repository's requirements point to `sachin80d/india-stockm
 - Coverage correction: the stated Q4 window contains **61** in-window sessions; the earlier metadata count of 62 included 2021-12-31 outside the end date. The 75-day lookback file is retained for expiry-label resolution.
 - Verify advertised tech-stack claims against official documentation/pricing; no signup, payment, DM, comment or app deployment.
 - Update `STATE.json`, `CHECKPOINT.md`, `RESTORE.md`, `STRATEGY_REGISTER.md`, `JOURNEY.md`, `harness/data/` and PR #1 after evidence packaging.
+- Substantive evidence delivery: PR #1 commit `236c66b5a85d751ac2f6be2feadfdba28c02aff1`; register, restore ledger, checkpoint, journey and STATE metadata are being updated in the following metadata commit.
 - Bot remains `NOT_READY_NOT_APPROVED`; multi-instrument gate remains NOT MET; no live trading approved.

@@ -154,6 +154,19 @@ Scope: `arshitasanchit/Call-put-resume-`. Bot-1 ki purani detailed history puran
 - Status: all candidates remain research-only; multi-instrument gate **NOT MET**; bot **NOT_READY_NOT_APPROVED**; no live trading approved.
 - Delivery: PR #1 evidence commit `7a3e43fd8dbd74e99f44b66e934eb055bd698d73`; this metadata update records the exact resume-point. PR #17 targeted mirror remains a follow-up without a full old-repo clone.
 
+## 2026-12-24 — HF multi-expiry Q4 chain completion (#10/#11)
+
+- Recovered 14 targeted HF `thetrademarkk/india-index-options-1m` option files (2021-10-07 through 2022-01-13) with byte/SHA256 verification, plus the hash-verified NIFTY index. HF files contain preceding sessions for each expiry, not just expiry-day rows.
+- Cross-checked overlapping current-expiry HF rows against Kaggle: inspected keys and OHLC values match exactly, including 30,973/30,973 rows on 2021-12-02. Kaggle is authoritative for overlapping keys; HF supplies additional expiry labels. Exact duplicate HF rows removed; final combined data has zero duplicate `(timestamp, symbol)` keys.
+- Coverage correction: the stated Q4 window contains **61** regular sessions, not 62; the earlier metadata count included 2021-12-31 outside the end date. The bundle retains 75 lookback days for expiry-label resolution and excludes partial 2021-11-04 fail-closed.
+- #11 swing-break fixed lot/F1 `+1`: **18 trades, 6 wins / 12 losses, 33.3333% WR, −₹8,333.14 net, PF 0.5887, max DD ₹9,901.30**. All **18/18** original Q4 trades match exactly on every field, including the three previously missing next-weekly-chain dates.
+- #10 filtered ORB chain-completed fixed/F1 `+1`: **42 trades, 23 wins / 19 losses, 54.7619% WR, +₹3,788.71 net, PF 1.0753, max DD ₹24,397.39**. Fixed raw shift0 is **−₹11,110.32**; official lot-50 shift1 is **+₹2,457.08**. Only **16/41** original Q4 trades match on price/time, so this remains a coverage/IV/futures-limited diagnostic, not an exact original-lake reproduction or a pass.
+- Original companion `nsefo-lake` README/SCHEMA confirms authorized broker data is required and market data is not committed. Public HF/Kaggle data supports bounded diagnostics only; full IV-rank history and original-lake intraday VIX/futures remain external gates.
+- #8 p123: public alternatives were inspected, but no authorized complete ThetaData intraday coverage was found; no new full genuine result. #9 Bhairava: HF stock-option rows are sparse and candidate constituent datasets do not supply the exact causal signal inputs; its 100% WR/0 DD claim remains rejected as proof.
+- Bundle: `backtest/deep_otm/hf_multi_expiry_q4/`; staged evidence: `harness/data/deep_otm_hf_multi_expiry_q4.json`; memory: `memory/2026-12-24/deep-otm-hf-chain-completion.md`.
+- Verification: `python3 backtest/deep_otm/hf_multi_expiry_q4/verify_results.py` passes compact checks; with `HF_DIR` and `GENUINE_DATA`, all 14 HF files, NIFTY index and 210 Kaggle inputs pass hashes. Packaged #11 trade log reproduced byte-identically.
+- Substantive delivery: PR #1 commit `236c66b5a85d751ac2f6be2feadfdba28c02aff1`. Raw archives are not committed. Multi-instrument gate **NOT MET**; bot **NOT_READY_NOT_APPROVED**; no live trading approved. Next: official-doc verification of the promotional tech stack and remaining #8/#9 data gates.
+
 ## Resume point
 
 Authoritative exact next step: `STATE.json` → `next_action`. Detailed session logs: `memory/2026-12-24/`.

@@ -1,11 +1,11 @@
 {
   "last_exp": "deep-otm-hf-multi-expiry-q4-chain-completion",
-  "next_exp": "package-hf-chain-evidence-and-verify-tech-stack-claims",
-  "last_round_commit": "7a3e43fd8dbd74e99f44b66e934eb055bd698d73",
+  "next_exp": "verify-promotional-tech-stack-and-close-remaining-genuine-data-gates",
+  "last_round_commit": "236c66b5a85d751ac2f6be2feadfdba28c02aff1",
   "last_round_branch": "vibe/rulebook-72a178",
-  "next_action": "HF multi-expiry recovery is complete for the bounded Q4 2021 diagnostic: 14 targeted HF files were SHA256-verified and overlapping Kaggle current-expiry OHLC rows matched exactly. #11 fixed_shift1 now reproduces all 18/18 original Q4 trades exactly (-Rs8,333.14 net); #10 chain-completed fixed_shift1 is 42 trades, +Rs3,788.71 net but only 16/41 original price/time matches and remains IV/futures/coverage-limited. Raw parquet/CSVs are not committed. Next: package scripts/manifests/results/verifier under backtest/deep_otm/hf_multi_expiry_q4, update all durable ledgers and PR #1, then verify the promotional tech-stack claims from official docs. #8 full ThetaData coverage and #9 causal Top-10 constituent/signal inputs remain blocked; no new full genuine result is claimed for either. Bot NOT_READY_NOT_APPROVED; multi-instrument gate NOT MET; no live trading.",
-  "pending_user": "Package and verify the HF-chain evidence, then evaluate the advertised OpenCode/GitHub/Neon/Cloudflare/PostHog/Dodo Pay/domain claims using official documentation. Authorized original-lake futures/VIX, full ThetaData coverage and Bhairava causal constituent/signal data are still required for broader validation.",
-  "data_status": "Deep-OTM evidence imported: original NIFTY logs recomputed; p123 offline cached rerun and Bhairava claim audit retained; #6 bounded genuine chunk verified; #7/#10/#11 bounded Q4 2021 genuine-data diagnostics completed with 62 regular sessions, September futures warmup, 210 targeted input manifests, raw/official lot and timestamp variants, original comparisons and coverage ledgers. No independent full-period NSE option-chain backtest is claimed. Raw Kaggle CSVs remain external scratch restore items; daily HF-decoded IndiaVIX is not the original intraday lake VIX. Raw multi-GB archives are not committed.",
+  "next_action": "HF multi-expiry Q4 evidence is delivered in backtest/deep_otm/hf_multi_expiry_q4 and harness/data/deep_otm_hf_multi_expiry_q4.json; substantive commit 236c66b5a85d751ac2f6be2feadfdba28c02aff1 is pushed to PR #1. #11 fixed_shift1 exactly reproduces 18/18 original Q4 trades (-Rs8,333.14 net); #10 chain-completed fixed_shift1 is 42 trades, +Rs3,788.71 net but only 16/41 original price/time matches and remains coverage/IV/futures-limited. The stated Q4 window has 61 sessions; earlier 62 metadata count included 2021-12-31 outside the window. Raw archives are not committed; compact and raw-hash verifiers pass. Next: verify the advertised OpenCode/GitHub/Neon/Cloudflare/PostHog/Dodo Pay/domain claims against official docs, and keep #8/#9 fail-closed pending full ThetaData and causal Bhairava constituent/signal inputs. Multi-instrument gate NOT MET; bot NOT_READY_NOT_APPROVED; no live trading.",
+  "pending_user": "No signup, payment, DM, comment or app deployment for the promotional stack. Verify each claim from official documentation/pricing. Authorized original-lake futures/VIX, full ThetaData coverage and Bhairava causal constituent/signal data remain external data gates.",
+  "data_status": "Deep-OTM evidence now includes the bounded HF multi-expiry Q4 bundle: 14 SHA256-verified HF option files plus NIFTY index, 210 Kaggle input references, 61 in-window sessions, six #10/#11 variants, exact #11 18/18 Q4 reproduction and coverage-limited #10 diagnostics. Raw archives are not committed; original-lake full-period replay, full ThetaData coverage and Bhairava causal inputs remain blocked.",
   "bot_status": "NOT_READY_NOT_APPROVED",
   "multi_instrument_gate": "minimum_2_preferably_4_consistent_results_required; candidates_1_to_11_not_met",
   "rulebook": "AGENTS.md",
@@ -15,7 +15,7 @@
   "last_round_commit_pr17": "391e047506d64092db29b8e84cb7009f8b9beeeb",
   "small_capital_rule": "integer_lots_only; fractional_lots_not_assumed; capital_below_one_lot_plus_margin_and_costs_is_paper_trading_only",
   "leverage_concept_rule": "high_notional_low_premium_research_hypothesis_first; not_a_profit_guarantee; live_trading_not_approved",
-  "deep_otm_research": "research_screen_complete_no_verified_high_wr_deep_otm_buying_candidate; candidates_6_to_11_registered; candidate_6_bounded_genuine_nifty_chunk_verified_negative; candidates_7_10_11_bounded_q4_genuine_diagnostics_complete_coverage_limited; candidates_8_9_genuine_data_blocked; evidence_and_restore_ledgers_updated",
+  "deep_otm_research": "research_screen_complete_no_verified_high_wr_deep_otm_buying_candidate; candidates_6_to_11_registered; candidate_6_bounded_chunk_negative; candidates_7_10_11_initial_q4_diagnostics_complete; hf_multi_expiry_q4_bundle_delivered_with_11_exact_18_of_18_q4_reproduction_and_10_coverage_limited_variants; candidates_8_9_remain_data_blocked; multi_instrument_gate_not_met",
   "candidate_6_genuine_chunk": {
     "status": "bounded_genuine_data_chunk_complete_negative_not_full_validation",
     "bundle": "backtest/deep_otm/kaggle_nifty_genuine_chunk/",
@@ -87,6 +87,40 @@
     "multi_instrument_gate": "NOT_MET",
     "bot_status": "NOT_READY_NOT_APPROVED",
     "delivery_commit": "7a3e43fd8dbd74e99f44b66e934eb055bd698d73",
+    "delivery_pr": "https://github.com/arshitasanchit/Call-put-resume-/pull/1"
+  },
+  "candidate_10_11_hf_chain_completion": {
+    "status": "bounded_hf_multi_expiry_diagnostic_delivered_not_full_validation",
+    "bundle": "backtest/deep_otm/hf_multi_expiry_q4/",
+    "staged_evidence": "harness/data/deep_otm_hf_multi_expiry_q4.json",
+    "in_window_sessions": 61,
+    "lookback_days": 75,
+    "raw_files": {
+      "hf_option_files": 14,
+      "kaggle_files": 210,
+      "raw_archives_committed": false
+    },
+    "swing_break_fixed_shift1": {
+      "trades": 18,
+      "wins": 6,
+      "losses": 12,
+      "net_pnl_inr": -8333.14,
+      "exact_original_matches": 18
+    },
+    "filtered_orb_fixed_shift1": {
+      "trades": 42,
+      "wins": 23,
+      "losses": 19,
+      "net_pnl_inr": 3788.71,
+      "exact_price_time_matches": 16,
+      "status": "coverage_iv_futures_limited_not_exact_original_reproduction"
+    },
+    "coverage_correction": "61 in-window Q4 sessions; earlier 62 count included 2021-12-31 outside the stated window",
+    "p123_status": "partial_cache_and_public_alternatives_inspected_no_new_full_genuine_backtest",
+    "bhairava_status": "sparse_stock_option_and_candidate_constituent_sources_inspected_no_causal_backtest",
+    "multi_instrument_gate": "NOT_MET",
+    "bot_status": "NOT_READY_NOT_APPROVED",
+    "delivery_commit": "236c66b5a85d751ac2f6be2feadfdba28c02aff1",
     "delivery_pr": "https://github.com/arshitasanchit/Call-put-resume-/pull/1"
   }
 }

@@ -89,3 +89,12 @@ Full tables: `backtest/RESULTS.md`. Session evidence: `memory/2026-12-24/expiry-
 - **#11 swing break:** fixed F1 `+1` **15 trades, 5 wins / 10 losses, 33.3333% WR, −₹7,588.63 net, max DD ₹9,969.30**; **15/18 exact original matches**. Three expiry-day trades need unavailable next-weekly chains. `avoid_0dte=False` diagnostic: **18 / 6 / −₹10,863.36**, not exact source.
 - **#8/#9:** no new genuine result. p123 cache is partial (10,591 quotes, 136/196 symbols, 199 dates); Bhairava lacks raw Top-10 constituent 1-minute data and complete option chains.
 - Evidence: `backtest/deep_otm/genuine_nifty_candidates/`; staged JSON: `harness/data/deep_otm_genuine_candidates.json`; memory: `memory/2026-12-24/deep-otm-genuine-candidates.md`. Multi-instrument gate **NOT MET**; bot **NOT_READY_NOT_APPROVED**.
+
+## HF multi-expiry Q4 chain completion (2026-12-24)
+
+- Fourteen targeted HF option files plus the NIFTY index were hash-verified; overlapping current-expiry HF/Kaggle OHLC rows matched exactly. The merge restores additional expiry labels without committing raw archives.
+- **#11 fixed/F1 `+1`: 18 trades, 6 wins / 12 losses, −₹8,333.14 net, with 18/18 exact original Q4 matches.** This closes the three missing next-weekly-chain dates in the bounded chunk; full-period result remains negative and the strategy is not deep OTM.
+- **#10 chain-completed fixed/F1 `+1`: 42 trades, 23 / 19, +₹3,788.71 net**, but fixed raw shift0 is negative and only 16/41 original Q4 trades match on price/time. It remains coverage/IV/futures-limited and is not deep OTM.
+- Coverage correction: **61 in-window Q4 sessions**; the earlier 62 metadata count included 2021-12-31 outside the stated window. The 75-day lookback file and zero duplicate keys are verified.
+- Evidence: `backtest/deep_otm/hf_multi_expiry_q4/`; staged JSON: `harness/data/deep_otm_hf_multi_expiry_q4.json`; memory: `memory/2026-12-24/deep-otm-hf-chain-completion.md`. Substantive PR #1 commit: `236c66b5a85d751ac2f6be2feadfdba28c02aff1`.
+- #8/#9 remain fail-closed pending full ThetaData and causal Bhairava constituent/signal inputs. Promotional tech-stack claims are the next verification task; no signup/payment/deployment. Multi-instrument gate **NOT MET**; bot **NOT_READY_NOT_APPROVED**.
