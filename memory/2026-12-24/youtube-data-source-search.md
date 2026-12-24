@@ -30,6 +30,8 @@ Bhai ne YouTube par dhoondhne ko kaha ki NIFTY/BANKNIFTY options historical data
 - #8 p123 ke liye ye NSE/Upstox/Dhan routes actual US-stock ThetaData inputs ka replacement NAHI hain; authorized ThetaData/P123 coverage ab bhi required hai.
 - #9 100% WR claim abhi bhi unverified/rejected as proof; bot `NOT_READY_NOT_APPROVED`; multi-instrument gate `NOT_MET`.
 
+Substantive delivery commit: `53a7d0a2a45c61a9e35fb11b1f3fe317b4904a5f`; draft PR #1 branch `vibe/rulebook-72a178`.
+
 ## Resume point
 
 Next: user ke approval par Dhan pricing + exact eight-date coverage check, ya public raw-tick bounded restore. Official NSE lot verification, causal signal/exit/fill/cost rules aur all-session constituents ab bhi pending hain.

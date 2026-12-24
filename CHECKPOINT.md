@@ -216,6 +216,7 @@ Scope: `arshitasanchit/Call-put-resume-`. Bot-1 ki purani detailed history puran
 - StocksRin/FNOAnalysis account/subscription signals hain; MaticAlgos direct pages private/unverified hain; webfun tutorial real-time/affiliated-broker account par depend karta hai. Inhe verified free historical source nahi mana.
 - Detailed links/table: `memory/2026-12-24/youtube-data-source-search.md`. Koi signup, payment, API key ya full download nahi kiya.
 - Current #9 free lead ab bhi public Kaggle raw-tick datasets hain; Dhan/Upstox sirf explicit user approval par authorized account route ho sakte hain. #9 100% WR claim unverified/rejected as proof; bot `NOT_READY_NOT_APPROVED`; multi-instrument gate `NOT_MET`.
+- Substantive delivery commit: `53a7d0a2a45c61a9e35fb11b1f3fe317b4904a5f`; draft PR #1 branch `vibe/rulebook-72a178`.
 
 ## Resume point
 
