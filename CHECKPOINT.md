@@ -206,6 +206,7 @@ Scope: `arshitasanchit/Call-put-resume-`. Bot-1 ki purani detailed history puran
 - Other leads did not close the gap: Pawan snapshots lack the exact 2026-11-16 target contract; the mvignesh stock mirror ends before the missing Sep–Nov sessions; Stocks Rin has subscription/payment signals; MaticAlgos is private; OpenChart API/expired-contract coverage is unverified.
 - Compact evidence: `backtest/deep_otm/verification_8_9/data/free_source_search.json`, summary `results/free_source_search_summary.json`, staged `harness/data/deep_otm_free_source_search.json`, memory `memory/2026-12-24/free-source-search-8-9.md`.
 - Verification: `python3 backtest/deep_otm/verification_8_9/scripts/verify_free_source_search.py`, original `verify_results.py --stage`, extended `verify_extended_results.py --stage`, and `backtest/deep_otm/recompute_metrics.py` → **all PASS**.
+- Substantive delivery commit: `efe07a3dc0178e4c167b364401c29b18a3d7a756`; exact resume metadata update follows; draft PR #1 branch `vibe/rulebook-72a178`.
 - **Decision:** #9 100% WR remains unverified/rejected as proof; #8 remains unverified; multi-instrument gate **NOT MET**; bot **NOT_READY_NOT_APPROVED**.
 
 ## Resume point

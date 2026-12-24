@@ -1,7 +1,7 @@
 {
   "last_exp": "free-source-search-and-bounded-entry-probes-8-9",
   "next_exp": "bounded-free-source-full-replay-and-authorized-p123-coverage",
-  "last_round_commit": "b0d671bef07ce699085a007d0c1d4abc945db2af",
+  "last_round_commit": "efe07a3dc0178e4c167b364401c29b18a3d7a756",
   "last_round_branch": "vibe/rulebook-72a178",
   "next_action": "Free-source search is complete: public vaibhav9401 raw-tick datasets cover 7 of the 8 uncovered #9 dates (2026-09-28 was HTTP 403), and two bounded entry-minute probes were completed without full-file downloads. These are data-access leads and diagnostics only, not full-trade or 100% WR proof. Next: approve bounded range-based restore or provide authorized complete exact-expiry chains and all-session Top-10 constituents for #9; verify official NSE lot size (dataset metadata 65 versus source engine 75), causal post_surge/signal/exit/ratchet rules, fills and costs. #8 still requires authorized ThetaData/P123 actual-symbol coverage. Then validate a second genuinely different instrument (preferably four total) with OOS evidence. No payment, deployment or live trading. Bot remains NOT_READY_NOT_APPROVED.",
   "pending_user": "For full #9 replay, approve bounded range-based restore from the public raw-tick source or provide authorized complete exact-expiry chains and all-session Top-10 constituent data. #8 requires authorized ThetaData/P123 coverage for the actual input symbols. Do not purchase data or act on the promotional ad without explicit approval.",
@@ -213,7 +213,7 @@
     },
     "multi_instrument_gate": "NOT_MET",
     "bot_status": "NOT_READY_NOT_APPROVED",
-    "delivery_commit": "b0d671bef07ce699085a007d0c1d4abc945db2af",
+    "delivery_commit": "efe07a3dc0178e4c167b364401c29b18a3d7a756",
     "delivery_pr": "https://github.com/arshitasanchit/Call-put-resume-/pull/1",
     "staged_evidence_extended": "harness/data/deep_otm_verification_8_9_extended.json",
     "free_source_search": {
@@ -253,7 +253,8 @@
       ],
       "official_lot_verification": "REQUIRED — dataset metadata lot_size 65 versus source engine LOT_SIZE 75",
       "full_exact_contract_replay_completed": false,
-      "causal_signal_exit_fill_cost_validation": "NOT_PASS"
+      "causal_signal_exit_fill_cost_validation": "NOT_PASS",
+      "delivery_commit": "efe07a3dc0178e4c167b364401c29b18a3d7a756"
     },
     "staged_evidence_free_source": "harness/data/deep_otm_free_source_search.json"
   }

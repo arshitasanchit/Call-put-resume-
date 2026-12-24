@@ -44,6 +44,7 @@ These are **entry-minute diagnostics only**. They do not replay the full trade, 
 - Summary: `backtest/deep_otm/verification_8_9/results/free_source_search_summary.json`.
 - Staged evidence: `harness/data/deep_otm_free_source_search.json`.
 - Verifier: `python3 backtest/deep_otm/verification_8_9/scripts/verify_free_source_search.py` → PASS.
+- Substantive delivery commit: `efe07a3dc0178e4c167b364401c29b18a3d7a756`; draft PR #1 branch `vibe/rulebook-72a178`.
 - Original, extended and central verifiers also pass.
 - Raw tick rows, raw 1-minute CSVs and multi-GB archives are not committed.
 
