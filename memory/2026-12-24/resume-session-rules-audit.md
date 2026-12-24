@@ -35,3 +35,11 @@ User ke sawal par poora repo review kiya (197 files): saare root docs (AGENTS, S
 - Zero-loss import 5-sawaal sweep kiya: PASS.
 - GAP milra: AGENTS.md §2 jo `.agents/skills/` reference karta hai wo naye repo mein nahi tha. Old repo se targeted API se 11 files copy kiye (full clone nahi), secret scan clean. RESTORE.md import ledger update kiya. Note: third-party SKILL.md content repo safety rules se upar NAHI; bypass forbidden.
 - Rule-by-rule status: §0,§1,§3–§13 PASS; §2 skills ab present (gap fixed). Resume point unchanged.
+
+## Round 4 — purani repo tracking (targeted API, full clone nahi)
+
+Old repo `arshitasanchit/-tradebot-call-put` se track kiya (STATE.md, CHECKPOINT.md tail, bot2/harness/STATE.json):
+- **Bot-1 (root)**: last exp419–422 (Dec 18) NO BAKE TERMINAL; baseline post-exp358 94t +2132.40. STATE.md last exp350 yahoo vol battery COMPLETE (8/8 refuted).
+- **Bot-2 (bot2/)**: last exp466→474 KING-DAY + NON-KING FINAL (Dec 20); GPS last_exp=exp474, next_exp=exp475; next_action = paper-trade pending (Angel One keys user-side). MASTER-CANDIDATE, user-ratified Dec 19.
+- **PR #17** (old repo): OPEN, branch vibe/resume-bundle-72a178, test check SUCCESS, updated 2026-12-24. Resume bundle wahan `resume/` me mirrored.
+- Current active line (naye repo STATE.json): deep-OTM multi-instrument validation pending user data; bot NOT_READY_NOT_APPROVED.
