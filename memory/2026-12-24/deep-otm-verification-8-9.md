@@ -1,5 +1,7 @@
 # Deep-OTM #8/#9 genuine-data verification — 2026-12-24
 
+> Extended update: `deep-otm-extended-verification.md` records the later 29/37-contract coverage and four-session constituent diagnostic. The 24-contract/13-uncovered counts below are the preserved original bundle, not the latest resume state.
+
 ## Resume summary
 
 User ke request par candidates #8 `p123_options_backtesting` aur #9 `bhairava-1dte-monday-555` ko deeply verify karne ki koshish ki. Pehle original repositories, source rules, audit ledgers aur missing causal inputs inspect kiye. Phir public data coverage search ki aur feasible bounded diagnostics chalaye. Koi full multi-GB clone, paid data purchase, signup, deployment ya live trade nahi hua.

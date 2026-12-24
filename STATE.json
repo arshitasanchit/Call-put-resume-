@@ -1,11 +1,11 @@
 {
-  "last_exp": "deep-otm-verification-8-9",
-  "next_exp": "authorized-genuine-data-and-second-instrument-validation",
+  "last_exp": "deep-otm-extended-verification-8-9",
+  "next_exp": "authorized-genuine-data-second-instrument-and-causal-bhairava-validation",
   "last_round_commit": "27e534441ec8683cbd8e7c07883b0e8098ebf8ce",
   "last_round_branch": "vibe/rulebook-72a178",
-  "next_action": "Bounded #8/#9 verification bundle is delivered in substantive commit 27e534441ec8683cbd8e7c07883b0e8098ebf8ce on PR #1. #8 is not independently verified: 492 raw rows reconcile to 479 after 13 zero-quantity exclusions, and cache Greeks/OI are zero. #9 has a bounded 24-contract Upstox 1m diagnostic (375 bars each; 13 claims uncovered), but the 100% WR/0% DD/ROI claim is unverified and rejected as proof. Next: authorized ThetaData/P123 coverage for #8; raw Top-10 constituents, complete exact-expiry chains, causal signal/exit rules and all sessions for #9; then a second genuinely different instrument. No payment, deployment or live trading.",
+  "next_action": "Extended #9 bounded diagnostics are delivered: 29/37 exact option contracts covered through 2026-09-21, 8 uncovered; unchanged Top-10 pre-entry constituent diagnostic run on four selected Mondays. #8 focused actual-symbol public search found no complete authorized historical quote source. Next: authorized ThetaData/P123 coverage for #8; complete exact-expiry chains, causal post_surge/signal/exit/ratchet rules, all-session and non-traded constituent coverage for #9; then a second genuinely different instrument. No payment, deployment or live trading. Bot remains NOT_READY_NOT_APPROVED.",
   "pending_user": "Provide authorized ThetaData/P123 coverage for the actual p123 input symbols, or authorized Bhairava raw Top-10 constituent data plus complete exact-expiry chains and causal signal/exit specification. A second genuinely different instrument is also required. Do not purchase data or act on the promotional ad without explicit approval.",
-  "data_status": "Bounded #8/#9 verification evidence is delivered in PR #1. #8 parser/cache audit is complete but not independently verified; #9 bounded candle diagnostic is complete but does not validate the claim. Raw remote archives and raw 1-minute CSVs remain external; multi-instrument gate NOT MET; bot NOT_READY_NOT_APPROVED.",
+  "data_status": "Original and extended #8/#9 bounded evidence is delivered in PR #1. #8 remains not independently verified; #9 extended option coverage is 29/37 with 8 uncovered and a four-session constituent pre-entry warning, but the 100% WR claim remains unverified/rejected as proof. Raw remote archives and raw 1-minute CSVs remain external; multi-instrument gate NOT MET; bot NOT_READY_NOT_APPROVED.",
   "bot_status": "NOT_READY_NOT_APPROVED",
   "multi_instrument_gate": "minimum_2_preferably_4_consistent_results_required; candidates_1_to_11_not_met",
   "rulebook": "AGENTS.md",
@@ -146,7 +146,7 @@
     "delivery_pr": "https://github.com/arshitasanchit/Call-put-resume-/pull/1"
   },
   "candidate_8_9_verification": {
-    "status": "bounded_real_data_diagnostics_complete_not_full_validation",
+    "status": "extended_bounded_real_data_diagnostics_complete_not_full_validation",
     "bundle": "backtest/deep_otm/verification_8_9/",
     "staged_evidence": "harness/data/deep_otm_verification_8_9.json",
     "p123": {
@@ -158,23 +158,63 @@
       "skipped": 324,
       "cached_net_usd": -14435.0,
       "cache_greeks_oi": "all_zero",
-      "next_input": "authorized ThetaData/P123 coverage for actual input symbols"
+      "next_input": "authorized ThetaData/P123 coverage for the actual input symbols; no matching complete public dataset found in focused search",
+      "public_search": "backtest/deep_otm/verification_8_9/data/p123_public_data_search.json"
     },
     "bhairava": {
-      "status": "unverified_rejected_as_proof",
-      "covered_contracts": 24,
-      "bars_per_contract": 375,
+      "status": "unverified_rejected_as_proof_extended_bounded_diagnostic",
+      "covered_contracts": 29,
+      "bars_per_contract": [
+        375,
+        385
+      ],
       "covered_date_min": "2026-01-05",
-      "covered_date_max": "2026-07-20",
-      "uncovered_claims": 13,
-      "entry_close_exact": "5/24",
-      "causal_peak_then_exit": "17/24",
-      "fixed_15m_replay": "diagnostic_only_not_validation",
-      "next_input": "raw Top-10 constituents, complete exact-expiry chains, causal signal/exit rules and all sessions"
+      "covered_date_max": "2026-09-21",
+      "uncovered_claims": 8,
+      "entry_close_exact": "7/29",
+      "causal_peak_then_exit": "22/29",
+      "fixed_15m_replay": "diagnostic_only_not_validation; extended wins 28/29, 29/29, 29/29 before costs at -1/raw/+1",
+      "next_input": "complete exact-expiry chains for the 8 uncovered claims; all-session raw Top-10 constituents; causal post_surge/signal/exit/ratchet specification and fill/cost evidence",
+      "uncovered_dates": [
+        "2026-09-28",
+        "2026-10-05",
+        "2026-10-12",
+        "2026-10-19",
+        "2026-10-26",
+        "2026-11-02",
+        "2026-11-09",
+        "2026-11-16"
+      ],
+      "entry_in_range": "28/29",
+      "peak_bar_after_entry": "28/29",
+      "exit_bar_after_entry": "29/29",
+      "timestamp_sensitivity": {
+        "-1": "22/29 causal sequences",
+        "0": "22/29 causal sequences",
+        "1": "21/29 causal sequences"
+      },
+      "constituent_pre_entry": {
+        "sessions": [
+          "2026-05-25",
+          "2026-06-01",
+          "2026-06-08",
+          "2026-06-15"
+        ],
+        "raw_constituent_files": 40,
+        "source": "opendataforresearch/nifty-50-stocks; Kaggle metadata Yahoo Finance API; third-party OHLCV",
+        "direction_breadth_gate_pass": {
+          "-1": "2/4",
+          "0": "1/4",
+          "1": "1/4"
+        },
+        "post_surge": "not_causally_defined",
+        "status": "bounded_pre_entry_diagnostic_not_full_causal_backtest"
+      }
     },
     "multi_instrument_gate": "NOT_MET",
     "bot_status": "NOT_READY_NOT_APPROVED",
     "delivery_commit": "27e534441ec8683cbd8e7c07883b0e8098ebf8ce",
-    "delivery_pr": "https://github.com/arshitasanchit/Call-put-resume-/pull/1"
+    "delivery_pr": "https://github.com/arshitasanchit/Call-put-resume-/pull/1",
+    "staged_evidence_extended": "harness/data/deep_otm_verification_8_9_extended.json"
   }
 }

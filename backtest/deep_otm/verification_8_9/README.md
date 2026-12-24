@@ -7,7 +7,7 @@ Multi-instrument gate: **NOT MET**
 ## Bottom line
 
 - **#8 `p123_options_backtesting`: not independently verified.** The existing offline cached result is negative, but it is not a new full genuine-data backtest. The source cache is partial and its IV, delta, gamma, theta, vega and open-interest fields are all zero.
-- **#9 `bhairava-1dte-monday-555`: 100% WR claim remains unverified and is rejected as proof.** Genuine third-party 1-minute candles allowed a bounded diagnostic on 24 exact contracts, but they did not validate the signal engine, ratchet exits, fills, all 37 sessions, or the claimed ROI.
+- **#9 `bhairava-1dte-monday-555`: 100% WR claim remains unverified and is rejected as proof.** The original bounded diagnostic covered 24 exact contracts; the extended diagnostic now covers **29 exact contracts** with **8 claims still uncovered**. Neither dataset validated the signal engine, ratchet exits, fills, all 37 sessions, or the claimed ROI.
 - No live trading, bot deployment, payment, signup, or promotional action was performed.
 
 ## #8 p123 audit
@@ -53,15 +53,45 @@ The source engine arithmetic reproduces the selected ledger's claimed values: �
 
 See `results/bhairava_summary.json`, `data/bhairava_comparison.csv`, and `data/bhairava_causal_range_sequence.csv` for row-level evidence.
 
+## Extended update — additional exact contracts and constituent pre-entry test
+
+A second public dataset, `manishbaliii/nifty-options-data/upstox_FINAL_COMPLETE.parquet`, supplied the five previously uncovered exact contracts for **2026-07-27, 2026-08-17, 2026-08-24, 2026-08-31 and 2026-09-21**. Its feed/README was not independently documented, so it is labelled third-party public candles with unverified provenance—not official NSE data. The remote file is 201,951,644 bytes with 19,250,778 rows and 19 row groups. Only row groups 15–18 and required columns were read: **5 range requests / 39,239,541 bytes**, not the full archive. The remote LFS SHA256 is recorded in `data/bhairava_extended_contract_manifest.json`; raw contract CSVs are not committed.
+
+Combined with the original `rissin` coverage, the extended diagnostic covers **29/37 claims**, through **2026-09-21**, with **8 claims still uncovered**: 2026-09-28, 2026-10-05, 2026-10-12, 2026-10-19, 2026-10-26, 2026-11-02, 2026-11-09 and 2026-11-16. The exact missing list is preserved in `data/extended/bhairava_comparison.csv`.
+
+| Extended check | Result |
+|---|---:|
+| Covered exact contracts | 29/37 |
+| Bars per contract | 375 or 385 |
+| Entry bar found | 29/29 |
+| Ledger entry exactly equals entry-bar close | 7/29 |
+| Ledger entry inside entry-bar high/low | 28/29 |
+| Ledger peak inside a post-entry bar | 28/29 |
+| Ledger exit inside a post-entry bar | 29/29 |
+| Candle-range entry → peak → exit sequence | 22/29 |
+
+Timestamp sensitivity for causal sequences is **22/29 at −1 minute, 22/29 at raw time and 21/29 at +1 minute**. The fixed-15-minute replay remains only a different-exit diagnostic: **28/29, 29/29 and 29/29 positive before costs**, with net **₹60,416.25, ₹82,566.00 and ₹70,117.50** respectively. Predetermined ledger entry times and missing causal signal/fill rules mean this is not validation.
+
+A separate bounded constituent test used the unchanged `Top10ConstituentEngine` on raw Close/Volume for all ten stocks on **2026-05-25, 2026-06-01, 2026-06-08 and 2026-06-15** (40 Kaggle CSVs, 354 bars per stock per session). Kaggle metadata says the data was collected using the Yahoo Finance API; it is third-party OHLCV, not official NSE order-book evidence. Using the source's pre-entry direction/breadth thresholds:
+
+| Entry-time variant | Claimed direction/breadth gate pass |
+|---|---:|
+| −1 minute | 2/4 |
+| Raw time | 1/4 |
+| +1 minute | 1/4 |
+
+At raw time, only **2026-06-01** passed the direction/breadth diagnostic; **2026-05-25, 2026-06-08 and 2026-06-15** did not. This is a warning against the claimed signals, not a full backtest: `post_surge` has no causal definition in the source, so Omega, genuine entry signals, ratchet exits and fills cannot be replayed. The 40 raw CSVs and their byte/SHA256 manifest remain external.
+
 ## Reproduction
 
 From the repository root:
 
 ```bash
 python3 backtest/deep_otm/verification_8_9/scripts/verify_results.py --stage
+python3 backtest/deep_otm/verification_8_9/scripts/verify_extended_results.py --stage
 ```
 
-The verifier uses only the Python standard library and the committed derived ledgers. To regenerate the derived analysis, restore the raw contract CSVs using `data/bhairava_contract_manifest.json`, then use an environment with pandas and pyarrow and set `BHAIRAVA_CONTRACT_DIR`:
+Both verifiers use only the Python standard library and the committed derived ledgers. To regenerate the original derived analysis, restore the raw contract CSVs using `data/bhairava_contract_manifest.json`, then use an environment with pandas and pyarrow and set `BHAIRAVA_CONTRACT_DIR`:
 
 ```bash
 BHAIRAVA_CONTRACT_DIR=/path/to/restored/contracts python3 backtest/deep_otm/verification_8_9/scripts/analyze_bhairava.py
@@ -69,7 +99,15 @@ python3 backtest/deep_otm/verification_8_9/scripts/analyze_p123.py
 python3 backtest/deep_otm/verification_8_9/scripts/verify_results.py --stage
 ```
 
-The staged evidence is `harness/data/deep_otm_verification_8_9.json`. Source URLs, remote file metadata, download bytes and compact-file SHA256 hashes are in `source_manifest.json`.
+For the extended bundle, restore the Manish contracts with `scripts/restore_manish_contracts.py`, then combine the restored directories and run:
+
+```bash
+BHAIRAVA_CONTRACT_DIRS=/path/to/rissin/contracts:/path/to/manish/contracts python3 backtest/deep_otm/verification_8_9/scripts/analyze_extended_bhairava.py
+CONSTITUENT_DIR=/path/to/40/constituent/CSVs python3 backtest/deep_otm/verification_8_9/scripts/test_constituent_signals.py
+python3 backtest/deep_otm/verification_8_9/scripts/verify_extended_results.py --stage
+```
+
+The staged evidence is `harness/data/deep_otm_verification_8_9.json` and `harness/data/deep_otm_verification_8_9_extended.json`. Source URLs, remote file metadata, download bytes and compact-file SHA256 hashes are in `source_manifest.json` and `extended_source_manifest.json`.
 
 ## Required before any strategy pass
 

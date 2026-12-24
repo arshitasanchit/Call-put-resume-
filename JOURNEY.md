@@ -113,3 +113,10 @@ Full tables: `backtest/RESULTS.md`. Session evidence: `memory/2026-12-24/expiry-
 - Bhairava's **100% WR / 0% DD / +980.3% ROI claim remains unverified and rejected as proof**. `pts_captured` mismatch **15/37**, `max_gain_pct <45` **22/37**, and the source lacks a complete causal raw-data replay.
 - Evidence: `backtest/deep_otm/verification_8_9/`; staged JSON: `harness/data/deep_otm_verification_8_9.json`; memory: `memory/2026-12-24/deep-otm-verification-8-9.md`.
 - Next: authorized ThetaData/P123 coverage for #8; raw constituents, complete exact-expiry chains and causal rules for #9; then a second genuinely different instrument. Multi-instrument gate **NOT MET**; bot **NOT_READY_NOT_APPROVED**.
+
+## Extended #8/#9 verification (2026-12-24)
+
+- **#9 coverage extended:** second bounded public-parquet restore (feed provenance not independently documented) added five exact contracts; total **29/37 claims** covered through 2026-09-21, **8 still uncovered**. Extended causal candle-range sequence **22/29**; timestamp counts **22/29, 22/29, 21/29** at −1/raw/+1. Fixed-15m replay is not validation.
+- **#9 constituent diagnostic:** unchanged Top-10 engine on raw Close/Volume for four selected Mondays (40 Kaggle files; Yahoo Finance collected third-party data). Source direction/breadth gate passed **2/4 at −1, 1/4 at raw, 1/4 at +1 minute**. `post_surge` and causal exits remain unavailable, so this is not a full backtest or proof.
+- **#8:** focused actual-symbol public search found no complete authorized historical quote source; existing offline cache remains negative but not independently verified. No payment or signup.
+- Evidence: `backtest/deep_otm/verification_8_9/` extended files and `harness/data/deep_otm_verification_8_9_extended.json`; memory: `memory/2026-12-24/deep-otm-extended-verification.md`. Both verifiers pass. Multi-instrument gate **NOT MET**; bot **NOT_READY_NOT_APPROVED**.

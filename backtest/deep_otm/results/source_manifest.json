@@ -64,6 +64,16 @@
       "sha256": "6ccc743e2be147d45a1a5e5f0f5786bcd8cf0264f8b596c8cb4434ddf925db6f"
     },
     {
+      "path": "source/bhairava_symbolic_invariant.py",
+      "bytes": 3283,
+      "sha256": "9c52226d3bbcab564e63e378a2ad3cca7862bef838c8cf4b971d825382339a82"
+    },
+    {
+      "path": "source/bhairava_top10_constituent_engine.py",
+      "bytes": 4548,
+      "sha256": "b1294a0594b49799786e3be8259bafad66f63bfd48a5a2b911950d008ee85a19"
+    },
+    {
       "path": "source/expiry-lottery-option-buy_backtest.py",
       "bytes": 4442,
       "sha256": "77817fecfb968a33468a7e44c180cfbc4114d16c53149ff2777be5c7817a229d"

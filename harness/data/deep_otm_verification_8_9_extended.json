@@ -1,0 +1,193 @@
+{
+  "research": "Deep OTM candidates #8/#9 \u2014 extended bounded diagnostics",
+  "research_date": "2026-12-24",
+  "bot_status": "NOT_READY_NOT_APPROVED",
+  "multi_instrument_gate": "NOT_MET",
+  "candidates": {
+    "bhairava_extended": {
+      "test_type": "bounded_multi_source_1m_candle_range_diagnostic_not_full_causal_backtest",
+      "status": "unverified_rejected_as_proof",
+      "source_dataset": "rissin/nse-options-intraday + manishbaliii/nifty-options-data (bounded exact-contract candle diagnostic)",
+      "covered_contracts": 29,
+      "covered_bars_per_contract": [
+        375,
+        385
+      ],
+      "uncovered_claims": 8,
+      "covered_date_min": "2026-01-05",
+      "covered_date_max": "2026-09-21",
+      "entry_bar_found": 29,
+      "entry_close_exact": 7,
+      "entry_in_range": 28,
+      "entry_near_range": 29,
+      "peak_bar_after_entry": 28,
+      "exit_bar_after_entry": 29,
+      "causal_peak_then_exit": 22,
+      "timestamp_sensitivity": {
+        "-1": {
+          "covered_contracts": 29,
+          "entry_close_exact": 0,
+          "entry_in_range": 11,
+          "causal_sequence": 22,
+          "fixed_15m_replay_wins_before_costs": 28,
+          "fixed_15m_replay_net_1lot_before_costs": 60416.25
+        },
+        "0": {
+          "covered_contracts": 29,
+          "entry_close_exact": 7,
+          "entry_in_range": 28,
+          "causal_sequence": 22,
+          "fixed_15m_replay_wins_before_costs": 29,
+          "fixed_15m_replay_net_1lot_before_costs": 82566.0
+        },
+        "1": {
+          "covered_contracts": 29,
+          "entry_close_exact": 0,
+          "entry_in_range": 25,
+          "causal_sequence": 21,
+          "fixed_15m_replay_wins_before_costs": 29,
+          "fixed_15m_replay_net_1lot_before_costs": 70117.5
+        }
+      },
+      "fixed_15m_replay_diagnostic": {
+        "formula": "enter at stated entry bar close; exit at stated entry +15 minute bar close; 75 quantity; before costs",
+        "wins": 29,
+        "losses": 0,
+        "net_1lot_before_costs": 82566.0,
+        "warning": "Predetermined ledger entry times and a different exit rule; does not validate signals, ratchet exits, fills, all sessions, or the 37/37 claim."
+      },
+      "engine_arithmetic_from_selected_ledger": {
+        "pnl_1lot": 33643.56,
+        "pnl_20k": 196058.72,
+        "pnl_24lot_engine_formula": 790055.5,
+        "actual_exit_based_pnl_1lot": 32629.07,
+        "pts_captured_vs_exit_entry_mismatch_count": 15,
+        "max_gain_below_45pct": 22,
+        "warning": "Arithmetic reproduction of selected ledger fields, not independent market-data verification."
+      },
+      "bot_status": "NOT_READY_NOT_APPROVED",
+      "additional_coverage": [
+        {
+          "date": "2026-07-27",
+          "expiry": "2026-07-28",
+          "strike": 23850,
+          "option_type": "PE",
+          "status": "found",
+          "matches": [
+            {
+              "date": "2026-07-27",
+              "expiry": "2026-07-28",
+              "strike": 23850,
+              "option_type": "PE",
+              "rows": 375,
+              "file": "2026-07-27_2026-07-28_23850_PE.csv",
+              "first_bar": "2026-07-27T09:15:00+05:30",
+              "last_bar": "2026-07-27T15:29:00+05:30"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-17",
+          "expiry": "2026-08-18",
+          "strike": 24400,
+          "option_type": "CE",
+          "status": "found",
+          "matches": [
+            {
+              "date": "2026-08-17",
+              "expiry": "2026-08-18",
+              "strike": 24400,
+              "option_type": "CE",
+              "rows": 385,
+              "file": "2026-08-17_2026-08-18_24400_CE.csv",
+              "first_bar": "2026-08-17T09:15:00+05:30",
+              "last_bar": "2026-08-17T15:39:00+05:30"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-24",
+          "expiry": "2026-08-25",
+          "strike": 24200,
+          "option_type": "PE",
+          "status": "found",
+          "matches": [
+            {
+              "date": "2026-08-24",
+              "expiry": "2026-08-25",
+              "strike": 24200,
+              "option_type": "PE",
+              "rows": 385,
+              "file": "2026-08-24_2026-08-25_24200_PE.csv",
+              "first_bar": "2026-08-24T09:15:00+05:30",
+              "last_bar": "2026-08-24T15:39:00+05:30"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-31",
+          "expiry": "2026-09-01",
+          "strike": 24150,
+          "option_type": "CE",
+          "status": "found",
+          "matches": [
+            {
+              "date": "2026-08-31",
+              "expiry": "2026-09-01",
+              "strike": 24150,
+              "option_type": "CE",
+              "rows": 385,
+              "file": "2026-08-31_2026-09-01_24150_CE.csv",
+              "first_bar": "2026-08-31T09:15:00+05:30",
+              "last_bar": "2026-08-31T15:39:00+05:30"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-21",
+          "expiry": "2026-09-22",
+          "strike": 23550,
+          "option_type": "CE",
+          "status": "found",
+          "matches": [
+            {
+              "date": "2026-09-21",
+              "expiry": "2026-09-22",
+              "strike": 23550,
+              "option_type": "CE",
+              "rows": 385,
+              "file": "2026-09-21_2026-09-22_23550_CE.csv",
+              "first_bar": "2026-09-21T09:15:00+05:30",
+              "last_bar": "2026-09-21T15:39:00+05:30"
+            }
+          ]
+        }
+      ]
+    },
+    "bhairava_constituent_pre_entry": {
+      "test_type": "bounded_pre_entry_constituent_diagnostic_not_full_causal_backtest",
+      "sessions": 4,
+      "direction_gate_pass": 1,
+      "direction_gate_fail": 3,
+      "timestamp_sensitivity": {
+        "-1": {
+          "sessions": 4,
+          "direction_gate_pass": 2
+        },
+        "0": {
+          "sessions": 4,
+          "direction_gate_pass": 1
+        },
+        "1": {
+          "sessions": 4,
+          "direction_gate_pass": 1
+        }
+      },
+      "warning": "Only four selected ledger sessions; entry times are predetermined by the audit. post_surge is not causally defined, so Omega and a genuine signal replay cannot be computed. Kaggle source is Yahoo Finance collected third-party data, not official NSE order-book evidence.",
+      "bot_status": "NOT_READY_NOT_APPROVED"
+    }
+  },
+  "source_manifest": "backtest/deep_otm/verification_8_9/extended_source_manifest.json",
+  "hashed_data_files": 18,
+  "raw_market_data_committed": false
+}

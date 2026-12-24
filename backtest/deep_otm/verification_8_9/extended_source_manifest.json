@@ -1,0 +1,114 @@
+{
+  "research_date": "2026-12-24",
+  "extended_bhairava_market_data": {
+    "datasets": [
+      "rissin/nse-options-intraday",
+      "manishbaliii/nifty-options-data"
+    ],
+    "access": "HTTP range requests for footer and selected row groups/columns; no full-file download",
+    "raw_contract_csvs_committed": false,
+    "compact_restore_manifest": "data/bhairava_extended_contract_manifest.json",
+    "provenance": "Third-party public candles; feed/provenance not independently documented; not official NSE order-book/fill evidence"
+  },
+  "constituent_market_data": {
+    "dataset": "opendataforresearch/nifty-50-stocks",
+    "files": 40,
+    "coverage": "2026-05-25, 2026-06-01, 2026-06-08, 2026-06-15; ten NIFTY constituents per session",
+    "provenance": "Kaggle metadata says collected using Yahoo Finance API; third-party OHLCV, not official NSE order-book data",
+    "raw_constituent_csvs_committed": false,
+    "download_manifest": "data/constituent_download_manifest.json"
+  },
+  "p123_public_data_search": "data/p123_public_data_search.json",
+  "files": [
+    {
+      "path": "data/bhairava_extended_contract_manifest.json",
+      "bytes": 3004,
+      "sha256": "cc950f98cc18a15b2fd3c6de634274ec97028cb4197672d449f5296cbcb5b62f"
+    },
+    {
+      "path": "data/constituent_download_manifest.json",
+      "bytes": 13448,
+      "sha256": "3bd07b886376d033f64891d1fcb16b6a68a863804327dbd18bcb79e68c728ef8"
+    },
+    {
+      "path": "data/constituent_signal_diagnostics.csv",
+      "bytes": 1853,
+      "sha256": "410e44aaa5c5214d935c233f198124102a326abe42caba79f61a37aa26a9d79b"
+    },
+    {
+      "path": "data/constituent_timestamp_sensitivity.csv",
+      "bytes": 1429,
+      "sha256": "e107450bd89ebfb7c66d2781fc4c7b5b18b3a713342d1b6d3bfc155e27995034"
+    },
+    {
+      "path": "data/extended/bhairava_causal_range_sequence.csv",
+      "bytes": 2941,
+      "sha256": "105efa2720cb8582dcaded871b97960d94ffd0fcb09c433715c8259f39eab5c1"
+    },
+    {
+      "path": "data/extended/bhairava_comparison.csv",
+      "bytes": 9170,
+      "sha256": "2f1868b2ff84e157afa2c9d35a764052fb05b714ea46901d6fede7ede533dead"
+    },
+    {
+      "path": "data/extended/bhairava_timestamp_sensitivity.csv",
+      "bytes": 4297,
+      "sha256": "d3ad7d2ec4c3e47a03c3772c0f8dbef392dc57dd7581644607fb0d715d62a7fa"
+    },
+    {
+      "path": "data/manish_coverage.csv",
+      "bytes": 223,
+      "sha256": "96923cdc5c3280f5a97445ec038506900116fb6e368c0d3f1e249f3c4f142191"
+    },
+    {
+      "path": "data/manish_remote_download_manifest.json",
+      "bytes": 3532,
+      "sha256": "68506505e799c6da344420999897c015c20de514e7d0beaaa78faeb10d76576c"
+    },
+    {
+      "path": "data/p123_public_data_search.json",
+      "bytes": 1303,
+      "sha256": "4bafb5804a154185a809b25e0473bd263b2d88bcb935245ffa32700fb95e5e9c"
+    },
+    {
+      "path": "results/bhairava_extended_summary.json",
+      "bytes": 4730,
+      "sha256": "5faeca088d10bc46bf02ff0a38d0392f7c8edc5d86717565a5d4493d24a1bb86"
+    },
+    {
+      "path": "results/constituent_signal_summary.json",
+      "bytes": 732,
+      "sha256": "9e9e1aadbb3c5667da6ef99f59cc10a6fb7917f5dcab4bf6b8004abcefa23372"
+    },
+    {
+      "path": "scripts/analyze_extended_bhairava.py",
+      "bytes": 2198,
+      "sha256": "0901e5f24d8c36e7e43ee9a66b701245f3ea1ecc68796d93b5c69d9058281481"
+    },
+    {
+      "path": "scripts/restore_manish_contracts.py",
+      "bytes": 6557,
+      "sha256": "4f214accc4ed3c64eaa083a646354151f3c1f2223716b231ad39ddb2b94eba6a"
+    },
+    {
+      "path": "scripts/test_constituent_signals.py",
+      "bytes": 6963,
+      "sha256": "0845773dfc14d81c35dae7f74c36e73cd08d4f5b2e6ae778f75cf599d5b45af5"
+    },
+    {
+      "path": "scripts/verify_extended_results.py",
+      "bytes": 6572,
+      "sha256": "446e6b762d0a70d1cdf37fb6255c1f58d47bc772bb2328083f0dad8cd3f3dd94"
+    },
+    {
+      "path": "../source/bhairava_symbolic_invariant.py",
+      "bytes": 3283,
+      "sha256": "9c52226d3bbcab564e63e378a2ad3cca7862bef838c8cf4b971d825382339a82"
+    },
+    {
+      "path": "../source/bhairava_top10_constituent_engine.py",
+      "bytes": 4548,
+      "sha256": "b1294a0594b49799786e3be8259bafad66f63bfd48a5a2b911950d008ee85a19"
+    }
+  ]
+}

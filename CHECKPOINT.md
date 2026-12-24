@@ -186,6 +186,16 @@ Scope: `arshitasanchit/Call-put-resume-`. Bot-1 ki purani detailed history puran
 - Verification: `python3 backtest/deep_otm/verification_8_9/scripts/verify_results.py --stage` → **PASS**; central `recompute_metrics.py` bhi **PASS**.
 - Resume point: #8 authorized ThetaData coverage; #9 raw constituents + complete exact-expiry chains + causal signal/exit rules + all sessions. Multi-instrument gate **NOT MET**; bot **NOT_READY_NOT_APPROVED**; no live trading.
 
+## 2026-12-24 — Extended #9 genuine-data diagnostic and #8 focused search
+
+- #9 ke liye `manishbaliii/nifty-options-data/upstox_FINAL_COMPLETE.parquet` se sirf row groups 15–18 aur required columns restore kiye: **5 range requests / 39,239,541 bytes**, remote LFS SHA256 manifest me recorded. Naye exact contracts: **2026-07-27, 2026-08-17, 2026-08-24, 2026-08-31, 2026-09-21**.
+- Combined coverage ab **29/37 exact claims** (375/385 bars) tak badh gayi; **8 claims ab bhi uncovered** hain: 2026-09-28, 2026-10-05, 2026-10-12, 2026-10-19, 2026-10-26, 2026-11-02, 2026-11-09, 2026-11-16. Raw CSVs commit nahi kiye.
+- Extended checks: entry close exact **7/29**, entry in bar **28/29**, peak in post-entry bar **28/29**, exit in post-entry bar **29/29**, causal entry→peak→exit sequence **22/29**. Timestamp causal counts **22/29, 22/29, 21/29** at −1/raw/+1. Fixed-15m replay **28/29, 29/29, 29/29 positive before costs** sirf different-exit diagnostic hai.
+- Unchanged Top-10 constituent engine par raw Close/Volume ke saath **4 selected Mondays** test kiye (40 Kaggle CSVs; Yahoo Finance collected third-party data). Source direction/breadth gate: **2/4 at −1 minute, 1/4 at raw time, 1/4 at +1 minute**. Raw time par sirf **2026-06-01** pass hua. `post_surge`/Omega causal definition missing hai, isliye ye full signal backtest ya proof nahi hai.
+- #8 ka focused actual-symbol public search kiya: GME/AMC/MRNA/RIVN/SMCI/US historical quote queries me matching public HF dataset nahi mila; authorized ThetaData/P123 coverage ab bhi required hai. Koi payment/signup nahi kiya.
+- Verification: `python3 backtest/deep_otm/verification_8_9/scripts/verify_results.py --stage` aur `.../verify_extended_results.py --stage` → **PASS**. Staged extended evidence: `harness/data/deep_otm_verification_8_9_extended.json`; memory: `memory/2026-12-24/deep-otm-extended-verification.md`.
+- **Decision:** #8/#9 proof/approval gates ab bhi **NOT PASS**. #9 100% WR claim unverified/rejected as proof; multi-instrument gate **NOT MET**; bot **NOT_READY_NOT_APPROVED**.
+
 ## Resume point
 
 Authoritative exact next step: `STATE.json` → `next_action`. Detailed session logs: `memory/2026-12-24/`.

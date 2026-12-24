@@ -1,0 +1,27 @@
+{
+  "actual_input_symbols": "196 unique symbols in the raw p123 input; examples include GME, AMC, MRNA, RIVN, SMCI, AFRM, PLUG, MSTR and small-cap stocks",
+  "huggingface_queries": [
+    "GME options",
+    "AMC options",
+    "MRNA options",
+    "RIVN options",
+    "SMCI options",
+    "US stock options historical quotes"
+  ],
+  "huggingface_results": {
+    "GME options": 0,
+    "AMC options": 0,
+    "MRNA options": 0,
+    "RIVN options": 0,
+    "SMCI options": 0,
+    "US stock options historical quotes": 0
+  },
+  "github_search": {
+    "GME options historical data": "0 repositories",
+    "US options historical quotes": "ThetaData API profile and an unrelated MCP server; no historical quote dataset matching the p123 inputs",
+    "small cap options data": "no relevant matching dataset identified"
+  },
+  "result": "No inspected public dataset provided the actual p123 input symbols with complete authorized historical option quotes, expiries, strikes, Greeks/OI and costs required for an independent full backtest. SPY/AAPL/TSLA alternatives do not match the actual input symbols.",
+  "required_recovery": "Authorized ThetaData/P123 coverage for the actual input symbols, or a separately validated equivalent with complete coverage and skip reporting.",
+  "payment_or_signup_performed": false
+}
