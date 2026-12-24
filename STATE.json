@@ -1,11 +1,11 @@
 {
   "last_exp": "deep-otm-verification-8-9",
   "next_exp": "authorized-genuine-data-and-second-instrument-validation",
-  "last_round_commit": "1c58fd3880efa8dbc947fbbe75ae71720e1995f4",
+  "last_round_commit": "27e534441ec8683cbd8e7c07883b0e8098ebf8ce",
   "last_round_branch": "vibe/rulebook-72a178",
-  "next_action": "Bounded #8/#9 verification bundle and compact evidence are prepared in backtest/deep_otm/verification_8_9/. #8 is not independently verified: 492 raw rows reconcile to 479 after 13 zero-quantity exclusions, and cache Greeks/OI are zero. #9 has a bounded 24-contract Upstox 1m diagnostic (375 bars each; 13 claims uncovered), but the 100% WR/0% DD/ROI claim is unverified and rejected as proof. Next: authorized ThetaData/P123 coverage for #8; raw Top-10 constituents, complete exact-expiry chains, causal signal/exit rules and all sessions for #9; then a second genuinely different instrument. No payment, deployment or live trading.",
+  "next_action": "Bounded #8/#9 verification bundle is delivered in substantive commit 27e534441ec8683cbd8e7c07883b0e8098ebf8ce on PR #1. #8 is not independently verified: 492 raw rows reconcile to 479 after 13 zero-quantity exclusions, and cache Greeks/OI are zero. #9 has a bounded 24-contract Upstox 1m diagnostic (375 bars each; 13 claims uncovered), but the 100% WR/0% DD/ROI claim is unverified and rejected as proof. Next: authorized ThetaData/P123 coverage for #8; raw Top-10 constituents, complete exact-expiry chains, causal signal/exit rules and all sessions for #9; then a second genuinely different instrument. No payment, deployment or live trading.",
   "pending_user": "Provide authorized ThetaData/P123 coverage for the actual p123 input symbols, or authorized Bhairava raw Top-10 constituent data plus complete exact-expiry chains and causal signal/exit specification. A second genuinely different instrument is also required. Do not purchase data or act on the promotional ad without explicit approval.",
-  "data_status": "Bounded #8/#9 verification evidence is ready for PR #1 delivery. #8 parser/cache audit is complete but not independently verified; #9 bounded candle diagnostic is complete but does not validate the claim. Raw remote archives remain external; multi-instrument gate NOT MET; bot NOT_READY_NOT_APPROVED.",
+  "data_status": "Bounded #8/#9 verification evidence is delivered in PR #1. #8 parser/cache audit is complete but not independently verified; #9 bounded candle diagnostic is complete but does not validate the claim. Raw remote archives and raw 1-minute CSVs remain external; multi-instrument gate NOT MET; bot NOT_READY_NOT_APPROVED.",
   "bot_status": "NOT_READY_NOT_APPROVED",
   "multi_instrument_gate": "minimum_2_preferably_4_consistent_results_required; candidates_1_to_11_not_met",
   "rulebook": "AGENTS.md",
@@ -173,6 +173,8 @@
       "next_input": "raw Top-10 constituents, complete exact-expiry chains, causal signal/exit rules and all sessions"
     },
     "multi_instrument_gate": "NOT_MET",
-    "bot_status": "NOT_READY_NOT_APPROVED"
+    "bot_status": "NOT_READY_NOT_APPROVED",
+    "delivery_commit": "27e534441ec8683cbd8e7c07883b0e8098ebf8ce",
+    "delivery_pr": "https://github.com/arshitasanchit/Call-put-resume-/pull/1"
   }
 }
