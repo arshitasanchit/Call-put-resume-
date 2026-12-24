@@ -109,6 +109,13 @@ Each table uses the original log's `date` field. Max DD and worst trade are reco
 - Six exact target metadata records were recorded. Dataset lot size 65 conflicts with the source engine lot 75 and requires official NSE verification. Entry probes on 2026-10-12 and 2026-11-16 are diagnostics only, not full-trade validation or proof of 100% WR.
 - Evidence: `verification_8_9/data/free_source_search.json`, `verification_8_9/results/free_source_search_summary.json`, and `harness/data/deep_otm_free_source_search.json`. Verifier: `python3 backtest/deep_otm/verification_8_9/scripts/verify_free_source_search.py` → PASS.
 
+## Addyfu public 1-minute restoration and official NSE cross-check (2026-12-24)
+
+- `addyfu/zerodha-data` public releases supplied **7 newly restored exact contracts** with 385 one-minute bars each. Combined #9 coverage is now **36/37**, with only **2026-11-16** uncovered.
+- All seven new entry-bar closes exactly match the ledger start. Official NSE UDiFF bhavcopy confirms **7/7 new daily high/low pairs** and **8/8 target lot sizes = 65**, including 2026-11-16. Source engine lot 75 is not confirmed for these dates.
+- New seven: **6/7 causal entry→peak→exit sequences**; fixed-15m diagnostic **7/7 positive before costs**, net **₹24,195 at 75 / ₹20,969 at official 65**. Combined 36: **28/36 causal sequences**; fixed-15m **36/36 positive before costs**, net **₹106,761 at 75 / ₹92,526.20 at 65**. Predetermined entries and a different exit rule mean this is not validation.
+- Evidence: `verification_8_9/results/bhairava_addyfu_combined_summary.json`, `data/addyfu_official_verification.json`, and `harness/data/deep_otm_addyfu_verification.json`. Verifier: `python3 backtest/deep_otm/verification_8_9/scripts/verify_addyfu_results.py --stage` → PASS.
+
 ## Screened sources without a verified deep-OTM buying result
 
 | Source | Status | Reason |
@@ -166,4 +173,4 @@ Unchanged source rules were run through a local Kaggle adapter on **62 regular s
 
 ## Final research decision
 
-No candidate in this screen passes the deep-OTM high-WR evidence gate or the multi-instrument/bot-ready gate. #6 is negative in its bounded genuine chunk; #7 is positive only in a coverage/timestamp-limited Q4 diagnostic; #10 and #11 remain coverage-limited and are not deep OTM; #8 remains data-blocked and #9 has only a free-source lead plus bounded entry diagnostics; neither is validated. The correct next step is to obtain genuine full-period NSE deep-OTM option-chain data and complete the missing next-weekly/constituent inputs, then run causal, costed, fail-closed tests on at least two (preferably four) instruments with out-of-sample validation. Until then: **research only; bot `NOT_READY_NOT_APPROVED`; no live trading approved**.
+No candidate in this screen passes the deep-OTM high-WR evidence gate or the multi-instrument/bot-ready gate. #6 is negative in its bounded genuine chunk; #7 is positive only in a coverage/timestamp-limited Q4 diagnostic; #10 and #11 remain coverage-limited and are not deep OTM; #8 remains data-blocked; #9 now has 36/37 bounded exact-contract diagnostics with only 2026-11-16 intraday missing, but causal signal/fill/cost validation is still incomplete. The correct next step is to obtain genuine full-period NSE deep-OTM option-chain data and complete the missing next-weekly/constituent inputs, then run causal, costed, fail-closed tests on at least two (preferably four) instruments with out-of-sample validation. Until then: **research only; bot `NOT_READY_NOT_APPROVED`; no live trading approved**.

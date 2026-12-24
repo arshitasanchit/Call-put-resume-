@@ -1,0 +1,46 @@
+{
+  "research": "Deep OTM candidate #9 — addyfu public 1-minute restoration and official NSE cross-check",
+  "research_date": "2026-12-24",
+  "bot_status": "NOT_READY_NOT_APPROVED",
+  "multi_instrument_gate": "NOT_MET",
+  "candidate_9": {
+    "status": "unverified_rejected_as_proof_bounded_diagnostic_not_full_causal_backtest",
+    "covered_contracts": 36,
+    "uncovered_dates": [
+      "2026-11-16"
+    ],
+    "entry_close_exact": 14,
+    "entry_in_range": 35,
+    "causal_peak_then_exit": 28,
+    "new_source_contracts": 7,
+    "new_source_causal_sequences": 6,
+    "new_source_fixed_15m_replay": {
+      "wins": 7,
+      "net_1lot_75_before_costs": 24195.0,
+      "net_1lot_65_before_costs": 20969.0
+    },
+    "official_verification": {
+      "status": "official_eod_and_bounded_intraday_crosscheck_complete_not_fill_proof",
+      "official_files": 8,
+      "target_contracts_verified": 8,
+      "high_low_matches": 7,
+      "official_lot_65_matches": 8,
+      "official_lot_size_values": [
+        65
+      ],
+      "source_engine_lot_75_confirmed": false,
+      "intraday_missing_dates": [
+        "2026-11-16"
+      ],
+      "warning": "Official EOD high/low and lot verification does not prove intraday fills, causal signals, exits or costs."
+    },
+    "warning": "Predetermined ledger entries and a different fixed-15m exit rule are diagnostics only; causal signals, ratchet exits, fills, costs and the 100% WR claim remain unvalidated."
+  },
+  "source_manifests": [
+    "backtest/deep_otm/verification_8_9/data/addyfu_download_manifest.json",
+    "backtest/deep_otm/verification_8_9/data/addyfu_official_manifest.json"
+  ],
+  "derived_manifest": "backtest/deep_otm/verification_8_9/data/addyfu_derived_manifest.json",
+  "verifier": "python3 backtest/deep_otm/verification_8_9/scripts/verify_addyfu_results.py --stage",
+  "raw_market_data_committed": false
+}

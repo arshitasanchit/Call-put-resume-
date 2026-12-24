@@ -1,0 +1,8 @@
+date,strike,type,entry_exact_bar,entry_near_bar,peak_bar_after_entry,exit_bar_after_entry,causal_peak_then_exit,peak_first_time,exit_first_time
+2026-09-28,22800,PE,True,True,True,True,True,2026-09-28 09:35:00+05:30,2026-09-28 09:35:00+05:30
+2026-10-05,22550,CE,True,True,True,True,True,2026-10-05 13:36:00+05:30,2026-10-05 13:36:00+05:30
+2026-10-12,22550,PE,True,True,True,True,False,2026-10-12 09:22:00+05:30,2026-10-12 09:19:00+05:30
+2026-10-19,23000,PE,True,True,True,True,True,2026-10-19 09:26:00+05:30,2026-10-19 09:25:00+05:30
+2026-10-26,22650,CE,True,True,True,True,True,2026-10-26 09:56:00+05:30,2026-10-26 09:56:00+05:30
+2026-11-02,23200,PE,True,True,True,True,True,2026-11-02 13:04:00+05:30,2026-11-02 13:01:00+05:30
+2026-11-09,25050,CE,True,True,True,True,True,2026-11-09 11:34:00+05:30,2026-11-09 11:34:00+05:30

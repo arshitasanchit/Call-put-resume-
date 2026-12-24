@@ -218,6 +218,15 @@ Scope: `arshitasanchit/Call-put-resume-`. Bot-1 ki purani detailed history puran
 - Current #9 free lead ab bhi public Kaggle raw-tick datasets hain; Dhan/Upstox sirf explicit user approval par authorized account route ho sakte hain. #9 100% WR claim unverified/rejected as proof; bot `NOT_READY_NOT_APPROVED`; multi-instrument gate `NOT_MET`.
 - Substantive delivery commit: `53a7d0a2a45c61a9e35fb11b1f3fe317b4904a5f`; draft PR #1 branch `vibe/rulebook-72a178`.
 
+## 2026-12-24 — Addyfu public 1-minute restoration for #9
+
+- User ke maximum-available-data instruction par targeted public source `addyfu/zerodha-data` se **7 missing dates** ke hash-verified parquet files restore kiye. Raw parquet/ZIP scratch me rahe; repo me sirf manifests/derived ledgers hain.
+- Naye exact contracts: 2026-09-28, 10-05, 10-12, 10-19, 10-26, 11-02, 11-09; har ek **385 bars** aur entry-close exact match. Combined coverage **36/37**, sirf **2026-11-16** uncovered.
+- Official NSE F&O UDiFF bhavcopy: naye **7/7 daily high/low matches**, saare **8/8 target lots = 65** (including 2026-11-16). Source engine lot 75 in dates par confirm nahi hota.
+- Naye 7 diagnostics: causal entry→peak→exit **6/7**; fixed-15m predetermined-entry diagnostic **7/7 positive before costs**, net **₹24,195 at 75 / ₹20,969 at official 65**. Combined 36: causal **28/36**; fixed-15m **36/36 positive before costs**, net **₹106,761 at 75 / ₹92,526.20 at 65**. Ye validation nahi hai.
+- 2026-11-16 official EOD: high 124.00, low 42.00, close 60.20, last 44.90, lot 65; full intraday file ab bhi missing.
+- Verifier: `python3 backtest/deep_otm/verification_8_9/scripts/verify_addyfu_results.py --stage` → **PASS**; raw hash verifier bhi **PASS**. #9 100% WR claim unverified/rejected as proof; bot `NOT_READY_NOT_APPROVED`; multi-instrument gate `NOT_MET`.
+
 ## Resume point
 
 Authoritative exact next step: `STATE.json` → `next_action`. Detailed session logs: `memory/2026-12-24/`.

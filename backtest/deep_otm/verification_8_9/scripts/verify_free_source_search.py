@@ -24,7 +24,7 @@ def main():
     assert source["raw_files_committed"] is False
     assert set(source["dataset_urls"]) == expected_dates
     for date, url in source["dataset_urls"].items():
-        assert url == f"https://www.kaggle.com/datasets/vaibhav9401/nifty-raw-ticks-2026-{date}"
+        assert url == f"https://www.kaggle.com/datasets/vaibhav9401/nifty-raw-ticks-{date}"
     assert payload["raw_market_data_committed"] is False
     assert payload["coverage_conclusion"]["full_exact_contract_replay_completed"] is False
     assert payload["coverage_conclusion"]["causal_signal_exit_fill_cost_validation"] == "NOT_PASS"

@@ -96,6 +96,23 @@ python3 backtest/deep_otm/verification_8_9/scripts/verify_free_source_search.py
 
 The staged evidence is `harness/data/deep_otm_free_source_search.json`; raw tick rows and multi-GB archives are not committed.
 
+## Addyfu public 1-minute restoration update
+
+A targeted public-source search found `addyfu/zerodha-data` options releases with **7 of the 8 previously missing dates**. Seven hash-verified parquet files were restored externally; raw parquet/ZIP files are not committed. Each of the seven exact target contracts has **385 one-minute bars** and an entry-bar close exactly matching the ledger start price.
+
+Combined with the earlier extended bundle, coverage is now **36/37 exact claims**, with only **2026-11-16** uncovered. Official NSE F&O UDiFF bhavcopy verifies **7/7 new daily high/low pairs** and **8/8 target lot sizes = 65**, including 2026-11-16. The source engine's lot 75 is therefore not confirmed for these dates.
+
+New seven-contract diagnostics: **6/7 causal entry→peak→exit sequences**; fixed-15-minute predetermined-entry diagnostic **7/7 positive before costs**, net **₹24,195 at 75** or **₹20,969 at official 65**. Combined 36-contract diagnostics: **28/36 causal sequences**, and fixed-15m **36/36 positive before costs** (₹106,761 at 75; ₹92,526.20 at 65). These are consistency diagnostics, not causal signal, fill, cost or 100% WR validation.
+
+Reproduce with restored external directories:
+
+```bash
+ADDYFU_PARQUET_DIR=/path/to/addyfu ADDYFU_OFFICIAL_DIR=/path/to/official /path/to/python backtest/deep_otm/verification_8_9/scripts/analyze_addyfu_bhairava.py
+python3 backtest/deep_otm/verification_8_9/scripts/verify_addyfu_results.py --stage
+```
+
+Raw and derived manifests are in `data/addyfu_download_manifest.json`, `data/addyfu_official_manifest.json`, and `data/addyfu_derived_manifest.json`. Staged evidence: `harness/data/deep_otm_addyfu_verification.json`.
+
 ## Reproduction
 
 From the repository root:
@@ -123,7 +140,7 @@ python3 backtest/deep_otm/verification_8_9/scripts/verify_extended_results.py --
 python3 backtest/deep_otm/verification_8_9/scripts/verify_free_source_search.py
 ```
 
-The staged evidence is `harness/data/deep_otm_verification_8_9.json`, `harness/data/deep_otm_verification_8_9_extended.json`, and `harness/data/deep_otm_free_source_search.json`. Source URLs, remote file metadata, download bytes and compact-file SHA256 hashes are in `source_manifest.json` and `extended_source_manifest.json`.
+The staged evidence is `harness/data/deep_otm_verification_8_9.json`, `harness/data/deep_otm_verification_8_9_extended.json`, `harness/data/deep_otm_free_source_search.json`, and `harness/data/deep_otm_addyfu_verification.json`. Source URLs, remote file metadata, download bytes and compact-file SHA256 hashes are in `source_manifest.json` and `extended_source_manifest.json`.
 
 ## Required before any strategy pass
 

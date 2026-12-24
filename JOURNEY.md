@@ -133,3 +133,10 @@ Full tables: `backtest/RESULTS.md`. Session evidence: `memory/2026-12-24/expiry-
 - YouTube se mile expired-data routes: Upstox expired-instruments APIs **Upstox Plus** ke liye exclusive hain; Dhan expired-options API account/API access aur pricing/coverage verification chahiye. Inhe free source nahi mana.
 - Free/useful alternatives: NSE bhavcopy **EOD** data official daily/lot cross-check ke liye; limited **15-minute** Drive samples sirf diagnostics ke liye. Exact #9 1-minute replay ka gap ab bhi open hai.
 - Detailed source table: `memory/2026-12-24/youtube-data-source-search.md`. #9 claim unverified/rejected as proof; multi-instrument gate **NOT MET**; bot **NOT_READY_NOT_APPROVED**.
+
+## Addyfu public 1-minute restoration for #9 (2026-12-24)
+
+- Seven public `addyfu/zerodha-data` parquet files restored exact contracts for the previously missing Sep–Nov dates, each with 385 one-minute bars and exact entry-close matches. Combined #9 coverage is **36/37**, with only **2026-11-16** uncovered.
+- Official NSE UDiFF bhavcopy verifies **7/7 new daily high/low pairs** and **8/8 target lot sizes = 65**, including 2026-11-16. Source engine lot 75 is not confirmed for these dates.
+- New seven causal sequences **6/7**; fixed-15m diagnostic **7/7 positive before costs** (₹24,195 at 75; ₹20,969 at official 65). Combined 36 causal sequences **28/36**; fixed-15m **36/36 positive before costs** (₹106,761 at 75; ₹92,526.20 at 65). Predetermined entries/different exit rule = diagnostic, not validation.
+- Evidence: `backtest/deep_otm/verification_8_9/results/bhairava_addyfu_combined_summary.json`; staged `harness/data/deep_otm_addyfu_verification.json`; verifier `verify_addyfu_results.py --stage` → PASS. #9 100% WR remains unverified/rejected as proof; multi-instrument gate **NOT MET**; bot **NOT_READY_NOT_APPROVED**.

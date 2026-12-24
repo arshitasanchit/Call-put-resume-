@@ -55,13 +55,13 @@
       "provenance": "Uploader/source feed not documented in inspected metadata; full-mode tick schema, not official NSE fill evidence",
       "raw_files_committed": false,
       "dataset_urls": {
-        "2026-10-05": "https://www.kaggle.com/datasets/vaibhav9401/nifty-raw-ticks-2026-2026-10-05",
-        "2026-10-12": "https://www.kaggle.com/datasets/vaibhav9401/nifty-raw-ticks-2026-2026-10-12",
-        "2026-10-19": "https://www.kaggle.com/datasets/vaibhav9401/nifty-raw-ticks-2026-2026-10-19",
-        "2026-10-26": "https://www.kaggle.com/datasets/vaibhav9401/nifty-raw-ticks-2026-2026-10-26",
-        "2026-11-02": "https://www.kaggle.com/datasets/vaibhav9401/nifty-raw-ticks-2026-2026-11-02",
-        "2026-11-09": "https://www.kaggle.com/datasets/vaibhav9401/nifty-raw-ticks-2026-2026-11-09",
-        "2026-11-16": "https://www.kaggle.com/datasets/vaibhav9401/nifty-raw-ticks-2026-2026-11-16"
+        "2026-10-05": "https://www.kaggle.com/datasets/vaibhav9401/nifty-raw-ticks-2026-10-05",
+        "2026-10-12": "https://www.kaggle.com/datasets/vaibhav9401/nifty-raw-ticks-2026-10-12",
+        "2026-10-19": "https://www.kaggle.com/datasets/vaibhav9401/nifty-raw-ticks-2026-10-19",
+        "2026-10-26": "https://www.kaggle.com/datasets/vaibhav9401/nifty-raw-ticks-2026-10-26",
+        "2026-11-02": "https://www.kaggle.com/datasets/vaibhav9401/nifty-raw-ticks-2026-11-02",
+        "2026-11-09": "https://www.kaggle.com/datasets/vaibhav9401/nifty-raw-ticks-2026-11-09",
+        "2026-11-16": "https://www.kaggle.com/datasets/vaibhav9401/nifty-raw-ticks-2026-11-16"
       }
     },
     {
