@@ -24,3 +24,7 @@ Naye session mein repo se resume kiya (chat copy-paste nahi). Ordered resume fil
 ## Delivery
 
 Yeh log + memory index update PR #1 branch `vibe/rulebook-72a178` par commit/push. PR #17 sync agle round mein targeted fetch se (full clone forbidden).
+
+## Round 2 — full file A–Z review (same session)
+
+User ke sawal par poora repo review kiya (197 files): saare root docs (AGENTS, STATE, REGISTER, CHECKPOINT, RESTORE, JOURNEY, README, STRATEGY), saare backtest folder READMEs + RESULTS (options_lab, expiry_condor, weekly_strangle, tpmr, psar, deep_otm), harness/data guide, chats guide, aur saare 11 memory logs padhe. Data/scripts (JSON/CSV/py) unke folder READMEs ke along documented hain. Rules compliance confirm: rulebook + memory book ke rules follow ho rahe hain; resume point unchanged; agla step STATE.json next_action ke according (authorized genuine NSE deep-OTM chains + min 2 instruments validation).
