@@ -23,3 +23,10 @@ Har naye sandbox mein sirf ek resume command se A-to-Z state, rules, memory aur 
 ## Boundary
 
 Ye repo-based bootstrap hai. Ye agent/model ki internal instructions ko directly modify nahi kar sakta, naya sandbox khud wake nahi kar sakta, aur normal reviewed delivery ke bina push nahi karta. Agent ko command output ke rulebook apply karke next action continue karna hai. Raw data download, trading, deployment aur live trading abhi bhi forbidden/not approved hain; #9/#8 status unchanged.
+
+## Delivery and CI proof
+
+- Substantive commit: `57a5cbdb16f31b6155ab271349967090ef2f4436`.
+- CI run `51767468993` → **success**; `Verify automatic resume bundle`, `Test portable one-command apply`, aur `Check patch whitespace` sab pass (7s).
+- Run: https://github.com/arshitasanchit/Call-put-resume-/actions/runs/51767468993
+- Metadata commit records the exact `last_round_commit`; final CI will be checked after that push.
