@@ -29,4 +29,6 @@ Ye repo-based bootstrap hai. Ye agent/model ki internal instructions ko directly
 - Substantive commit: `57a5cbdb16f31b6155ab271349967090ef2f4436`.
 - CI run `51767468993` → **success**; `Verify automatic resume bundle`, `Test portable one-command apply`, aur `Check patch whitespace` sab pass (7s).
 - Run: https://github.com/arshitasanchit/Call-put-resume-/actions/runs/51767468993
-- Metadata commit records the exact `last_round_commit`; final CI will be checked after that push.
+- Metadata commit `6e44134a95c33898480e904d62e76a3716529185` records the exact `last_round_commit`.
+- Final CI run `51767548608` → **success**; all steps including `Test portable one-command apply` passed (7s).
+- Final run: https://github.com/arshitasanchit/Call-put-resume-/actions/runs/51767548608
