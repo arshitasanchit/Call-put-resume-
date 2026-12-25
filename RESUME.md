@@ -1,6 +1,6 @@
 # New-sandbox resume guide
 
-Research date: 2026-12-24  
+Research date: 2026-12-25
 Repository: `arshitasanchit/Call-put-resume-`  
 Draft PR: https://github.com/arshitasanchit/Call-put-resume-/pull/1  
 Branch: `vibe/rulebook-72a178`
@@ -9,13 +9,19 @@ Ye guide naye sandbox/chat ke liye hai. Chat transcripts par depend NAHI karna; 
 
 ## 0. One-command auto resume
 
-Clone/check-out ke baad repository root se ye command chalao:
+Naya sandbox mein repo absent ho to ye **ek single shell command** use karo (clone + PR checkout + auto apply):
+
+```bash
+gh repo clone arshitasanchit/Call-put-resume- /workspace/github__arshitasanchit__Call-put-resume- -- --depth 1 && cd /workspace/github__arshitasanchit__Call-put-resume- && gh pr checkout 1 --repo arshitasanchit/Call-put-resume- && python3 resume.py --apply
+```
+
+Agar repo already cloned/check-out hai to repository root se sirf ye command chalao:
 
 ```bash
 python3 resume.py --apply
 ```
 
-Phir `resume/latest.md` aur `STATE.json` padho. Script required files scan karta hai, offline verifiers chalta hai, `resume/latest.json` + `resume/latest.md` banata hai, `STATE.json.auto_resume` update karta hai aur dated `memory/` log/index add karta hai. Isme standard library ke alawa koi dependency nahi hai.
+Command output hi **complete A-to-Z resume packet** deta hai: poora `AGENTS.md` rulebook, memory index, exact next action, pending input aur open recovery items. Agent ko us output ke rules apply karke `next_action` se continue karna hai; chat copy-paste ya alag manual reconstruction ki zarurat nahi. Durable copies `resume/latest.json` + `resume/latest.md` banti hain, `STATE.json.auto_resume` update hota hai aur dated `memory/` log/index append hota hai. Isme standard library ke alawa koi dependency nahi hai.
 
 Script khud raw market data download, trading, deployment ya git push NAHI karta. Agent ko `AGENTS.md` follow karna hai aur delivery normal reviewed PR workflow se karni hai. Agar koi required file/verifier/secret/raw-artifact check fail ho to script fail-closed rahega.
 
@@ -146,7 +152,7 @@ Naya kaam isi targeted draft PR #1 ke `vibe/rulebook-72a178` branch par update k
 
 ## 8. CI
 
-`.github/workflows/ci.yml` har pull request par `python3 resume.py` chalaata hai, jo saare offline verifiers aur bootstrap checks run karta hai. CI report-only mode use karta hai; ye raw data download, trading, deployment ya automatic push NAHI karta. Local equivalent:
+`.github/workflows/ci.yml` har pull request par `python3 resume.py` chalaata hai, jo saare offline verifiers aur bootstrap checks run karta hai. CI ek clean `git archive HEAD` copy mein `python3 resume.py --apply` bhi test karta hai, taaki naye sandbox/portable checkout ka one-command apply verify ho. Main CI report-only mode use karta hai; ye raw data download, trading, deployment ya automatic push NAHI karta. Local equivalent:
 
 ```bash
 python3 resume.py

@@ -46,6 +46,8 @@ def main():
     assert "python3 resume.py --apply" in agents
     ci_workflow = (REPO / ".github/workflows/ci.yml").read_text(encoding="utf-8")
     assert "python3 resume.py" in ci_workflow
+    assert "python3 resume.py --apply" in ci_workflow
+    assert "git archive HEAD" in ci_workflow
     assert "pull_request:" in ci_workflow
     assert state["bot_status"] == "NOT_READY_NOT_APPROVED"
     assert state["multi_instrument_gate"].startswith("minimum_2_preferably_4")

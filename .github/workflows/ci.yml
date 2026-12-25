@@ -19,5 +19,11 @@ jobs:
           python-version: "3.12"
       - name: Verify automatic resume bundle
         run: python3 resume.py
+      - name: Test portable one-command apply
+        run: |
+          mkdir -p "$RUNNER_TEMP/resume-portability"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/resume-portability"
+          cd "$RUNNER_TEMP/resume-portability"
+          python3 resume.py --apply
       - name: Check patch whitespace
         run: git diff --check

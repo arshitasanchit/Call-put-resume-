@@ -6,7 +6,7 @@
 python3 resume.py --apply
 ```
 
-It uses only the Python standard library. It scans required rule/state files, parses `STATE.json` and `harness/data/*.json`, checks the memory index, scans for high-confidence secrets and prohibited raw artifacts, and runs the offline verification scripts. It then writes:
+It uses only the Python standard library. It scans required rule/state files, parses `STATE.json` and `harness/data/*.json`, checks the memory index, scans for high-confidence secrets and prohibited raw artifacts, and runs the offline verification scripts. With `--apply`, it also prints the complete human packet to stdout, including the full `AGENTS.md` rulebook and memory index, so the command output itself is the A-to-Z resume context. It then writes:
 
 - `resume/latest.json` — machine-readable report;
 - `resume/latest.md` — human resume packet and exact next action;
@@ -20,4 +20,4 @@ This is a bootstrap/report, not an autonomous agent. It does **not** download ra
 
 Generated `resume/latest.*` files are a snapshot, not a replacement for the source state files. Re-run the bootstrap after milestones or resume-point changes and commit only intended files.
 
-`.github/workflows/ci.yml` runs `python3 resume.py` in report mode on pull requests. It does not run `--apply`, so CI does not rewrite state or memory files. The workflow has no market-data downloads, package installs, trading or deployment steps.
+`.github/workflows/ci.yml` runs `python3 resume.py` in report mode on pull requests, then tests `python3 resume.py --apply` in a clean `git archive HEAD` copy under `$RUNNER_TEMP`. The main CI checkout is not rewritten; the portable copy is only a test sandbox. The workflow has no market-data downloads, package installs, trading or deployment steps.

@@ -33,6 +33,7 @@ Har cheez jo hum kar rahe hain, yahan log hoti hai taaki naya session chat se na
 | 2026-12-25 | [auto-resume.md](2026-12-25/auto-resume.md) | Automatic repo scan, verification, resume packet and memory update |
 | 2026-12-25 | [ci-monitor.md](2026-12-25/ci-monitor.md) | PR #1 CI monitoring result: no Actions workflows, runs or checks configured |
 | 2026-12-25 | [ci-workflow.md](2026-12-25/ci-workflow.md) | User-approved basic GitHub Actions CI workflow and offline bootstrap verification |
+| 2026-12-25 | [portable-auto-resume.md](2026-12-25/portable-auto-resume.md) | Self-contained one-command apply output, clean no-.git portability test and CI archive test |
 
 ## Rule
 

@@ -611,13 +611,16 @@
     "delivery_commit": "76f6537857f628a8516a0749d72859d1b5446ac6"
   },
   "auto_resume": {
-    "last_scan_at": "2026-12-25T09:56:12.831439+00:00",
+    "last_scan_at": "2026-12-25T10:03:36.505482+00:00",
     "report": "resume/latest.json",
     "human_report": "resume/latest.md",
     "verification": "PASS",
     "checks_passed": 9,
     "checks_total": 9,
     "next_exp": "causal-bhairava-signal-spec-and-execution-validation",
-    "memory_log": "2026-12-25/auto-resume.md"
+    "memory_log": "2026-12-25/auto-resume.md",
+    "repo_state_applied": true,
+    "rulebook_in_packet": true,
+    "memory_index_in_packet": true
   }
 }

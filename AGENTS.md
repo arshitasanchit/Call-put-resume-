@@ -4,7 +4,7 @@
 
 ## 0. SESSION START / RESUME ORDER
 
-0. Clone/check-out ke baad `python3 resume.py --apply` chalao, phir `resume/latest.md` padho. Script scan/verification/report/memory update karta hai; raw download, trading, deployment ya automatic push nahi karta.
+0. Naya sandbox mein repo absent ho to `RESUME.md` ka single clone + PR checkout + `python3 resume.py --apply` one-liner use karo; existing clone par sirf `python3 resume.py --apply` chalao. Command output hi complete rulebook + memory index + exact resume packet deta hai; us output ke rules apply karke `next_action` se continue karo. Script scan/verification/report/memory update karta hai; raw download, trading, deployment ya automatic push nahi karta.
 1. `AGENTS.md` — ye common rulebook.
 2. `STATE.json` — exact resume-point: `last_exp`, `next_exp`, `last_round_commit`, `next_action`.
 3. `STRATEGY_REGISTER.md` — sab strategies ke tests, coverage, results, capital aur next steps ka central register.

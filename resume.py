@@ -159,6 +159,8 @@ def human_report(report):
 
 def write_packet(report):
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
+    rulebook = (ROOT / "AGENTS.md").read_text(encoding="utf-8")
+    memory_index = (ROOT / "memory/README.md").read_text(encoding="utf-8")
     (REPORT_DIR / "latest.json").write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     lines = [
         "# Auto resume packet",
@@ -169,6 +171,18 @@ def write_packet(report):
         "",
         "From the repository root run `python3 resume.py --apply`, then read this file and `STATE.json`.",
         "Follow `AGENTS.md`; the script does not download data, trade, deploy, or push.",
+        "",
+        "## Rulebook — apply these rules",
+        "",
+        "```text",
+        rulebook.rstrip(),
+        "```",
+        "",
+        "## Memory index",
+        "",
+        "```text",
+        memory_index.rstrip(),
+        "```",
         "",
         "## Current resume-point",
         "",
@@ -312,8 +326,8 @@ def main():
         "open_restore_items": open_restore_items(),
         "dirty_files": git_command("status", "--porcelain").splitlines(),
         "packet": {"json": "resume/latest.json", "human": "resume/latest.md"},
-        "automatic_actions": ["scan required files", "parse state and memory", "run offline verifiers", "write resume packet", "update auto_resume metadata and memory"] ,
-        "not_automatic": ["download raw market data", "execute trades", "deploy", "push or open PR without reviewed delivery"],
+        "automatic_actions": ["scan required files", "parse state", "index memory logs", "run offline verifiers", "write resume packet", "emit complete packet to stdout", "update auto_resume metadata and memory"] ,
+        "not_automatic": ["download raw market data", "execute trades", "deploy", "push or open PR without reviewed delivery", "wake a new sandbox", "modify agent/model instructions"],
     }
     if args.json:
         print(json.dumps(report, indent=2, ensure_ascii=False))
@@ -347,9 +361,14 @@ def main():
         "checks_total": report["verification"]["total"],
         "next_exp": report["state"]["next_exp"],
         "memory_log": memory_log,
+        "repo_state_applied": True,
+        "rulebook_in_packet": True,
+        "memory_index_in_packet": True,
     }
     STATE_PATH.write_text(json.dumps(state, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"Applied resume packet: {report['packet']['human']} and {report['packet']['json']}")
+    print("--- COMPLETE AUTO-RESUME PACKET: apply the rulebook and continue the next action ---")
+    print((REPORT_DIR / "latest.md").read_text(encoding="utf-8"))
     print("Review git status and deliver through the existing targeted PR; no automatic push was performed.")
     return 0
 
