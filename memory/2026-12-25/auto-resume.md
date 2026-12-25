@@ -8,3 +8,4 @@
 - Resume packet: `resume/latest.md` and `resume/latest.json`
 - Open restore items: 16
 - Raw market data was not downloaded by this scan; bot remains NOT_READY_NOT_APPROVED.
+- Delivery: substantive commit `ac0ec0852122666dd1dc891ab1ab74ff86b954d7` on `vibe/rulebook-72a178`, targeted draft PR #1; metadata commit follows with the exact `last_round_commit` update.
