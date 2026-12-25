@@ -26,4 +26,6 @@ The repository bootstrap is deterministic and durable, but it cannot autonomousl
 - Substantive commit: `6e3e79bd7153a783c9df7f53755e8912b926e4d7`.
 - GitHub Actions run `51766565662` (`pull_request`) → **success**, check `verify/pass` in 5s.
 - Run: https://github.com/arshitasanchit/Call-put-resume-/actions/runs/51766565662
-- A metadata commit records the exact `last_round_commit`; the following CI run will be checked as well.
+- Metadata commit `7e5bb9e63a00d5823c36bf2da1a1ca39979b3931` records the exact `last_round_commit`.
+- Follow-up CI run `51766634629` → **success**, check `verify/pass` in 6s.
+- Follow-up run: https://github.com/arshitasanchit/Call-put-resume-/actions/runs/51766634629
