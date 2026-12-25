@@ -7,6 +7,18 @@ Branch: `vibe/rulebook-72a178`
 
 Ye guide naye sandbox/chat ke liye hai. Chat transcripts par depend NAHI karna; repo ke scripts, manifests, derived evidence aur memory logs se resume karna.
 
+## 0. One-command auto resume
+
+Clone/check-out ke baad repository root se ye command chalao:
+
+```bash
+python3 resume.py --apply
+```
+
+Phir `resume/latest.md` aur `STATE.json` padho. Script required files scan karta hai, offline verifiers chalta hai, `resume/latest.json` + `resume/latest.md` banata hai, `STATE.json.auto_resume` update karta hai aur dated `memory/` log/index add karta hai. Isme standard library ke alawa koi dependency nahi hai.
+
+Script khud raw market data download, trading, deployment ya git push NAHI karta. Agent ko `AGENTS.md` follow karna hai aur delivery normal reviewed PR workflow se karni hai. Agar koi required file/verifier/secret/raw-artifact check fail ho to script fail-closed rahega.
+
 ## 1. Clone aur checkout
 
 ```bash
@@ -20,13 +32,14 @@ Agar repo already cloned hai to `git fetch origin` ke baad usi PR checkout comma
 ## 2. Pehle ye files padho
 
 1. `AGENTS.md` — common rulebook.
-2. `STATE.json` — exact current resume-point.
-3. `STRATEGY_REGISTER.md` — sab candidates ke results, coverage, capital aur limitations.
-4. `CHECKPOINT.md` — project diary.
-5. `RESTORE.md` — imported/unimportable data aur recovery ledger.
-6. `memory/README.md` aur `memory/2026-12-24/deep-parallel-gap-search.md` — latest detailed work log.
-7. `backtest/deep_otm/verification_8_9/README.md` — #8/#9 evidence aur reproduction details.
-8. `harness/data/` — staged machine-readable evidence.
+2. `resume/latest.md` — latest automatic scan packet; agar missing ho to `python3 resume.py --apply` chalao.
+3. `STATE.json` — exact current resume-point.
+4. `STRATEGY_REGISTER.md` — sab candidates ke results, coverage, capital aur limitations.
+5. `CHECKPOINT.md` — project diary.
+6. `RESTORE.md` — imported/unimportable data aur recovery ledger.
+7. `memory/README.md` aur `memory/2026-12-25/auto-resume.md` — latest detailed work log.
+8. `backtest/deep_otm/verification_8_9/README.md` — #8/#9 evidence aur reproduction details.
+9. `harness/data/` — staged machine-readable evidence.
 
 ## 3. Current verified snapshot
 

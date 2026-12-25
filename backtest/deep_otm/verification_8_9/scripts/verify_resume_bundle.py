@@ -22,6 +22,8 @@ def main():
     required = [
         REPO / "RESUME.md",
         REPO / "AGENTS.md",
+        REPO / "resume.py",
+        REPO / "resume/README.md",
         REPO / "STATE.json",
         REPO / "STRATEGY_REGISTER.md",
         REPO / "CHECKPOINT.md",
@@ -37,6 +39,10 @@ def main():
         assert path.is_file(), path
     state = load_json(REPO / "STATE.json")
     assert state["resume_guide"] == "RESUME.md"
+    resume_guide = (REPO / "RESUME.md").read_text(encoding="utf-8")
+    agents = (REPO / "AGENTS.md").read_text(encoding="utf-8")
+    assert "python3 resume.py --apply" in resume_guide
+    assert "python3 resume.py --apply" in agents
     assert state["bot_status"] == "NOT_READY_NOT_APPROVED"
     assert state["multi_instrument_gate"].startswith("minimum_2_preferably_4")
     search_manifest = load_json(ROOT / "data/deep_parallel_search_manifest.json")
@@ -56,7 +62,7 @@ def main():
         assert manifest["raw_market_data_committed"] is False
     raw_artifacts = [path for path in ROOT.rglob("*") if path.is_file() and (path.suffix in {".parquet", ".tar", ".zip", ".gz"} or path.name.endswith(".json.gz"))]
     assert not raw_artifacts, raw_artifacts
-    print("VERIFIED: new-sandbox resume guide, STATE, 50-task search evidence, derived hashes and raw-data policy")
+    print("VERIFIED: new-sandbox resume guide, auto-resume bootstrap, STATE, 50-task search evidence, derived hashes and raw-data policy")
     print("STATUS: resume bundle ready; #9 remains unverified/rejected as proof; bot NOT_READY_NOT_APPROVED")
 
 

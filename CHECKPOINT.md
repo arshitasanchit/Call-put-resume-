@@ -2,6 +2,14 @@
 
 Scope: `arshitasanchit/Call-put-resume-`. Bot-1 ki purani detailed history purani repo `arshitasanchit/-tradebot-call-put` ke `CHECKPOINT.md` me rahegi; ye file is resume repo ka current diary hai.
 
+## 2026-12-25 — Automatic repo resume bootstrap
+
+- `RESUME.md` ab single entrypoint hai; naya session `python3 resume.py --apply` se repo scan, offline verification, `resume/latest.md` + `resume/latest.json`, `STATE.json.auto_resume` aur dated memory update kar sakta hai.
+- `resume.py` standard-library-only, fail-closed hai: missing files, invalid JSON, failed verifiers, secret hits ya prohibited raw artifacts par apply nahi hota.
+- Script raw market-data download, trading, deployment ya automatic push nahi karta; agent `AGENTS.md` follow karke normal reviewed PR delivery use karega. Naya sandbox khud wake/up na hone ka limitation explicitly recorded hai.
+- `AGENTS.md` aur static `verify_resume_bundle.py` bootstrap instructions/files verify karte hain. #9 aur #8 strategy status unchanged: #9 100% WR unverified/rejected as proof, #8 not independently verified, bot `NOT_READY_NOT_APPROVED`.
+- Memory: `memory/2026-12-25/auto-resume.md`; packet: `resume/latest.md`.
+
 ## 2026-12-24 — Resume bundle + common rulebook
 
 - Dono Google Docs chats fully read kiye; transcripts secret-scan ke baad `chats/` me durable kiye.

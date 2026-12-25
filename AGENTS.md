@@ -1,9 +1,10 @@
 # AGENTS.md — COMMON RULEBOOK
 
-**Har naye session me sabse pehle ye file apply hoti hai.** Naye rules user se milte hi is file me add honge; phir har future session unhi rules se kaam karega. Chat transient hai, repo durable hai: **"chat mar jaye, kaam na mare".**
+**Har naye session me `RESUME.md` entrypoint use hoga; ye file common rulebook hai.** Naye rules user se milte hi is file me add honge; phir har future session unhi rules se kaam karega. Chat transient hai, repo durable hai: **"chat mar jaye, kaam na mare".**
 
 ## 0. SESSION START / RESUME ORDER
 
+0. Clone/check-out ke baad `python3 resume.py --apply` chalao, phir `resume/latest.md` padho. Script scan/verification/report/memory update karta hai; raw download, trading, deployment ya automatic push nahi karta.
 1. `AGENTS.md` — ye common rulebook.
 2. `STATE.json` — exact resume-point: `last_exp`, `next_exp`, `last_round_commit`, `next_action`.
 3. `STRATEGY_REGISTER.md` — sab strategies ke tests, coverage, results, capital aur next steps ka central register.
@@ -12,7 +13,7 @@
 6. `memory/README.md` — har session/milestone ka memory index.
 7. `harness/data/` — staged raw/results JSON evidence.
 
-Naya session chat copy-paste karke resume NAHI karega; repo se uthega.
+Naya session chat copy-paste karke resume NAHI karega; repo se uthega. Bootstrap ek deterministic report deta hai; naya sandbox khud wake ya push nahi kar sakta—normal agent access aur reviewed delivery required hai.
 
 ## 1. SANDBOX PRESSURE RULE
 
