@@ -155,6 +155,13 @@ Full tables: `backtest/RESULTS.md`. Session evidence: `memory/2026-12-24/expiry-
 - Nine claimed dates overlap the source cash/no-trade list (`is_traded=False`): 2026-03-09, 04-06, 05-11, 05-18, 05-25, 06-01, 06-08, 06-15 and 07-27. This is a ledger-consistency warning, not an exchange-holiday claim.
 - Evidence: `backtest/deep_otm/verification_8_9/results/all_constituents/summary.json`; staged `harness/data/deep_otm_all_constituents.json`; verifier `verify_all_constituents.py --stage` → PASS. #9 remains unverified/rejected as proof; causal signal/exit/fill/cost implementation and multi-instrument/OOS gates remain open; bot **NOT_READY_NOT_APPROVED**.
 
+## Continuous Bhairava real-data causal gate (2026-12-24)
+
+- Naye raw restore aur portable scripts se #9 ka continuous diagnostic complete hua: **43/43 traded+cash dates**, **15,024 evaluated minutes**, claimed entries **0/31 source-invariant passes** aur **6/37 unevaluable**. Other-minute invariant diagnostic **21 CE + 2 PE** minutes mile, lekin causal `post_surge`/Omega/ratchet/fills/costs missing hain.
+- Main **37/37 exact contracts** ka raw replay committed derived metrics se match hua; causal range sequences **29/37**. Separate backup **28-row variant** mein exact entry-close coverage sirf **13/28**, **15/28 unmatched** rahe. Source ledgers conflict karte hain: main vs backup common dates par **4/27 strike**, **0/27 peak**, **0/27 exit matches**.
+- Decision: **#9 100% WR / 0% DD / +980.3% ROI unverified aur rejected as proof**. Bot **NOT_READY_NOT_APPROVED**, multi-instrument gate **NOT_MET**.
+- Evidence: `backtest/deep_otm/verification_8_9/data/causal_gate/`; staged `harness/data/deep_otm_causal_gate.json`; verifier `verify_causal_gate.py` PASS; memory `memory/2026-12-24/causal-bhairava-real-data-gate.md`.
+
 ## New-sandbox resume bundle (2026-12-24)
 
 - Root `RESUME.md` + `scripts/verify_resume_bundle.py` added for one-command new-sandbox verification. Restore scripts for addyfu, mirror Top-10 and bounded public search are committed; sanitized 50-task search evidence is in `data/deep_parallel_search_results.json`.

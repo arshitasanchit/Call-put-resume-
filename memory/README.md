@@ -29,6 +29,7 @@ Har cheez jo hum kar rahe hain, yahan log hoti hai taaki naya session chat se na
 | 2026-12-24 | [new-sandbox-resume.md](2026-12-24/new-sandbox-resume.md) | New-sandbox resume guide, restore scripts, sanitized search evidence, raw-data recovery policy and exact next actions |
 | 2026-12-24 | [resume-session-rules-audit.md](2026-12-24/resume-session-rules-audit.md) | Naye session ka repo-se resume aur AGENTS.md rules compliance audit (saare checks PASS) |
 | 2026-12-24 | [pre-continue-rules-memory-audit.md](2026-12-24/pre-continue-rules-memory-audit.md) | Pre-continue AGENTS.md rules, memory durability aur existing-settings audit |
+| 2026-12-24 | [causal-bhairava-real-data-gate.md](2026-12-24/causal-bhairava-real-data-gate.md) | Real-data 37-contract replay, 43-date continuous constituent scan, backup 28-variant coverage and source-ledger reconciliation; #9 remains unverified |
 
 ## Rule
 

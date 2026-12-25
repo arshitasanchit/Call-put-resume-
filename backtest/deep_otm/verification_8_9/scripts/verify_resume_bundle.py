@@ -28,6 +28,8 @@ def main():
         REPO / "RESTORE.md",
         REPO / "memory/README.md",
         REPO / "memory/2026-12-24/new-sandbox-resume.md",
+        REPO / "harness/data/deep_otm_causal_gate.json",
+        ROOT / "data/causal_gate/derived_manifest.json",
         ROOT / "data/deep_parallel_search_results.json",
         ROOT / "data/deep_parallel_search_manifest.json",
     ]
@@ -44,7 +46,7 @@ def main():
     search_results = load_json(search_path)
     assert len(search_results) == 50
     assert search_manifest["task_count"] == 50
-    for name in ["addyfu_derived_manifest.json", "ved_derived_manifest.json", "all_constituents_derived_manifest.json"]:
+    for name in ["addyfu_derived_manifest.json", "ved_derived_manifest.json", "all_constituents_derived_manifest.json", "causal_gate/derived_manifest.json"]:
         manifest = load_json(ROOT / "data" / name)
         assert manifest["raw_market_data_committed"] is False
         for entry in manifest["files"]:

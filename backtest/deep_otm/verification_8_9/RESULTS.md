@@ -83,6 +83,16 @@ The selected ledger arithmetic gives:
 
 These calculations explain how the README numbers were produced, but they are not independent market-data proof. The source engine reads the selected CSV and prints hardcoded win-rate/drawdown statements; it does not provide a complete raw-data → signal → entry → exit replay.
 
+## Continuous real-data causal gate (2026-12-24)
+
+- Main raw replay: **37/37 contracts**, **29/37** causal range sequences, **14/37** exact entry closes; fresh output matched committed derived metrics with no differences.
+- Continuous traded+cash scan: **43/43 dates**, **15,024 evaluated minutes**, **0/31** claimed-entry source-invariant passes and **6/37 unevaluable**. Other-minute invariant diagnostic passes (**21 CE + 2 PE**) are not executable signals because `post_surge`/Omega/ratchet/fills/costs are missing.
+- Backup 28-row variant: **13/28** exact entry-close contracts covered, **15/28 unmatched**. Covered-subset diagnostics are not independent validation.
+- Source reconciliation: main versus backup on 27 common dates has **4/27 strike matches**, **0/27 peak matches**, **0/27 exit matches**; nine main dates overlap the source cash/no-trade list. Backup `post_surge` is present in **21/28** rows and missing in **7/28**.
+- Eight NSE UDiFF ZIP downloads returned HTTP 502 in this round; no new official rerun is claimed.
+
+**Decision:** #9 100% WR remains unverified/rejected as proof; bot `NOT_READY_NOT_APPROVED`; multi-instrument gate not met. Evidence: `data/causal_gate/`, `harness/data/deep_otm_causal_gate.json`; run `python3 backtest/deep_otm/verification_8_9/scripts/verify_causal_gate.py`.
+
 ## Verification command
 
 ```bash

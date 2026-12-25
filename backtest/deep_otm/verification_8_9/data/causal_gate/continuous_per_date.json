@@ -1,0 +1,2314 @@
+[
+  {
+    "date": "2026-01-05",
+    "status": "ok",
+    "source_dataset": "mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+    "mirror_fallback": false,
+    "bars_per_stock": 375,
+    "claimed_trade": true,
+    "claimed_cash": false,
+    "claim_opt_types": [
+      "CE"
+    ],
+    "claimed_entry": {
+      "entry_ts": "2026-01-05T10:04:00+05:30",
+      "opt_type": "CE",
+      "dB_dt": 0.014393612072721218,
+      "lead_ret_pct": -0.043888523151189324,
+      "advancing_count": 2,
+      "declining_count": 8,
+      "velocity_pass": false,
+      "breadth_pass": false,
+      "direction_pass": false,
+      "volume_evaluable": true,
+      "weighted_volume_ratio_diagnostic": 0.8434535341418578,
+      "volume_pass": false,
+      "source_invariant_diagnostic_pass": false,
+      "post_surge": null,
+      "omega": null,
+      "status": "pre_entry_diagnostic_only_post_surge_undefined"
+    },
+    "counts": {
+      "candidate_minutes": 360,
+      "evaluated_minutes": 352,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 0,
+      "breadth_ce_pass": 105,
+      "breadth_pe_pass": 172,
+      "volume_pass": 3,
+      "direction_ce_pass": 74,
+      "direction_pe_pass": 125,
+      "invariant_ce_pass": 0,
+      "invariant_pe_pass": 0
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 0,
+        "timestamps": []
+      },
+      "invariant_pe": {
+        "count": 0,
+        "timestamps": []
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-01-12",
+    "status": "ok",
+    "source_dataset": "mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+    "mirror_fallback": false,
+    "bars_per_stock": 375,
+    "claimed_trade": true,
+    "claimed_cash": false,
+    "claim_opt_types": [
+      "CE"
+    ],
+    "claimed_entry": {
+      "entry_ts": "2026-01-12T12:14:00+05:30",
+      "opt_type": "CE",
+      "dB_dt": 0.04390087794653089,
+      "lead_ret_pct": 0.20842638082477524,
+      "advancing_count": 9,
+      "declining_count": 1,
+      "velocity_pass": false,
+      "breadth_pass": true,
+      "direction_pass": true,
+      "volume_evaluable": true,
+      "weighted_volume_ratio_diagnostic": 1.627697253380763,
+      "volume_pass": false,
+      "source_invariant_diagnostic_pass": false,
+      "post_surge": null,
+      "omega": null,
+      "status": "pre_entry_diagnostic_only_post_surge_undefined"
+    },
+    "counts": {
+      "candidate_minutes": 360,
+      "evaluated_minutes": 352,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 0,
+      "breadth_ce_pass": 148,
+      "breadth_pe_pass": 141,
+      "volume_pass": 4,
+      "direction_ce_pass": 95,
+      "direction_pe_pass": 98,
+      "invariant_ce_pass": 0,
+      "invariant_pe_pass": 0
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 0,
+        "timestamps": []
+      },
+      "invariant_pe": {
+        "count": 0,
+        "timestamps": []
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-01-19",
+    "status": "ok",
+    "source_dataset": "addyfu/zerodha-data minute releases",
+    "mirror_fallback": true,
+    "bars_per_stock": 277,
+    "claimed_trade": true,
+    "claimed_cash": false,
+    "claim_opt_types": [
+      "CE"
+    ],
+    "claimed_entry": {
+      "entry_ts": "2026-01-19T13:46:00+05:30",
+      "opt_type": "CE",
+      "dB_dt": 0.015538288830239385,
+      "lead_ret_pct": -0.18931845356716726,
+      "advancing_count": 3,
+      "declining_count": 7,
+      "velocity_pass": false,
+      "breadth_pass": false,
+      "direction_pass": false,
+      "volume_evaluable": true,
+      "weighted_volume_ratio_diagnostic": 1.7369980628335535,
+      "volume_pass": false,
+      "source_invariant_diagnostic_pass": false,
+      "post_surge": null,
+      "omega": null,
+      "status": "pre_entry_diagnostic_only_post_surge_undefined"
+    },
+    "counts": {
+      "candidate_minutes": 263,
+      "evaluated_minutes": 254,
+      "warmup_unavailable": 9,
+      "volume_unevaluable": 11,
+      "velocity_pass": 0,
+      "breadth_ce_pass": 104,
+      "breadth_pe_pass": 92,
+      "volume_pass": 11,
+      "direction_ce_pass": 76,
+      "direction_pe_pass": 65,
+      "invariant_ce_pass": 0,
+      "invariant_pe_pass": 0
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 0,
+        "timestamps": []
+      },
+      "invariant_pe": {
+        "count": 0,
+        "timestamps": []
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-02-02",
+    "status": "ok",
+    "source_dataset": "mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+    "mirror_fallback": false,
+    "bars_per_stock": 375,
+    "claimed_trade": true,
+    "claimed_cash": false,
+    "claim_opt_types": [
+      "CE"
+    ],
+    "claimed_entry": {
+      "entry_ts": "2026-02-02T11:24:00+05:30",
+      "opt_type": "CE",
+      "dB_dt": 0.023451464893254705,
+      "lead_ret_pct": -0.09804541716743342,
+      "advancing_count": 0,
+      "declining_count": 10,
+      "velocity_pass": false,
+      "breadth_pass": false,
+      "direction_pass": false,
+      "volume_evaluable": true,
+      "weighted_volume_ratio_diagnostic": 0.8012466704921944,
+      "volume_pass": false,
+      "source_invariant_diagnostic_pass": false,
+      "post_surge": null,
+      "omega": null,
+      "status": "pre_entry_diagnostic_only_post_surge_undefined"
+    },
+    "counts": {
+      "candidate_minutes": 360,
+      "evaluated_minutes": 352,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 11,
+      "breadth_ce_pass": 154,
+      "breadth_pe_pass": 148,
+      "volume_pass": 7,
+      "direction_ce_pass": 126,
+      "direction_pe_pass": 109,
+      "invariant_ce_pass": 0,
+      "invariant_pe_pass": 0
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 0,
+        "timestamps": []
+      },
+      "invariant_pe": {
+        "count": 0,
+        "timestamps": []
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-02-09",
+    "status": "ok",
+    "source_dataset": "mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+    "mirror_fallback": false,
+    "bars_per_stock": 375,
+    "claimed_trade": false,
+    "claimed_cash": true,
+    "claim_opt_types": [],
+    "claimed_entry": null,
+    "counts": {
+      "candidate_minutes": 360,
+      "evaluated_minutes": 352,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 0,
+      "breadth_ce_pass": 123,
+      "breadth_pe_pass": 136,
+      "volume_pass": 7,
+      "direction_ce_pass": 100,
+      "direction_pe_pass": 82,
+      "invariant_ce_pass": 0,
+      "invariant_pe_pass": 0
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 0,
+        "timestamps": []
+      },
+      "invariant_pe": {
+        "count": 0,
+        "timestamps": []
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-02-16",
+    "status": "ok",
+    "source_dataset": "mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+    "mirror_fallback": false,
+    "bars_per_stock": 375,
+    "claimed_trade": true,
+    "claimed_cash": false,
+    "claim_opt_types": [
+      "CE"
+    ],
+    "claimed_entry": {
+      "entry_ts": "2026-02-16T14:19:00+05:30",
+      "opt_type": "CE",
+      "dB_dt": 0.00706559669791208,
+      "lead_ret_pct": 0.0037188545927820393,
+      "advancing_count": 4,
+      "declining_count": 6,
+      "velocity_pass": false,
+      "breadth_pass": false,
+      "direction_pass": false,
+      "volume_evaluable": true,
+      "weighted_volume_ratio_diagnostic": 0.5633195979659735,
+      "volume_pass": false,
+      "source_invariant_diagnostic_pass": false,
+      "post_surge": null,
+      "omega": null,
+      "status": "pre_entry_diagnostic_only_post_surge_undefined"
+    },
+    "counts": {
+      "candidate_minutes": 360,
+      "evaluated_minutes": 352,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 0,
+      "breadth_ce_pass": 156,
+      "breadth_pe_pass": 122,
+      "volume_pass": 14,
+      "direction_ce_pass": 125,
+      "direction_pe_pass": 73,
+      "invariant_ce_pass": 0,
+      "invariant_pe_pass": 0
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 0,
+        "timestamps": []
+      },
+      "invariant_pe": {
+        "count": 0,
+        "timestamps": []
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-02-23",
+    "status": "ok",
+    "source_dataset": "mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+    "mirror_fallback": false,
+    "bars_per_stock": 375,
+    "claimed_trade": true,
+    "claimed_cash": false,
+    "claim_opt_types": [
+      "CE"
+    ],
+    "claimed_entry": null,
+    "counts": {
+      "candidate_minutes": 360,
+      "evaluated_minutes": 352,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 0,
+      "breadth_ce_pass": 142,
+      "breadth_pe_pass": 144,
+      "volume_pass": 12,
+      "direction_ce_pass": 118,
+      "direction_pe_pass": 109,
+      "invariant_ce_pass": 0,
+      "invariant_pe_pass": 0
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 0,
+        "timestamps": []
+      },
+      "invariant_pe": {
+        "count": 0,
+        "timestamps": []
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-03-02",
+    "status": "ok",
+    "source_dataset": "mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+    "mirror_fallback": false,
+    "bars_per_stock": 375,
+    "claimed_trade": true,
+    "claimed_cash": false,
+    "claim_opt_types": [
+      "CE"
+    ],
+    "claimed_entry": {
+      "entry_ts": "2026-03-02T15:05:00+05:30",
+      "opt_type": "CE",
+      "dB_dt": 0.004830355819168389,
+      "lead_ret_pct": 0.14158343856426045,
+      "advancing_count": 5,
+      "declining_count": 5,
+      "velocity_pass": false,
+      "breadth_pass": false,
+      "direction_pass": false,
+      "volume_evaluable": true,
+      "weighted_volume_ratio_diagnostic": 3.7083331404426874,
+      "volume_pass": true,
+      "source_invariant_diagnostic_pass": false,
+      "post_surge": null,
+      "omega": null,
+      "status": "pre_entry_diagnostic_only_post_surge_undefined"
+    },
+    "counts": {
+      "candidate_minutes": 360,
+      "evaluated_minutes": 352,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 8,
+      "breadth_ce_pass": 138,
+      "breadth_pe_pass": 160,
+      "volume_pass": 19,
+      "direction_ce_pass": 95,
+      "direction_pe_pass": 111,
+      "invariant_ce_pass": 3,
+      "invariant_pe_pass": 0
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 3,
+        "timestamps": [
+          "2026-03-02T14:03:00+05:30",
+          "2026-03-02T14:04:00+05:30",
+          "2026-03-02T14:35:00+05:30"
+        ]
+      },
+      "invariant_pe": {
+        "count": 0,
+        "timestamps": []
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-03-09",
+    "status": "ok",
+    "source_dataset": "mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+    "mirror_fallback": false,
+    "bars_per_stock": 375,
+    "claimed_trade": true,
+    "claimed_cash": true,
+    "claim_opt_types": [
+      "CE"
+    ],
+    "claimed_entry": {
+      "entry_ts": "2026-03-09T10:47:00+05:30",
+      "opt_type": "CE",
+      "dB_dt": 0.009243908356187408,
+      "lead_ret_pct": -0.08501429785919594,
+      "advancing_count": 4,
+      "declining_count": 6,
+      "velocity_pass": false,
+      "breadth_pass": false,
+      "direction_pass": false,
+      "volume_evaluable": true,
+      "weighted_volume_ratio_diagnostic": 0.7065328288980375,
+      "volume_pass": false,
+      "source_invariant_diagnostic_pass": false,
+      "post_surge": null,
+      "omega": null,
+      "status": "pre_entry_diagnostic_only_post_surge_undefined"
+    },
+    "counts": {
+      "candidate_minutes": 360,
+      "evaluated_minutes": 352,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 10,
+      "breadth_ce_pass": 171,
+      "breadth_pe_pass": 127,
+      "volume_pass": 8,
+      "direction_ce_pass": 137,
+      "direction_pe_pass": 103,
+      "invariant_ce_pass": 1,
+      "invariant_pe_pass": 0
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 1,
+        "timestamps": [
+          "2026-03-09T14:46:00+05:30"
+        ]
+      },
+      "invariant_pe": {
+        "count": 0,
+        "timestamps": []
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-03-16",
+    "status": "ok",
+    "source_dataset": "mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+    "mirror_fallback": false,
+    "bars_per_stock": 375,
+    "claimed_trade": true,
+    "claimed_cash": false,
+    "claim_opt_types": [
+      "CE"
+    ],
+    "claimed_entry": {
+      "entry_ts": "2026-03-16T14:09:00+05:30",
+      "opt_type": "CE",
+      "dB_dt": 0.0113342210715906,
+      "lead_ret_pct": 0.12404149751917262,
+      "advancing_count": 7,
+      "declining_count": 3,
+      "velocity_pass": false,
+      "breadth_pass": true,
+      "direction_pass": true,
+      "volume_evaluable": true,
+      "weighted_volume_ratio_diagnostic": 1.7600118733707706,
+      "volume_pass": false,
+      "source_invariant_diagnostic_pass": false,
+      "post_surge": null,
+      "omega": null,
+      "status": "pre_entry_diagnostic_only_post_surge_undefined"
+    },
+    "counts": {
+      "candidate_minutes": 360,
+      "evaluated_minutes": 352,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 14,
+      "breadth_ce_pass": 174,
+      "breadth_pe_pass": 139,
+      "volume_pass": 8,
+      "direction_ce_pass": 134,
+      "direction_pe_pass": 106,
+      "invariant_ce_pass": 4,
+      "invariant_pe_pass": 0
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 4,
+        "timestamps": [
+          "2026-03-16T14:19:00+05:30",
+          "2026-03-16T14:20:00+05:30",
+          "2026-03-16T14:21:00+05:30",
+          "2026-03-16T14:23:00+05:30"
+        ]
+      },
+      "invariant_pe": {
+        "count": 0,
+        "timestamps": []
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-03-23",
+    "status": "ok",
+    "source_dataset": "mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+    "mirror_fallback": false,
+    "bars_per_stock": 375,
+    "claimed_trade": false,
+    "claimed_cash": true,
+    "claim_opt_types": [],
+    "claimed_entry": null,
+    "counts": {
+      "candidate_minutes": 360,
+      "evaluated_minutes": 352,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 7,
+      "breadth_ce_pass": 143,
+      "breadth_pe_pass": 153,
+      "volume_pass": 3,
+      "direction_ce_pass": 114,
+      "direction_pe_pass": 118,
+      "invariant_ce_pass": 0,
+      "invariant_pe_pass": 0
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 0,
+        "timestamps": []
+      },
+      "invariant_pe": {
+        "count": 0,
+        "timestamps": []
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-03-30",
+    "status": "ok",
+    "source_dataset": "mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+    "mirror_fallback": false,
+    "bars_per_stock": 375,
+    "claimed_trade": true,
+    "claimed_cash": false,
+    "claim_opt_types": [
+      "PE"
+    ],
+    "claimed_entry": {
+      "entry_ts": "2026-03-30T14:20:00+05:30",
+      "opt_type": "PE",
+      "dB_dt": 0.004112624804612048,
+      "lead_ret_pct": -0.12200908289839046,
+      "advancing_count": 3,
+      "declining_count": 7,
+      "velocity_pass": false,
+      "breadth_pass": true,
+      "direction_pass": true,
+      "volume_evaluable": true,
+      "weighted_volume_ratio_diagnostic": 0.9852687736484903,
+      "volume_pass": false,
+      "source_invariant_diagnostic_pass": false,
+      "post_surge": null,
+      "omega": null,
+      "status": "pre_entry_diagnostic_only_post_surge_undefined"
+    },
+    "counts": {
+      "candidate_minutes": 360,
+      "evaluated_minutes": 352,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 10,
+      "breadth_ce_pass": 127,
+      "breadth_pe_pass": 179,
+      "volume_pass": 10,
+      "direction_ce_pass": 105,
+      "direction_pe_pass": 147,
+      "invariant_ce_pass": 2,
+      "invariant_pe_pass": 1
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 2,
+        "timestamps": [
+          "2026-03-30T12:03:00+05:30",
+          "2026-03-30T12:05:00+05:30"
+        ]
+      },
+      "invariant_pe": {
+        "count": 1,
+        "timestamps": [
+          "2026-03-30T15:00:00+05:30"
+        ]
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-04-06",
+    "status": "ok",
+    "source_dataset": "mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+    "mirror_fallback": false,
+    "bars_per_stock": 375,
+    "claimed_trade": true,
+    "claimed_cash": true,
+    "claim_opt_types": [
+      "CE"
+    ],
+    "claimed_entry": {
+      "entry_ts": "2026-04-06T12:41:00+05:30",
+      "opt_type": "CE",
+      "dB_dt": 0.003654566278862964,
+      "lead_ret_pct": -0.37626133059689504,
+      "advancing_count": 3,
+      "declining_count": 7,
+      "velocity_pass": false,
+      "breadth_pass": false,
+      "direction_pass": false,
+      "volume_evaluable": true,
+      "weighted_volume_ratio_diagnostic": 1.1351146244514068,
+      "volume_pass": false,
+      "source_invariant_diagnostic_pass": false,
+      "post_surge": null,
+      "omega": null,
+      "status": "pre_entry_diagnostic_only_post_surge_undefined"
+    },
+    "counts": {
+      "candidate_minutes": 360,
+      "evaluated_minutes": 352,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 16,
+      "breadth_ce_pass": 169,
+      "breadth_pe_pass": 139,
+      "volume_pass": 6,
+      "direction_ce_pass": 130,
+      "direction_pe_pass": 117,
+      "invariant_ce_pass": 0,
+      "invariant_pe_pass": 0
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 0,
+        "timestamps": []
+      },
+      "invariant_pe": {
+        "count": 0,
+        "timestamps": []
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-04-13",
+    "status": "ok",
+    "source_dataset": "mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+    "mirror_fallback": false,
+    "bars_per_stock": 375,
+    "claimed_trade": true,
+    "claimed_cash": false,
+    "claim_opt_types": [
+      "PE"
+    ],
+    "claimed_entry": {
+      "entry_ts": "2026-04-13T15:02:00+05:30",
+      "opt_type": "PE",
+      "dB_dt": 0.01769295911250176,
+      "lead_ret_pct": -0.08359806052499581,
+      "advancing_count": 4,
+      "declining_count": 6,
+      "velocity_pass": false,
+      "breadth_pass": true,
+      "direction_pass": true,
+      "volume_evaluable": true,
+      "weighted_volume_ratio_diagnostic": 3.964767280724059,
+      "volume_pass": true,
+      "source_invariant_diagnostic_pass": false,
+      "post_surge": null,
+      "omega": null,
+      "status": "pre_entry_diagnostic_only_post_surge_undefined"
+    },
+    "counts": {
+      "candidate_minutes": 360,
+      "evaluated_minutes": 352,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 2,
+      "breadth_ce_pass": 168,
+      "breadth_pe_pass": 128,
+      "volume_pass": 13,
+      "direction_ce_pass": 126,
+      "direction_pe_pass": 103,
+      "invariant_ce_pass": 0,
+      "invariant_pe_pass": 0
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 0,
+        "timestamps": []
+      },
+      "invariant_pe": {
+        "count": 0,
+        "timestamps": []
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-04-20",
+    "status": "ok",
+    "source_dataset": "mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+    "mirror_fallback": false,
+    "bars_per_stock": 375,
+    "claimed_trade": true,
+    "claimed_cash": false,
+    "claim_opt_types": [
+      "CE"
+    ],
+    "claimed_entry": null,
+    "counts": {
+      "candidate_minutes": 360,
+      "evaluated_minutes": 352,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 0,
+      "breadth_ce_pass": 145,
+      "breadth_pe_pass": 150,
+      "volume_pass": 5,
+      "direction_ce_pass": 98,
+      "direction_pe_pass": 120,
+      "invariant_ce_pass": 0,
+      "invariant_pe_pass": 0
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 0,
+        "timestamps": []
+      },
+      "invariant_pe": {
+        "count": 0,
+        "timestamps": []
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-04-27",
+    "status": "ok",
+    "source_dataset": "mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+    "mirror_fallback": false,
+    "bars_per_stock": 375,
+    "claimed_trade": true,
+    "claimed_cash": false,
+    "claim_opt_types": [
+      "PE"
+    ],
+    "claimed_entry": {
+      "entry_ts": "2026-04-27T11:23:00+05:30",
+      "opt_type": "PE",
+      "dB_dt": 0.011021495777391309,
+      "lead_ret_pct": -0.12647821412761648,
+      "advancing_count": 3,
+      "declining_count": 7,
+      "velocity_pass": false,
+      "breadth_pass": true,
+      "direction_pass": true,
+      "volume_evaluable": true,
+      "weighted_volume_ratio_diagnostic": 0.6905809186548921,
+      "volume_pass": false,
+      "source_invariant_diagnostic_pass": false,
+      "post_surge": null,
+      "omega": null,
+      "status": "pre_entry_diagnostic_only_post_surge_undefined"
+    },
+    "counts": {
+      "candidate_minutes": 360,
+      "evaluated_minutes": 352,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 0,
+      "breadth_ce_pass": 140,
+      "breadth_pe_pass": 141,
+      "volume_pass": 2,
+      "direction_ce_pass": 106,
+      "direction_pe_pass": 101,
+      "invariant_ce_pass": 0,
+      "invariant_pe_pass": 0
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 0,
+        "timestamps": []
+      },
+      "invariant_pe": {
+        "count": 0,
+        "timestamps": []
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-05-04",
+    "status": "ok",
+    "source_dataset": "mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+    "mirror_fallback": false,
+    "bars_per_stock": 375,
+    "claimed_trade": true,
+    "claimed_cash": false,
+    "claim_opt_types": [
+      "PE"
+    ],
+    "claimed_entry": {
+      "entry_ts": "2026-05-04T11:59:00+05:30",
+      "opt_type": "PE",
+      "dB_dt": 0.0023037042133688653,
+      "lead_ret_pct": -0.01638337087856198,
+      "advancing_count": 4,
+      "declining_count": 6,
+      "velocity_pass": false,
+      "breadth_pass": true,
+      "direction_pass": true,
+      "volume_evaluable": true,
+      "weighted_volume_ratio_diagnostic": 0.8094037415809627,
+      "volume_pass": false,
+      "source_invariant_diagnostic_pass": false,
+      "post_surge": null,
+      "omega": null,
+      "status": "pre_entry_diagnostic_only_post_surge_undefined"
+    },
+    "counts": {
+      "candidate_minutes": 360,
+      "evaluated_minutes": 352,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 6,
+      "breadth_ce_pass": 131,
+      "breadth_pe_pass": 165,
+      "volume_pass": 4,
+      "direction_ce_pass": 98,
+      "direction_pe_pass": 135,
+      "invariant_ce_pass": 0,
+      "invariant_pe_pass": 1
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 0,
+        "timestamps": []
+      },
+      "invariant_pe": {
+        "count": 1,
+        "timestamps": [
+          "2026-05-04T13:30:00+05:30"
+        ]
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-05-11",
+    "status": "ok",
+    "source_dataset": "mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+    "mirror_fallback": false,
+    "bars_per_stock": 375,
+    "claimed_trade": true,
+    "claimed_cash": true,
+    "claim_opt_types": [
+      "PE"
+    ],
+    "claimed_entry": {
+      "entry_ts": "2026-05-11T14:50:00+05:30",
+      "opt_type": "PE",
+      "dB_dt": 0.007750829707537138,
+      "lead_ret_pct": 0.0,
+      "advancing_count": 2,
+      "declining_count": 7,
+      "velocity_pass": false,
+      "breadth_pass": true,
+      "direction_pass": false,
+      "volume_evaluable": true,
+      "weighted_volume_ratio_diagnostic": 1.2027788607557541,
+      "volume_pass": false,
+      "source_invariant_diagnostic_pass": false,
+      "post_surge": null,
+      "omega": null,
+      "status": "pre_entry_diagnostic_only_post_surge_undefined"
+    },
+    "counts": {
+      "candidate_minutes": 360,
+      "evaluated_minutes": 352,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 0,
+      "breadth_ce_pass": 126,
+      "breadth_pe_pass": 144,
+      "volume_pass": 13,
+      "direction_ce_pass": 80,
+      "direction_pe_pass": 104,
+      "invariant_ce_pass": 0,
+      "invariant_pe_pass": 0
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 0,
+        "timestamps": []
+      },
+      "invariant_pe": {
+        "count": 0,
+        "timestamps": []
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-05-18",
+    "status": "ok",
+    "source_dataset": "mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+    "mirror_fallback": false,
+    "bars_per_stock": 375,
+    "claimed_trade": true,
+    "claimed_cash": true,
+    "claim_opt_types": [
+      "CE"
+    ],
+    "claimed_entry": {
+      "entry_ts": "2026-05-18T12:20:00+05:30",
+      "opt_type": "CE",
+      "dB_dt": 0.014850779204123185,
+      "lead_ret_pct": -0.09743589743589043,
+      "advancing_count": 0,
+      "declining_count": 10,
+      "velocity_pass": false,
+      "breadth_pass": false,
+      "direction_pass": false,
+      "volume_evaluable": true,
+      "weighted_volume_ratio_diagnostic": 0.4287343791495431,
+      "volume_pass": false,
+      "source_invariant_diagnostic_pass": false,
+      "post_surge": null,
+      "omega": null,
+      "status": "pre_entry_diagnostic_only_post_surge_undefined"
+    },
+    "counts": {
+      "candidate_minutes": 360,
+      "evaluated_minutes": 352,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 5,
+      "breadth_ce_pass": 154,
+      "breadth_pe_pass": 144,
+      "volume_pass": 18,
+      "direction_ce_pass": 116,
+      "direction_pe_pass": 104,
+      "invariant_ce_pass": 4,
+      "invariant_pe_pass": 0
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 4,
+        "timestamps": [
+          "2026-05-18T15:00:00+05:30",
+          "2026-05-18T15:01:00+05:30",
+          "2026-05-18T15:02:00+05:30",
+          "2026-05-18T15:03:00+05:30"
+        ]
+      },
+      "invariant_pe": {
+        "count": 0,
+        "timestamps": []
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-05-25",
+    "status": "ok",
+    "source_dataset": "mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+    "mirror_fallback": false,
+    "bars_per_stock": 375,
+    "claimed_trade": true,
+    "claimed_cash": true,
+    "claim_opt_types": [
+      "CE"
+    ],
+    "claimed_entry": {
+      "entry_ts": "2026-05-25T14:31:00+05:30",
+      "opt_type": "CE",
+      "dB_dt": 0.0019751546915809104,
+      "lead_ret_pct": -0.030644296330352483,
+      "advancing_count": 4,
+      "declining_count": 5,
+      "velocity_pass": false,
+      "breadth_pass": false,
+      "direction_pass": false,
+      "volume_evaluable": true,
+      "weighted_volume_ratio_diagnostic": 1.1843705802837192,
+      "volume_pass": false,
+      "source_invariant_diagnostic_pass": false,
+      "post_surge": null,
+      "omega": null,
+      "status": "pre_entry_diagnostic_only_post_surge_undefined"
+    },
+    "counts": {
+      "candidate_minutes": 360,
+      "evaluated_minutes": 352,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 0,
+      "breadth_ce_pass": 146,
+      "breadth_pe_pass": 123,
+      "volume_pass": 2,
+      "direction_ce_pass": 105,
+      "direction_pe_pass": 83,
+      "invariant_ce_pass": 0,
+      "invariant_pe_pass": 0
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 0,
+        "timestamps": []
+      },
+      "invariant_pe": {
+        "count": 0,
+        "timestamps": []
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-06-01",
+    "status": "ok",
+    "source_dataset": "mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+    "mirror_fallback": false,
+    "bars_per_stock": 375,
+    "claimed_trade": true,
+    "claimed_cash": true,
+    "claim_opt_types": [
+      "PE"
+    ],
+    "claimed_entry": {
+      "entry_ts": "2026-06-01T11:44:00+05:30",
+      "opt_type": "PE",
+      "dB_dt": 0.010778223003935642,
+      "lead_ret_pct": -0.0769273036980104,
+      "advancing_count": 2,
+      "declining_count": 8,
+      "velocity_pass": false,
+      "breadth_pass": true,
+      "direction_pass": true,
+      "volume_evaluable": true,
+      "weighted_volume_ratio_diagnostic": 0.5965345925923986,
+      "volume_pass": false,
+      "source_invariant_diagnostic_pass": false,
+      "post_surge": null,
+      "omega": null,
+      "status": "pre_entry_diagnostic_only_post_surge_undefined"
+    },
+    "counts": {
+      "candidate_minutes": 360,
+      "evaluated_minutes": 352,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 0,
+      "breadth_ce_pass": 120,
+      "breadth_pe_pass": 174,
+      "volume_pass": 9,
+      "direction_ce_pass": 85,
+      "direction_pe_pass": 123,
+      "invariant_ce_pass": 0,
+      "invariant_pe_pass": 0
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 0,
+        "timestamps": []
+      },
+      "invariant_pe": {
+        "count": 0,
+        "timestamps": []
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-06-08",
+    "status": "ok",
+    "source_dataset": "mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+    "mirror_fallback": false,
+    "bars_per_stock": 375,
+    "claimed_trade": true,
+    "claimed_cash": true,
+    "claim_opt_types": [
+      "PE"
+    ],
+    "claimed_entry": {
+      "entry_ts": "2026-06-08T14:50:00+05:30",
+      "opt_type": "PE",
+      "dB_dt": 0.001938598119853413,
+      "lead_ret_pct": 0.0558971492453921,
+      "advancing_count": 8,
+      "declining_count": 2,
+      "velocity_pass": false,
+      "breadth_pass": false,
+      "direction_pass": false,
+      "volume_evaluable": true,
+      "weighted_volume_ratio_diagnostic": 1.167691126526656,
+      "volume_pass": false,
+      "source_invariant_diagnostic_pass": false,
+      "post_surge": null,
+      "omega": null,
+      "status": "pre_entry_diagnostic_only_post_surge_undefined"
+    },
+    "counts": {
+      "candidate_minutes": 360,
+      "evaluated_minutes": 352,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 0,
+      "breadth_ce_pass": 137,
+      "breadth_pe_pass": 150,
+      "volume_pass": 15,
+      "direction_ce_pass": 97,
+      "direction_pe_pass": 120,
+      "invariant_ce_pass": 0,
+      "invariant_pe_pass": 0
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 0,
+        "timestamps": []
+      },
+      "invariant_pe": {
+        "count": 0,
+        "timestamps": []
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-06-15",
+    "status": "ok",
+    "source_dataset": "mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+    "mirror_fallback": false,
+    "bars_per_stock": 375,
+    "claimed_trade": true,
+    "claimed_cash": true,
+    "claim_opt_types": [
+      "PE"
+    ],
+    "claimed_entry": {
+      "entry_ts": "2026-06-15T14:48:00+05:30",
+      "opt_type": "PE",
+      "dB_dt": 0.005608765556531686,
+      "lead_ret_pct": -0.034704147145572066,
+      "advancing_count": 5,
+      "declining_count": 5,
+      "velocity_pass": false,
+      "breadth_pass": false,
+      "direction_pass": false,
+      "volume_evaluable": true,
+      "weighted_volume_ratio_diagnostic": 1.5121722667467739,
+      "volume_pass": false,
+      "source_invariant_diagnostic_pass": false,
+      "post_surge": null,
+      "omega": null,
+      "status": "pre_entry_diagnostic_only_post_surge_undefined"
+    },
+    "counts": {
+      "candidate_minutes": 360,
+      "evaluated_minutes": 352,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 0,
+      "breadth_ce_pass": 115,
+      "breadth_pe_pass": 163,
+      "volume_pass": 8,
+      "direction_ce_pass": 71,
+      "direction_pe_pass": 117,
+      "invariant_ce_pass": 0,
+      "invariant_pe_pass": 0
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 0,
+        "timestamps": []
+      },
+      "invariant_pe": {
+        "count": 0,
+        "timestamps": []
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-06-22",
+    "status": "ok",
+    "source_dataset": "addyfu/zerodha-data minute releases",
+    "mirror_fallback": false,
+    "bars_per_stock": 375,
+    "claimed_trade": false,
+    "claimed_cash": true,
+    "claim_opt_types": [],
+    "claimed_entry": null,
+    "counts": {
+      "candidate_minutes": 360,
+      "evaluated_minutes": 352,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 0,
+      "breadth_ce_pass": 111,
+      "breadth_pe_pass": 160,
+      "volume_pass": 15,
+      "direction_ce_pass": 86,
+      "direction_pe_pass": 113,
+      "invariant_ce_pass": 0,
+      "invariant_pe_pass": 0
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 0,
+        "timestamps": []
+      },
+      "invariant_pe": {
+        "count": 0,
+        "timestamps": []
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-06-29",
+    "status": "ok",
+    "source_dataset": "addyfu/zerodha-data minute releases",
+    "mirror_fallback": false,
+    "bars_per_stock": 375,
+    "claimed_trade": true,
+    "claimed_cash": false,
+    "claim_opt_types": [
+      "PE"
+    ],
+    "claimed_entry": null,
+    "counts": {
+      "candidate_minutes": 360,
+      "evaluated_minutes": 352,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 3,
+      "breadth_ce_pass": 125,
+      "breadth_pe_pass": 149,
+      "volume_pass": 13,
+      "direction_ce_pass": 85,
+      "direction_pe_pass": 127,
+      "invariant_ce_pass": 3,
+      "invariant_pe_pass": 0
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 3,
+        "timestamps": [
+          "2026-06-29T15:00:00+05:30",
+          "2026-06-29T15:01:00+05:30",
+          "2026-06-29T15:02:00+05:30"
+        ]
+      },
+      "invariant_pe": {
+        "count": 0,
+        "timestamps": []
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-07-06",
+    "status": "ok",
+    "source_dataset": "addyfu/zerodha-data minute releases",
+    "mirror_fallback": false,
+    "bars_per_stock": 375,
+    "claimed_trade": false,
+    "claimed_cash": true,
+    "claim_opt_types": [],
+    "claimed_entry": null,
+    "counts": {
+      "candidate_minutes": 360,
+      "evaluated_minutes": 352,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 0,
+      "breadth_ce_pass": 122,
+      "breadth_pe_pass": 141,
+      "volume_pass": 5,
+      "direction_ce_pass": 70,
+      "direction_pe_pass": 92,
+      "invariant_ce_pass": 0,
+      "invariant_pe_pass": 0
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 0,
+        "timestamps": []
+      },
+      "invariant_pe": {
+        "count": 0,
+        "timestamps": []
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-07-13",
+    "status": "ok",
+    "source_dataset": "addyfu/zerodha-data minute releases",
+    "mirror_fallback": false,
+    "bars_per_stock": 375,
+    "claimed_trade": true,
+    "claimed_cash": false,
+    "claim_opt_types": [
+      "CE"
+    ],
+    "claimed_entry": {
+      "entry_ts": "2026-07-13T09:34:00+05:30",
+      "opt_type": "CE",
+      "dB_dt": 0.0028827433684387505,
+      "lead_ret_pct": -0.05853087503657295,
+      "advancing_count": 4,
+      "declining_count": 6,
+      "velocity_pass": false,
+      "breadth_pass": false,
+      "direction_pass": false,
+      "volume_evaluable": false,
+      "weighted_volume_ratio_diagnostic": NaN,
+      "volume_pass": false,
+      "source_invariant_diagnostic_pass": false,
+      "post_surge": null,
+      "omega": null,
+      "status": "pre_entry_diagnostic_only_post_surge_undefined"
+    },
+    "counts": {
+      "candidate_minutes": 360,
+      "evaluated_minutes": 352,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 0,
+      "breadth_ce_pass": 147,
+      "breadth_pe_pass": 125,
+      "volume_pass": 7,
+      "direction_ce_pass": 102,
+      "direction_pe_pass": 91,
+      "invariant_ce_pass": 0,
+      "invariant_pe_pass": 0
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 0,
+        "timestamps": []
+      },
+      "invariant_pe": {
+        "count": 0,
+        "timestamps": []
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-07-20",
+    "status": "ok",
+    "source_dataset": "addyfu/zerodha-data minute releases",
+    "mirror_fallback": false,
+    "bars_per_stock": 375,
+    "claimed_trade": true,
+    "claimed_cash": false,
+    "claim_opt_types": [
+      "CE"
+    ],
+    "claimed_entry": {
+      "entry_ts": "2026-07-20T13:00:00+05:30",
+      "opt_type": "CE",
+      "dB_dt": 0.015095838403127355,
+      "lead_ret_pct": 0.05736137667305318,
+      "advancing_count": 9,
+      "declining_count": 0,
+      "velocity_pass": false,
+      "breadth_pass": true,
+      "direction_pass": true,
+      "volume_evaluable": true,
+      "weighted_volume_ratio_diagnostic": 0.729529590445498,
+      "volume_pass": false,
+      "source_invariant_diagnostic_pass": false,
+      "post_surge": null,
+      "omega": null,
+      "status": "pre_entry_diagnostic_only_post_surge_undefined"
+    },
+    "counts": {
+      "candidate_minutes": 360,
+      "evaluated_minutes": 352,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 0,
+      "breadth_ce_pass": 119,
+      "breadth_pe_pass": 148,
+      "volume_pass": 3,
+      "direction_ce_pass": 77,
+      "direction_pe_pass": 99,
+      "invariant_ce_pass": 0,
+      "invariant_pe_pass": 0
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 0,
+        "timestamps": []
+      },
+      "invariant_pe": {
+        "count": 0,
+        "timestamps": []
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-07-27",
+    "status": "ok",
+    "source_dataset": "addyfu/zerodha-data minute releases",
+    "mirror_fallback": false,
+    "bars_per_stock": 375,
+    "claimed_trade": true,
+    "claimed_cash": true,
+    "claim_opt_types": [
+      "PE"
+    ],
+    "claimed_entry": {
+      "entry_ts": "2026-07-27T13:19:00+05:30",
+      "opt_type": "PE",
+      "dB_dt": 0.0009703841765941523,
+      "lead_ret_pct": 0.023468669326445618,
+      "advancing_count": 4,
+      "declining_count": 5,
+      "velocity_pass": false,
+      "breadth_pass": false,
+      "direction_pass": false,
+      "volume_evaluable": true,
+      "weighted_volume_ratio_diagnostic": 0.880160564883694,
+      "volume_pass": false,
+      "source_invariant_diagnostic_pass": false,
+      "post_surge": null,
+      "omega": null,
+      "status": "pre_entry_diagnostic_only_post_surge_undefined"
+    },
+    "counts": {
+      "candidate_minutes": 360,
+      "evaluated_minutes": 352,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 0,
+      "breadth_ce_pass": 117,
+      "breadth_pe_pass": 135,
+      "volume_pass": 9,
+      "direction_ce_pass": 86,
+      "direction_pe_pass": 95,
+      "invariant_ce_pass": 0,
+      "invariant_pe_pass": 0
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 0,
+        "timestamps": []
+      },
+      "invariant_pe": {
+        "count": 0,
+        "timestamps": []
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-08-10",
+    "status": "ok",
+    "source_dataset": "addyfu/zerodha-data minute releases",
+    "mirror_fallback": false,
+    "bars_per_stock": 360,
+    "claimed_trade": false,
+    "claimed_cash": true,
+    "claim_opt_types": [],
+    "claimed_entry": null,
+    "counts": {
+      "candidate_minutes": 359,
+      "evaluated_minutes": 351,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 0,
+      "breadth_ce_pass": 123,
+      "breadth_pe_pass": 147,
+      "volume_pass": 4,
+      "direction_ce_pass": 90,
+      "direction_pe_pass": 105,
+      "invariant_ce_pass": 0,
+      "invariant_pe_pass": 0
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 0,
+        "timestamps": []
+      },
+      "invariant_pe": {
+        "count": 0,
+        "timestamps": []
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-08-17",
+    "status": "ok",
+    "source_dataset": "addyfu/zerodha-data minute releases",
+    "mirror_fallback": false,
+    "bars_per_stock": 360,
+    "claimed_trade": true,
+    "claimed_cash": false,
+    "claim_opt_types": [
+      "CE"
+    ],
+    "claimed_entry": {
+      "entry_ts": "2026-08-17T12:31:00+05:30",
+      "opt_type": "CE",
+      "dB_dt": 3.40816253392523e-05,
+      "lead_ret_pct": -0.00875503414462521,
+      "advancing_count": 5,
+      "declining_count": 4,
+      "velocity_pass": false,
+      "breadth_pass": false,
+      "direction_pass": false,
+      "volume_evaluable": true,
+      "weighted_volume_ratio_diagnostic": 0.6134481203334051,
+      "volume_pass": false,
+      "source_invariant_diagnostic_pass": false,
+      "post_surge": null,
+      "omega": null,
+      "status": "pre_entry_diagnostic_only_post_surge_undefined"
+    },
+    "counts": {
+      "candidate_minutes": 359,
+      "evaluated_minutes": 351,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 0,
+      "breadth_ce_pass": 141,
+      "breadth_pe_pass": 133,
+      "volume_pass": 12,
+      "direction_ce_pass": 91,
+      "direction_pe_pass": 82,
+      "invariant_ce_pass": 0,
+      "invariant_pe_pass": 0
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 0,
+        "timestamps": []
+      },
+      "invariant_pe": {
+        "count": 0,
+        "timestamps": []
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-08-24",
+    "status": "ok",
+    "source_dataset": "addyfu/zerodha-data minute releases",
+    "mirror_fallback": false,
+    "bars_per_stock": 360,
+    "claimed_trade": true,
+    "claimed_cash": false,
+    "claim_opt_types": [
+      "PE"
+    ],
+    "claimed_entry": {
+      "entry_ts": "2026-08-24T10:44:00+05:30",
+      "opt_type": "PE",
+      "dB_dt": 0.0010011632876494204,
+      "lead_ret_pct": 0.0,
+      "advancing_count": 3,
+      "declining_count": 6,
+      "velocity_pass": false,
+      "breadth_pass": true,
+      "direction_pass": false,
+      "volume_evaluable": true,
+      "weighted_volume_ratio_diagnostic": 0.7387767217813258,
+      "volume_pass": false,
+      "source_invariant_diagnostic_pass": false,
+      "post_surge": null,
+      "omega": null,
+      "status": "pre_entry_diagnostic_only_post_surge_undefined"
+    },
+    "counts": {
+      "candidate_minutes": 359,
+      "evaluated_minutes": 351,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 0,
+      "breadth_ce_pass": 98,
+      "breadth_pe_pass": 160,
+      "volume_pass": 8,
+      "direction_ce_pass": 56,
+      "direction_pe_pass": 115,
+      "invariant_ce_pass": 0,
+      "invariant_pe_pass": 0
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 0,
+        "timestamps": []
+      },
+      "invariant_pe": {
+        "count": 0,
+        "timestamps": []
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-08-31",
+    "status": "ok",
+    "source_dataset": "addyfu/zerodha-data minute releases",
+    "mirror_fallback": false,
+    "bars_per_stock": 360,
+    "claimed_trade": true,
+    "claimed_cash": false,
+    "claim_opt_types": [
+      "CE"
+    ],
+    "claimed_entry": {
+      "entry_ts": "2026-08-31T14:31:00+05:30",
+      "opt_type": "CE",
+      "dB_dt": 0.00788756786762671,
+      "lead_ret_pct": -0.10728275242634117,
+      "advancing_count": 5,
+      "declining_count": 4,
+      "velocity_pass": false,
+      "breadth_pass": false,
+      "direction_pass": false,
+      "volume_evaluable": true,
+      "weighted_volume_ratio_diagnostic": 0.9409683068118464,
+      "volume_pass": false,
+      "source_invariant_diagnostic_pass": false,
+      "post_surge": null,
+      "omega": null,
+      "status": "pre_entry_diagnostic_only_post_surge_undefined"
+    },
+    "counts": {
+      "candidate_minutes": 359,
+      "evaluated_minutes": 351,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 0,
+      "breadth_ce_pass": 132,
+      "breadth_pe_pass": 128,
+      "volume_pass": 12,
+      "direction_ce_pass": 90,
+      "direction_pe_pass": 92,
+      "invariant_ce_pass": 0,
+      "invariant_pe_pass": 0
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 0,
+        "timestamps": []
+      },
+      "invariant_pe": {
+        "count": 0,
+        "timestamps": []
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-09-07",
+    "status": "ok",
+    "source_dataset": "addyfu/zerodha-data minute releases",
+    "mirror_fallback": false,
+    "bars_per_stock": 360,
+    "claimed_trade": false,
+    "claimed_cash": true,
+    "claim_opt_types": [],
+    "claimed_entry": null,
+    "counts": {
+      "candidate_minutes": 359,
+      "evaluated_minutes": 351,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 0,
+      "breadth_ce_pass": 94,
+      "breadth_pe_pass": 140,
+      "volume_pass": 14,
+      "direction_ce_pass": 61,
+      "direction_pe_pass": 95,
+      "invariant_ce_pass": 0,
+      "invariant_pe_pass": 0
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 0,
+        "timestamps": []
+      },
+      "invariant_pe": {
+        "count": 0,
+        "timestamps": []
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-09-21",
+    "status": "ok",
+    "source_dataset": "addyfu/zerodha-data minute releases",
+    "mirror_fallback": false,
+    "bars_per_stock": 360,
+    "claimed_trade": true,
+    "claimed_cash": false,
+    "claim_opt_types": [
+      "CE"
+    ],
+    "claimed_entry": {
+      "entry_ts": "2026-09-21T13:44:00+05:30",
+      "opt_type": "CE",
+      "dB_dt": 0.00363665073366331,
+      "lead_ret_pct": -0.032023056600759825,
+      "advancing_count": 3,
+      "declining_count": 7,
+      "velocity_pass": false,
+      "breadth_pass": false,
+      "direction_pass": false,
+      "volume_evaluable": true,
+      "weighted_volume_ratio_diagnostic": 0.8759703231459472,
+      "volume_pass": false,
+      "source_invariant_diagnostic_pass": false,
+      "post_surge": null,
+      "omega": null,
+      "status": "pre_entry_diagnostic_only_post_surge_undefined"
+    },
+    "counts": {
+      "candidate_minutes": 359,
+      "evaluated_minutes": 351,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 0,
+      "breadth_ce_pass": 128,
+      "breadth_pe_pass": 121,
+      "volume_pass": 3,
+      "direction_ce_pass": 83,
+      "direction_pe_pass": 89,
+      "invariant_ce_pass": 0,
+      "invariant_pe_pass": 0
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 0,
+        "timestamps": []
+      },
+      "invariant_pe": {
+        "count": 0,
+        "timestamps": []
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-09-28",
+    "status": "ok",
+    "source_dataset": "addyfu/zerodha-data minute releases",
+    "mirror_fallback": false,
+    "bars_per_stock": 360,
+    "claimed_trade": true,
+    "claimed_cash": false,
+    "claim_opt_types": [
+      "PE"
+    ],
+    "claimed_entry": null,
+    "counts": {
+      "candidate_minutes": 359,
+      "evaluated_minutes": 351,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 0,
+      "breadth_ce_pass": 109,
+      "breadth_pe_pass": 162,
+      "volume_pass": 3,
+      "direction_ce_pass": 79,
+      "direction_pe_pass": 120,
+      "invariant_ce_pass": 0,
+      "invariant_pe_pass": 0
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 0,
+        "timestamps": []
+      },
+      "invariant_pe": {
+        "count": 0,
+        "timestamps": []
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-10-05",
+    "status": "ok",
+    "source_dataset": "addyfu/zerodha-data minute releases",
+    "mirror_fallback": false,
+    "bars_per_stock": 360,
+    "claimed_trade": true,
+    "claimed_cash": false,
+    "claim_opt_types": [
+      "CE"
+    ],
+    "claimed_entry": {
+      "entry_ts": "2026-10-05T13:27:00+05:30",
+      "opt_type": "CE",
+      "dB_dt": 0.016245915327210286,
+      "lead_ret_pct": -0.057186427754470914,
+      "advancing_count": 0,
+      "declining_count": 10,
+      "velocity_pass": false,
+      "breadth_pass": false,
+      "direction_pass": false,
+      "volume_evaluable": true,
+      "weighted_volume_ratio_diagnostic": 0.5315794712515323,
+      "volume_pass": false,
+      "source_invariant_diagnostic_pass": false,
+      "post_surge": null,
+      "omega": null,
+      "status": "pre_entry_diagnostic_only_post_surge_undefined"
+    },
+    "counts": {
+      "candidate_minutes": 359,
+      "evaluated_minutes": 351,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 4,
+      "breadth_ce_pass": 145,
+      "breadth_pe_pass": 131,
+      "volume_pass": 12,
+      "direction_ce_pass": 103,
+      "direction_pe_pass": 97,
+      "invariant_ce_pass": 1,
+      "invariant_pe_pass": 0
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 1,
+        "timestamps": [
+          "2026-10-05T13:41:00+05:30"
+        ]
+      },
+      "invariant_pe": {
+        "count": 0,
+        "timestamps": []
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-10-12",
+    "status": "ok",
+    "source_dataset": "addyfu/zerodha-data minute releases",
+    "mirror_fallback": false,
+    "bars_per_stock": 360,
+    "claimed_trade": true,
+    "claimed_cash": false,
+    "claim_opt_types": [
+      "PE"
+    ],
+    "claimed_entry": null,
+    "counts": {
+      "candidate_minutes": 359,
+      "evaluated_minutes": 351,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 2,
+      "breadth_ce_pass": 109,
+      "breadth_pe_pass": 172,
+      "volume_pass": 7,
+      "direction_ce_pass": 89,
+      "direction_pe_pass": 114,
+      "invariant_ce_pass": 0,
+      "invariant_pe_pass": 0
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 0,
+        "timestamps": []
+      },
+      "invariant_pe": {
+        "count": 0,
+        "timestamps": []
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-10-19",
+    "status": "ok",
+    "source_dataset": "addyfu/zerodha-data minute releases",
+    "mirror_fallback": false,
+    "bars_per_stock": 360,
+    "claimed_trade": true,
+    "claimed_cash": false,
+    "claim_opt_types": [
+      "PE"
+    ],
+    "claimed_entry": null,
+    "counts": {
+      "candidate_minutes": 359,
+      "evaluated_minutes": 351,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 9,
+      "breadth_ce_pass": 117,
+      "breadth_pe_pass": 181,
+      "volume_pass": 15,
+      "direction_ce_pass": 81,
+      "direction_pe_pass": 130,
+      "invariant_ce_pass": 0,
+      "invariant_pe_pass": 0
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 0,
+        "timestamps": []
+      },
+      "invariant_pe": {
+        "count": 0,
+        "timestamps": []
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-10-26",
+    "status": "ok",
+    "source_dataset": "addyfu/zerodha-data minute releases",
+    "mirror_fallback": false,
+    "bars_per_stock": 360,
+    "claimed_trade": true,
+    "claimed_cash": false,
+    "claim_opt_types": [
+      "CE"
+    ],
+    "claimed_entry": {
+      "entry_ts": "2026-10-26T09:54:00+05:30",
+      "opt_type": "CE",
+      "dB_dt": 0.06731600159071165,
+      "lead_ret_pct": 0.33003300330033003,
+      "advancing_count": 10,
+      "declining_count": 0,
+      "velocity_pass": true,
+      "breadth_pass": true,
+      "direction_pass": true,
+      "volume_evaluable": true,
+      "weighted_volume_ratio_diagnostic": 1.5451967945981517,
+      "volume_pass": false,
+      "source_invariant_diagnostic_pass": false,
+      "post_surge": null,
+      "omega": null,
+      "status": "pre_entry_diagnostic_only_post_surge_undefined"
+    },
+    "counts": {
+      "candidate_minutes": 359,
+      "evaluated_minutes": 351,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 10,
+      "breadth_ce_pass": 168,
+      "breadth_pe_pass": 138,
+      "volume_pass": 10,
+      "direction_ce_pass": 123,
+      "direction_pe_pass": 108,
+      "invariant_ce_pass": 1,
+      "invariant_pe_pass": 0
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 1,
+        "timestamps": [
+          "2026-10-26T09:57:00+05:30"
+        ]
+      },
+      "invariant_pe": {
+        "count": 0,
+        "timestamps": []
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-11-02",
+    "status": "ok",
+    "source_dataset": "addyfu/zerodha-data minute releases",
+    "mirror_fallback": false,
+    "bars_per_stock": 360,
+    "claimed_trade": true,
+    "claimed_cash": false,
+    "claim_opt_types": [
+      "PE"
+    ],
+    "claimed_entry": {
+      "entry_ts": "2026-11-02T12:57:00+05:30",
+      "opt_type": "PE",
+      "dB_dt": 0.0030599160844606344,
+      "lead_ret_pct": -0.008565310492517075,
+      "advancing_count": 3,
+      "declining_count": 5,
+      "velocity_pass": false,
+      "breadth_pass": false,
+      "direction_pass": false,
+      "volume_evaluable": true,
+      "weighted_volume_ratio_diagnostic": 0.7460248490131016,
+      "volume_pass": false,
+      "source_invariant_diagnostic_pass": false,
+      "post_surge": null,
+      "omega": null,
+      "status": "pre_entry_diagnostic_only_post_surge_undefined"
+    },
+    "counts": {
+      "candidate_minutes": 359,
+      "evaluated_minutes": 351,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 0,
+      "breadth_ce_pass": 131,
+      "breadth_pe_pass": 159,
+      "volume_pass": 14,
+      "direction_ce_pass": 101,
+      "direction_pe_pass": 115,
+      "invariant_ce_pass": 0,
+      "invariant_pe_pass": 0
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 0,
+        "timestamps": []
+      },
+      "invariant_pe": {
+        "count": 0,
+        "timestamps": []
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-11-09",
+    "status": "ok",
+    "source_dataset": "addyfu/zerodha-data minute releases",
+    "mirror_fallback": false,
+    "bars_per_stock": 360,
+    "claimed_trade": true,
+    "claimed_cash": false,
+    "claim_opt_types": [
+      "CE"
+    ],
+    "claimed_entry": {
+      "entry_ts": "2026-11-09T11:29:00+05:30",
+      "opt_type": "CE",
+      "dB_dt": 0.02221415145352848,
+      "lead_ret_pct": 0.04390886471191352,
+      "advancing_count": 10,
+      "declining_count": 0,
+      "velocity_pass": false,
+      "breadth_pass": true,
+      "direction_pass": true,
+      "volume_evaluable": true,
+      "weighted_volume_ratio_diagnostic": 1.8459227163598921,
+      "volume_pass": false,
+      "source_invariant_diagnostic_pass": false,
+      "post_surge": null,
+      "omega": null,
+      "status": "pre_entry_diagnostic_only_post_surge_undefined"
+    },
+    "counts": {
+      "candidate_minutes": 359,
+      "evaluated_minutes": 351,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 7,
+      "breadth_ce_pass": 152,
+      "breadth_pe_pass": 155,
+      "volume_pass": 6,
+      "direction_ce_pass": 126,
+      "direction_pe_pass": 123,
+      "invariant_ce_pass": 2,
+      "invariant_pe_pass": 0
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 2,
+        "timestamps": [
+          "2026-11-09T11:36:00+05:30",
+          "2026-11-09T11:37:00+05:30"
+        ]
+      },
+      "invariant_pe": {
+        "count": 0,
+        "timestamps": []
+      }
+    },
+    "evaluation_failures": []
+  },
+  {
+    "date": "2026-11-16",
+    "status": "ok",
+    "source_dataset": "addyfu/zerodha-data minute releases",
+    "mirror_fallback": false,
+    "bars_per_stock": 360,
+    "claimed_trade": true,
+    "claimed_cash": false,
+    "claim_opt_types": [
+      "PE"
+    ],
+    "claimed_entry": {
+      "entry_ts": "2026-11-16T10:20:00+05:30",
+      "opt_type": "PE",
+      "dB_dt": 0.003516383605924081,
+      "lead_ret_pct": 0.01843317972348557,
+      "advancing_count": 4,
+      "declining_count": 6,
+      "velocity_pass": false,
+      "breadth_pass": true,
+      "direction_pass": false,
+      "volume_evaluable": true,
+      "weighted_volume_ratio_diagnostic": 1.0696528653428288,
+      "volume_pass": false,
+      "source_invariant_diagnostic_pass": false,
+      "post_surge": null,
+      "omega": null,
+      "status": "pre_entry_diagnostic_only_post_surge_undefined"
+    },
+    "counts": {
+      "candidate_minutes": 359,
+      "evaluated_minutes": 351,
+      "warmup_unavailable": 8,
+      "volume_unevaluable": 11,
+      "velocity_pass": 0,
+      "breadth_ce_pass": 132,
+      "breadth_pe_pass": 152,
+      "volume_pass": 8,
+      "direction_ce_pass": 92,
+      "direction_pe_pass": 116,
+      "invariant_ce_pass": 0,
+      "invariant_pe_pass": 0
+    },
+    "post_surge": null,
+    "omega": null,
+    "causal_status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+    "invariant_pass_times": {
+      "invariant_ce": {
+        "count": 0,
+        "timestamps": []
+      },
+      "invariant_pe": {
+        "count": 0,
+        "timestamps": []
+      }
+    },
+    "evaluation_failures": []
+  }
+]

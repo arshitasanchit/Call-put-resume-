@@ -254,6 +254,16 @@ Scope: `arshitasanchit/Call-put-resume-`. Bot-1 ki purani detailed history puran
 - `STATE.json`, `README.md`, `RESTORE.md`, `STRATEGY_REGISTER.md` aur `memory/README.md` resume guide se link hue; detailed log `memory/2026-12-24/new-sandbox-resume.md` mein hai.
 - Verification: `python3 backtest/deep_otm/verification_8_9/scripts/verify_resume_bundle.py --stage` aur saare purane/naye raw/derived verifiers → **PASS**. Current resume-point aur next gates wahi rahenge: #9 causal signal/warmup/fills/costs, #8 authorized coverage, multi-instrument/OOS gate.
 
+## 2026-12-24 — Continuous Bhairava real-data causal gate
+
+- Naye sandbox mein raw restore aur portable scripts ke saath #9 ka strongest fail-closed diagnostic complete kiya. **43/43 traded+cash dates** load hue; **15,024 minutes** evaluate hue. Claimed entries **0/31 source-invariant pass**, **6/37 unevaluable** rahe. Other-minute invariant diagnostic **21 CE + 2 PE** minutes mile, lekin `post_surge`/Omega/ratchet/fills/costs missing hone ki wajah se ye executable signals nahi hain.
+- Main **37/37 exact option contracts** ka naya raw replay committed derived metrics se exact match hua: causal entry→peak→exit **29/37**, entry close exact **14/37**. Fixed-15m sensitivity ko validation na mana; −1/raw/+1 outcomes **34 positive +3 unevaluable / 37 positive / 37 positive** hain.
+- Source ke separate **28-row backup variant** ke liye full bounded required-column scan ke baad exact entry-close contracts sirf **13/28** mile; **15/28 unmatched** rahe. Covered 13 par ledger-range diagnostic 13/13 tha, lekin ye independent causal proof nahi hai.
+- Source-internal reconciliation: main vs backup **27 common dates**, sirf **4/27 strike matches**, **0/27 peak**, **0/27 exit matches**. Backup/execution ek alag variant family hain. Main trade dates mein **9 dates** source cash/no-trade list se bhi overlap karti hain. Backup `post_surge` **21/28 present, 7/28 missing** hai.
+- Eight NSE UDiFF ZIP downloads is round mein HTTP 502 hue; naya official rerun claim NAHI kiya, purana committed official derived evidence preserve hai.
+- Decision: **#9 100% WR / 0% DD / +980.3% ROI unverified aur rejected as proof**. Bot **NOT_READY_NOT_APPROVED**, multi-instrument gate **NOT_MET**.
+- Evidence: `backtest/deep_otm/verification_8_9/data/causal_gate/`, `data/source_audit/`, `harness/data/deep_otm_causal_gate.json`; verifier `verify_causal_gate.py` PASS. Detailed log: `memory/2026-12-24/causal-bhairava-real-data-gate.md`.
+
 ## Resume point
 
 Authoritative exact next step: `STATE.json` → `next_action`. Detailed session logs: `memory/2026-12-24/`.

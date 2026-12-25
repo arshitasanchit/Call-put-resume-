@@ -1,0 +1,83 @@
+{
+  "raw_market_data_committed": false,
+  "files": [
+    {
+      "file": "data/source_audit/monday_2026_24lot_execution_audit.csv",
+      "bytes": 3787,
+      "sha256": "d68165d8a190b6b7e686ff49b9d3f20e02b7c9f16c708a85534138b9a0540cb9",
+      "kind": "source_aggregate_audit_ledger_not_raw_market_bars"
+    },
+    {
+      "file": "data/source_audit/monday_2026_all_sessions_audit.csv",
+      "bytes": 8984,
+      "sha256": "e4ee3d10ada8dcf22a793825da73e3113be6bb876ed1e16e9dccf9d40eb501b0",
+      "kind": "source_aggregate_audit_ledger_not_raw_market_bars"
+    },
+    {
+      "file": "data/source_audit/monday_2026_all_sessions_audit_28trades_backup.csv",
+      "bytes": 5744,
+      "sha256": "22071f12b224ca192ad93fddf6458de9486e200eda817ab961656c07c7eab5b9",
+      "kind": "source_aggregate_audit_ledger_not_raw_market_bars"
+    },
+    {
+      "file": "data/source_audit/monday_2026_constituents_during_abnormal_vol.csv",
+      "bytes": 2220,
+      "sha256": "46386b02e44cf4ea2d3262b7384a1d888ec005add74fee5567f26f09b5665146",
+      "kind": "source_aggregate_audit_ledger_not_raw_market_bars"
+    },
+    {
+      "file": "data/source_audit/monday_2026_continuous_otm2_audit.csv",
+      "bytes": 8984,
+      "sha256": "e4ee3d10ada8dcf22a793825da73e3113be6bb876ed1e16e9dccf9d40eb501b0",
+      "kind": "source_aggregate_audit_ledger_not_raw_market_bars"
+    },
+    {
+      "file": "data/source_audit/monday_2026_near_otm1_audit.csv",
+      "bytes": 6588,
+      "sha256": "f417fa7f7ea396476049f939ef81132b94359ca23bcea98b1a2fdf039375df8b",
+      "kind": "source_aggregate_audit_ledger_not_raw_market_bars"
+    },
+    {
+      "file": "data/source_audit/monday_2026_non_traded_audit.csv",
+      "bytes": 2601,
+      "sha256": "6ccc743e2be147d45a1a5e5f0f5786bcd8cf0264f8b596c8cb4434ddf925db6f",
+      "kind": "source_aggregate_audit_ledger_not_raw_market_bars"
+    },
+    {
+      "file": "data/source_audit/monday_2026_non_traded_deep_audit.csv",
+      "bytes": 1765,
+      "sha256": "f88876175805f3462bb1838d29f575aed23c33ae1a91a428333c01f13e44a0ed",
+      "kind": "source_aggregate_audit_ledger_not_raw_market_bars"
+    },
+    {
+      "file": "data/source_audit/monday_2026_otm2_audit.csv",
+      "bytes": 9069,
+      "sha256": "f991d92f185f0db1518fc91005f04877884fc751c3cd8a2586f8f33b11ace23a",
+      "kind": "source_aggregate_audit_ledger_not_raw_market_bars"
+    },
+    {
+      "file": "data/source_audit/monday_2026_top10_burst_conformance.csv",
+      "bytes": 2353,
+      "sha256": "e704693f76af4872ac56512d61a2fc86146b0a48b999bd1024d50b7c4709138f",
+      "kind": "source_aggregate_audit_ledger_not_raw_market_bars"
+    },
+    {
+      "file": "data/source_audit/monday_2026_volume_gamma_audit.csv",
+      "bytes": 3417,
+      "sha256": "fb09f96c4b01ea3bf6d32e2d7197b86d27b426173f7893a28ae05b3fb2491c4a",
+      "kind": "source_aggregate_audit_ledger_not_raw_market_bars"
+    },
+    {
+      "file": "data/source_audit/monday_to_tuesday_expiry_mechanics.csv",
+      "bytes": 2256,
+      "sha256": "2f33259efc7cd44c0d07e518cf3ca1975afa4a08ba3957d20c05bd8d4710ae6f",
+      "kind": "source_aggregate_audit_ledger_not_raw_market_bars"
+    },
+    {
+      "file": "data/source_audit/time_gated_vs_continuous_constituent_comparison.csv",
+      "bytes": 945,
+      "sha256": "a6547ecce76b4a54b0cfa516f3380690c743183b4030c97b9d415903b9fb6a8f",
+      "kind": "source_aggregate_audit_ledger_not_raw_market_bars"
+    }
+  ]
+}

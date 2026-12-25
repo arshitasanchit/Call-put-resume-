@@ -166,6 +166,51 @@ python3 backtest/deep_otm/verification_8_9/scripts/verify_all_constituents.py --
 
 Evidence: `data/addyfu_minute_all_manifest.json`, `data/mvignesh_top10_manifest.json`, `data/all_constituents_derived_manifest.json`, `results/all_constituents/summary.json`, and `harness/data/deep_otm_all_constituents.json`.
 
+## Continuous real-data causal gate (2026-12-24)
+
+A new sandbox restored the full traded/cash constituent union and reran the strongest fail-closed diagnostics. Raw files remain external; only compact derived evidence and small source aggregate audit ledgers are committed.
+
+- **Main 37-contract raw replay:** 37/37 covered, **29/37** candle-range entry→peak→exit sequences, entry close exact **14/37**, and raw replay matched the committed derived metrics with no field differences. Fixed-15m outcome counts at −1/raw/+1 are **34 positive + 3 unevaluable**, **37 positive**, and **37 positive**; these are predetermined-entry/different-exit diagnostics, not validation.
+- **Continuous constituent scan:** **43/43 dates loaded**, **15,024 minutes evaluated**. Claimed entries evaluated **31**, with **0/31** source-invariant passes; **6/37** claimed entries are unevaluable (2026-02-23, 04-20, 06-29, 09-28, 10-12, 10-19). Other-minute invariant diagnostic passes (**21 CE + 2 PE**) are not executable signals because `post_surge`, Omega, ratchet exits, fills and costs are undefined.
+- **Backup 28-row variant:** exact entry-close contracts were found for **13/28** rows; **15/28 remain unmatched**. The 13 covered rows have **13/13** ledger-range sequences and positive raw fixed-15m diagnostics, but this is not independent causal validation. At −1 minute the diagnostic has **11 positive + 2 unevaluable**.
+- **Source reconciliation:** main versus backup on 27 common dates has only **4/27 strike matches**, **0/27 peak matches**, and **0/27 exit matches**. Main and continuous OTM2 ledgers are byte-identical; backup and execution audit form a separate 28-row variant family. Nine main trade dates also appear in the source cash/no-trade list. Backup `post_surge` is present in **21/28** rows and missing in **7/28**.
+- Eight official NSE UDiFF ZIP downloads returned HTTP 502 during this round. No new official rerun is claimed; the previously committed official derived evidence is preserved.
+
+**Decision:** #9's **100% WR / 0% DD / +980.3% ROI claim remains unverified and rejected as proof**. Bot status remains **NOT_READY_NOT_APPROVED** and the multi-instrument gate **NOT_MET**.
+
+Evidence: `data/causal_gate/`, `data/source_audit/`, `data/addyfu_minute_union_manifest.json`, and `harness/data/deep_otm_causal_gate.json`.
+
+Offline verification:
+
+```bash
+python3 backtest/deep_otm/verification_8_9/scripts/verify_causal_gate.py
+python3 backtest/deep_otm/verification_8_9/scripts/verify_resume_bundle.py --stage
+```
+
+With restored external raw inputs, the portable scripts are:
+
+```bash
+python3 backtest/deep_otm/verification_8_9/scripts/restore_addyfu_union.py \
+  --output-dir /path/to/addyfu-minute-all \
+  --manifest-out /path/to/addyfu_minute_union_manifest.json --workers 4
+
+ADDYFU_MINUTE_PARQUET_DIR=/path/to/addyfu-minute-all \
+ADDYFU_MINUTE_MANIFEST=/path/to/addyfu_minute_union_manifest.json \
+MVIGNESH_PARQUET_DIR=/path/to/mvignesh-stocks \
+MVIGNESH_MANIFEST=/path/to/mvignesh_top10_manifest.json \
+/path/to/python backtest/deep_otm/verification_8_9/scripts/continuous_bhairava_scan.py \
+  --output-dir /path/to/continuous-output --workers 4
+
+BHAIRAVA_RISSIN_CONTRACT_DIR=/path/to/rissin \
+BHAIRAVA_MANISH_CONTRACT_DIR=/path/to/manish \
+ADDYFU_PARQUET_DIR=/path/to/addyfu-options \
+VED_TAR=/path/to/dhan_live_expiry_contracts.tar \
+CAUSAL_GATE_OUTPUT_DIR=/path/to/main-replay \
+/path/to/python backtest/deep_otm/verification_8_9/scripts/run_combined_raw.py
+```
+
+See `memory/2026-12-24/causal-bhairava-real-data-gate.md` for the complete result ledger and backup/restore commands.
+
 ## Reproduction
 
 From the repository root:
@@ -182,6 +227,15 @@ Both verifiers use only the Python standard library and the committed derived le
 BHAIRAVA_CONTRACT_DIR=/path/to/restored/contracts python3 backtest/deep_otm/verification_8_9/scripts/analyze_bhairava.py
 python3 backtest/deep_otm/verification_8_9/scripts/analyze_p123.py
 python3 backtest/deep_otm/verification_8_9/scripts/verify_results.py --stage
+```
+
+For the original remote row-group restore, the compact CSV serialization can differ from the old hash even when every row and derived market metric matches. Use the explicit flag only together with the derived replay comparison in `run_combined_raw.py`; it does not bypass row-count or market-data verification:
+
+```bash
+python3 backtest/deep_otm/verification_8_9/scripts/restore_bhairava_contracts.py \
+  --manifest backtest/deep_otm/verification_8_9/data/bhairava_contract_manifest.json \
+  --remote-manifest backtest/deep_otm/verification_8_9/data/bhairava_remote_download_manifest.json \
+  --output-dir /path/to/rissin/contracts --allow-serialization-difference
 ```
 
 For the extended bundle, restore the Manish contracts with `scripts/restore_manish_contracts.py`, then combine the restored directories and run:

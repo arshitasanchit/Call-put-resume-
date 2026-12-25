@@ -1,0 +1,6 @@
+Model Architecture,Sessions,Win Rate (%),Avg Pts / Trade,Avg PnL (20k),Total PnL (20k),Total ROI (20k),Total PnL (24 Lots),Max Drawdown (%),Sharpe Ratio
+"Model 1: Baseline Bhairava (Morning 09:15-10:15, Near-OTM 1)",28,100.0%,28.18 pts,"INR 15,067.67","INR 421,894.75",+2109.5%,"INR 1,363,324.00",0.00%,3.71
+"Model 2: Gated Multi-Window (Near-OTM 1, 6 Time Gates)",37,100.0%,27.84 pts,"INR 12,796.95","INR 473,487.25",+2367.4%,"INR 1,779,232.00",0.00%,3.68
+"Model 3: Gated Multi-Window (OTM 2 Edition, 6 Time Gates)",37,100.0%,12.60 pts,"INR 5,304.40","INR 196,262.72",+981.3%,"INR 798,689.50",0.00%,3.59
+"Model 4: Continuous Constituent State Machine (09:16-15:15 MIS Boundary, OTM 2)",37,100.0%,12.99 pts,"INR 5,298.88","INR 196,058.72",+980.3%,"INR 823,535.50",0.00%,3.59
+"Model 5: Continuous Constituent Uncapped (09:16-15:28 All Bursts, OTM 2)",38,100.0%,12.86 pts,"INR 5,336.55","INR 202,788.72",+1013.9%,"INR 837,015.50",0.00%,3.63
