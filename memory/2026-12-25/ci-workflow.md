@@ -20,3 +20,10 @@ User ne recommended basic CI workflow add karne ki approval di. Naya sandbox aut
 ## Resume limitation
 
 The repository bootstrap is deterministic and durable, but it cannot autonomously wake a new sandbox or push without the agent's normal access and reviewed delivery workflow. #9/#8 validation status and `NOT_READY_NOT_APPROVED` bot status are unchanged.
+
+## Delivery and CI result
+
+- Substantive commit: `6e3e79bd7153a783c9df7f53755e8912b926e4d7`.
+- GitHub Actions run `51766565662` (`pull_request`) → **success**, check `verify/pass` in 5s.
+- Run: https://github.com/arshitasanchit/Call-put-resume-/actions/runs/51766565662
+- A metadata commit records the exact `last_round_commit`; the following CI run will be checked as well.
