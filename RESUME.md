@@ -143,3 +143,12 @@ VED option analyzer ke liye exact environment variables aur command `backtest/de
 ## 7. Delivery
 
 Naya kaam isi targeted draft PR #1 ke `vibe/rulebook-72a178` branch par update karna. Direct `main`/`master` push NAHI. Har delivery ke baad PR head, body, verifiers aur secret/raw-artifact scans verify karna.
+
+## 8. CI
+
+`.github/workflows/ci.yml` har pull request par `python3 resume.py` chalaata hai, jo saare offline verifiers aur bootstrap checks run karta hai. CI report-only mode use karta hai; ye raw data download, trading, deployment ya automatic push NAHI karta. Local equivalent:
+
+```bash
+python3 resume.py
+git diff --check
+```

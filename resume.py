@@ -192,6 +192,17 @@ def write_packet(report):
         f"- Latest memory log: `{report['latest_memory']}`",
         "- Rules to apply: `AGENTS.md`, `STATE.json`, `STRATEGY_REGISTER.md`, `CHECKPOINT.md`, `RESTORE.md`, `JOURNEY.md`, `memory/README.md`",
         "",
+        "## Indexed memory logs",
+        "",
+    ]
+    for link in report["memory_logs"]:
+        lines.append(f"- `{link}`")
+    lines += [
+        "",
+        "## External input required",
+        "",
+        f"- {report['pending_user'] or 'None'}",
+        "",
         "## Open recovery items",
         "",
     ]
@@ -222,10 +233,16 @@ def update_memory(report):
         f"- Next action: {report['state'].get('next_action', 'inspect open restore items')}",
         f"- Resume packet: `resume/latest.md` and `resume/latest.json`",
         f"- Open restore items: {len(report['open_restore_items'])}",
+        f"- External input required: {report['pending_user'] or 'None'}",
         "- Raw market data was not downloaded by this scan; bot remains NOT_READY_NOT_APPROVED.",
         "",
     ])
-    (ROOT / "memory" / relative).write_text(content, encoding="utf-8")
+    memory_path = ROOT / "memory" / relative
+    if memory_path.exists():
+        existing = memory_path.read_text(encoding="utf-8")
+        entry = content.replace(f"# Auto resume scan — {date}", f"## Auto resume scan — {report['generated_at']}", 1)
+        content = existing.rstrip() + "\n\n" + entry
+    memory_path.write_text(content, encoding="utf-8")
     index_path = ROOT / "memory/README.md"
     index = index_path.read_text(encoding="utf-8")
     link = f"[auto-resume.md]({relative})"

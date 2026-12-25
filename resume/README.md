@@ -19,3 +19,5 @@ The report is fail-closed: missing required files, invalid JSON, missing memory 
 This is a bootstrap/report, not an autonomous agent. It does **not** download raw market data, execute trades, deploy, or push/open a PR. The agent must read `AGENTS.md`, follow the repository rules, and use the normal reviewed git delivery workflow. A new sandbox still needs the session's normal repository/tool access; no script can wake a sandbox or bypass authentication.
 
 Generated `resume/latest.*` files are a snapshot, not a replacement for the source state files. Re-run the bootstrap after milestones or resume-point changes and commit only intended files.
+
+`.github/workflows/ci.yml` runs `python3 resume.py` in report mode on pull requests. It does not run `--apply`, so CI does not rewrite state or memory files. The workflow has no market-data downloads, package installs, trading or deployment steps.

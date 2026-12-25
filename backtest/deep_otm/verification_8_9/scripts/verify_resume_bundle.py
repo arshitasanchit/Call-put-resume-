@@ -24,6 +24,7 @@ def main():
         REPO / "AGENTS.md",
         REPO / "resume.py",
         REPO / "resume/README.md",
+        REPO / ".github/workflows/ci.yml",
         REPO / "STATE.json",
         REPO / "STRATEGY_REGISTER.md",
         REPO / "CHECKPOINT.md",
@@ -43,6 +44,9 @@ def main():
     agents = (REPO / "AGENTS.md").read_text(encoding="utf-8")
     assert "python3 resume.py --apply" in resume_guide
     assert "python3 resume.py --apply" in agents
+    ci_workflow = (REPO / ".github/workflows/ci.yml").read_text(encoding="utf-8")
+    assert "python3 resume.py" in ci_workflow
+    assert "pull_request:" in ci_workflow
     assert state["bot_status"] == "NOT_READY_NOT_APPROVED"
     assert state["multi_instrument_gate"].startswith("minimum_2_preferably_4")
     search_manifest = load_json(ROOT / "data/deep_parallel_search_manifest.json")
