@@ -1,6 +1,6 @@
 # Auto resume packet
 
-Generated (UTC): 2026-12-25T10:03:36.505482+00:00
+Generated (UTC): 2026-12-26T01:12:50.243881+00:00
 
 ## Start
 
@@ -188,10 +188,13 @@ Har cheez jo hum kar rahe hain, yahan log hoti hai taaki naya session chat se na
 | 2026-12-24 | [resume-session-rules-audit.md](2026-12-24/resume-session-rules-audit.md) | Naye session ka repo-se resume aur AGENTS.md rules compliance audit (saare checks PASS) |
 | 2026-12-24 | [pre-continue-rules-memory-audit.md](2026-12-24/pre-continue-rules-memory-audit.md) | Pre-continue AGENTS.md rules, memory durability aur existing-settings audit |
 | 2026-12-24 | [causal-bhairava-real-data-gate.md](2026-12-24/causal-bhairava-real-data-gate.md) | Real-data 37-contract replay, 43-date continuous constituent scan, backup 28-variant coverage and source-ledger reconciliation; #9 remains unverified |
+| 2026-12-25 | [closest-to-100-study.md](2026-12-25/closest-to-100-study.md) | TradeEasyWithMe #1 study list, Excel recomputation, failed verification, EOD 2015–2026 coverage and official NSE crosscheck |
 | 2026-12-25 | [auto-resume.md](2026-12-25/auto-resume.md) | Automatic repo scan, verification, resume packet and memory update |
 | 2026-12-25 | [ci-monitor.md](2026-12-25/ci-monitor.md) | PR #1 CI monitoring result: no Actions workflows, runs or checks configured |
 | 2026-12-25 | [ci-workflow.md](2026-12-25/ci-workflow.md) | User-approved basic GitHub Actions CI workflow and offline bootstrap verification |
 | 2026-12-25 | [portable-auto-resume.md](2026-12-25/portable-auto-resume.md) | Self-contained one-command apply output, clean no-.git portability test and CI archive test |
+| 2026-12-26 | [reference-verification-ranking.md](2026-12-26/reference-verification-ranking.md) | Reference-link verification, independent raw-data replays, original-rule replay expansion and risk-adjusted candidate ranking for resume |
+| 2026-12-26 | [auto-resume.md](2026-12-26/auto-resume.md) | Automatic repo scan, verification, resume packet and memory update |
 
 ## Rule
 
@@ -204,9 +207,9 @@ Har cheez jo hum kar rahe hain, yahan log hoti hai taaki naya session chat se na
 
 ## Current resume-point
 
-- Branch/head: `vibe/rulebook-72a178` / `403301be1ef57450ae462ef2c0663aa218400df2`
-- Next experiment: `causal-bhairava-signal-spec-and-execution-validation`
-- Next action: Naya real-data causal gate complete: main 37/37 exact contracts raw replay match hua, causal range sequences 29/37. Continuous traded+cash scan: 43/43 dates loaded, 15,024 minutes evaluated, claimed entries 0/31 source-invariant passes and 6/37 unevaluable. Backup 28-row variant: exact entry-close coverage 13/28, 15/28 unmatched. Source main/backup common-date strike matches 4/27, peak 0/27, exit 0/27; nine main dates overlap cash/no-trade list. Decision: #9 100% WR / 0% DD / +980.3% ROI remains unverified and rejected as proof; bot NOT_READY_NOT_APPROVED; multi-instrument gate NOT_MET. Next: provide and verify causal post_surge/Omega/signal/exit/ratchet specification, warmup/lookback handling without lookahead, authorized fills/costs and independent replay; restore the 15 unmatched backup contracts if that variant is pursued. #8 still requires authorized ThetaData/P123 actual-symbol coverage. Validate minimum two genuinely different instruments, preferably four, with consistent OOS evidence before bot readiness. Naye sandbox/chat mein pehle RESUME.md padho; /tmp scratch par depend NAHI karna. Raw files external hain; data/causal_gate/ aur verify_causal_gate.py use karo.
+- Branch/head: `vibe/rulebook-72a178` / `af1271cc4a28afd8251cf31c65f25290a3e3a937`
+- Next experiment: `options-lab-expiry-put-multi-instrument-validation`
+- Next action: Resume from memory/2026-12-26/reference-verification-ranking.md, backtest/deep_otm/closest_to_100/reference_verification_summary.json and backtest/deep_otm/closest_to_100/reference_replay_expansion/README.md. Follow-up bounded original-rule replays: wide condor 153 trades, 91.50% net WR, +INR 10442.03 with 150 overlapping strike/exit-reason matches; Rs1 41 trades through 2026-07-21, 39 gross/net wins (95.12%), +INR 4647.50 gross/+INR 321.32 net; last-30-minute 42 trades, 40 gross wins but 1 net win, +INR 1248 gross/-INR 3119.04 net (rejected after costs); corrected max-pain subset 19/19 wins, +INR 15565.88 fixed65 net, 16/19 causal max-pain/strike matches. These are bounded NIFTY research results, not full-period proof or live approval. Next: authorized complete raw chains for Rs1 last 10 dates, last-30-minute remaining dates, max-pain full 60/OI coverage, wide-condor unmatched/later sessions and Heston; then 2-4 genuinely different instruments with actual margin, costs, liquidity and OOS validation. Options-lab remains strongest selling research candidate: 0.75% 76/79 wins (96.2%) +INR 36107.50; 1% 79/79 wins (100%) +INR 25541.41 quoted/+INR 26457.52 roll; naked short puts, not buying proof. Deep-OTM/HLLP buying has no verified 95-100% candidate. Bot NOT_READY_NOT_APPROVED; multi-instrument gate NOT_MET.
 - Bot status: `NOT_READY_NOT_APPROVED`
 - Multi-instrument gate: `minimum_2_preferably_4_consistent_results_required; candidates_1_to_11_not_met`
 
@@ -225,8 +228,8 @@ Har cheez jo hum kar rahe hain, yahan log hoti hai taaki naya session chat se na
 
 ## Memory and rules
 
-- Indexed memory logs: 28
-- Latest memory log: `2026-12-25/auto-resume.md`
+- Indexed memory logs: 31
+- Latest memory log: `2026-12-26/auto-resume.md`
 - Rules to apply: `AGENTS.md`, `STATE.json`, `STRATEGY_REGISTER.md`, `CHECKPOINT.md`, `RESTORE.md`, `JOURNEY.md`, `memory/README.md`
 
 ## Indexed memory logs
@@ -258,11 +261,14 @@ Har cheez jo hum kar rahe hain, yahan log hoti hai taaki naya session chat se na
 - `2026-12-25/auto-resume.md`
 - `2026-12-25/ci-monitor.md`
 - `2026-12-25/ci-workflow.md`
+- `2026-12-25/closest-to-100-study.md`
 - `2026-12-25/portable-auto-resume.md`
+- `2026-12-26/auto-resume.md`
+- `2026-12-26/reference-verification-ranking.md`
 
 ## External input required
 
-- Provide the causal Bhairava post_surge/Omega/signal/exit/ratchet specification, warmup/lookback rules and authorized execution/fill/cost evidence; if pursuing the backup variant, supply authorized coverage for its 15 unmatched contracts. #8 still requires authorized ThetaData/P123 actual-symbol coverage. No payment, signup, deployment or live trading without explicit approval.
+- For the new ranking no immediate user input is required. Existing #8/#9 gates remain: provide the causal Bhairava post_surge/Omega/signal/exit/ratchet specification, warmup/lookback rules and authorized execution/fill/cost evidence if pursuing that variant; #8 still requires authorized ThetaData/P123 actual-symbol coverage. No payment, signup, deployment or live trading without explicit approval.
 
 ## Open recovery items
 
@@ -282,6 +288,8 @@ Har cheez jo hum kar rahe hain, yahan log hoti hai taaki naya session chat se na
 - Bhairava backup 28-row variant and continuous all-session causal replay — OPEN — 13/28 bounded diagnostic imported; full causal validation required
 - YouTube/broker expired-data APIs (Upstox Plus/Dhan) — OPEN — paid/account-gated
 - p123 full ThetaData coverage beyond the included offline cache — OPEN — external data required
+- Reference-candidate full raw coverage for partial high-WR claims — OPEN — bounded replays imported; external data required
+- Options-lab multi-instrument and actual execution validation — OPEN — external data required
 
 ## Delivery
 

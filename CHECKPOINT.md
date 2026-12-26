@@ -272,6 +272,23 @@ Scope: `arshitasanchit/Call-put-resume-`. Bot-1 ki purani detailed history puran
 - Decision: **#9 100% WR / 0% DD / +980.3% ROI unverified aur rejected as proof**. Bot **NOT_READY_NOT_APPROVED**, multi-instrument gate **NOT_MET**.
 - Evidence: `backtest/deep_otm/verification_8_9/data/causal_gate/`, `data/source_audit/`, `harness/data/deep_otm_causal_gate.json`; verifier `verify_causal_gate.py` PASS. Detailed log: `memory/2026-12-24/causal-bhairava-real-data-gate.md`.
 
+## 2026-12-26 — Reference verification and risk-adjusted ranking
+
+- Reference links se rules/results nikaale gaye aur additional authorized raw data se bounded verification ki gayi.
+- Options-lab ke independent rissin replay mein 0.75% OTM **76/79 wins (96.2% WR), +₹36,107.50 quoted** aur 1.00% OTM **79/79 wins (100% WR), +₹25,541.41 quoted / +₹26,457.52 roll** mile. Ye naked short-put selling results hain, option-buying proof ya live approval nahi.
+- Last-30-minute OTM selling ka published after-cost result **−₹2,604** hai; wide condor ka latest Quantsapp result **86% WR** hai. Max-pain/Rs1 candidates partial rahe.
+- Durable resume table: `memory/2026-12-26/reference-verification-ranking.md`; compact summary: `backtest/deep_otm/closest_to_100/reference_verification_summary.json`; central register entry: `STRATEGY_REGISTER.md` #13.
+- Resume point ab is table se shuru hoga. Bot `NOT_READY_NOT_APPROVED`; multi-instrument gate `NOT_MET`. Agle kaam ke liye authorized complete raw chains aur 2–4 instrument validation chahiye.
+
+## 2026-12-26 — Original-rule raw replay expansion
+
+- Wide weekly condor ke original rules ko restored Kaggle NIFTY CSVs par replay kiya: **2021-10-01–2024-09-30, 153 trades, 140 net wins (91.50%), +₹10,442.03 net**. **150 overlapping trades** ke strikes/exit reasons match hue; **5 original-only + 3 replay-only** trades aur chhote price differences remaining hain, isliye full causal verification nahi maana.
+- Rs1 expiry selling ke original rules rissin expiry-day chains par chalaye: reference period mein available **42 dates** mein se **41 trades**, **39 gross/net wins (95.12%)**, **+₹4,647.50 gross / +₹321.32 net**. Previous-close sensitivity **+₹4,628.00 gross / +₹301.88 net**. Last **10 reference-period expiry days** missing hain; source/timestamp sensitivity remaining hai.
+- Last-30-minute OTM selling ka original-rule replay: **42 trades, 40 gross wins (95.24%)**, lekin sirf **1 net win**, **+₹1,248 gross → −₹3,119.04 net**. Ye after-cost rejection ko confirm karta hai; full 52-trade reference period abhi independently replay nahi hua.
+- Max-pain probe mein pehle weekly/monthly OI mix ho raha tha; entry month ke contract filter ke baad **21 selected / 19 evaluable trades**, **19/19 wins**, **+₹15,565.88 fixed-65 net**, **16/19 causal max-pain/strike matches** mile. Full 60-trade claim abhi unverified hai. TradeMarkk entry-strike quotes/OI chains insufficient rahe.
+- Compact derived evidence: `backtest/deep_otm/closest_to_100/reference_replay_expansion/`; ranking: `memory/2026-12-26/reference-verification-ranking.md`; machine summary: `backtest/deep_otm/closest_to_100/reference_verification_summary.json`.
+- Bot **NOT_READY_NOT_APPROVED**; multi-instrument gate **NOT_MET**; deep-OTM/HLLP buying ka verified 95–100% candidate abhi nahi mila. Raw market data `/tmp` mein rahega; koi commit/push is round mein nahi kiya gaya.
+
 ## Resume point
 
-Authoritative exact next step: `STATE.json` → `next_action`. Detailed session logs: `memory/2026-12-24/`.
+Authoritative exact next step: `STATE.json` → `next_action`. Detailed session logs: `memory/2026-12-24/` and `memory/2026-12-26/`.

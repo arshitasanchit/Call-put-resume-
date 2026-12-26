@@ -1,0 +1,228 @@
+{
+  "source": "arshitasanchit/-tradebot-call-put bot2/harness/data/india_eod_options",
+  "restore_type": "targeted sparse checkout; raw files kept outside repository",
+  "files": 144,
+  "rows": 3561332,
+  "distinct_dates": 2946,
+  "coverage_period": "2015-01 through 2026-12",
+  "years": {
+    "2015": {
+      "files": 12,
+      "rows": 73458,
+      "distinct_dates": 247,
+      "date_min": "2015-01-01",
+      "date_max": "2015-12-31",
+      "distinct_expiries": 14,
+      "distinct_contract_date_expiry_strike_cp": 73458,
+      "nonzero_close_rows": 73458,
+      "nonzero_settle_rows": 71450,
+      "nonzero_oi_rows": 34805,
+      "nonzero_contracts_rows": 26663
+    },
+    "2016": {
+      "files": 12,
+      "rows": 160408,
+      "distinct_dates": 244,
+      "date_min": "2016-01-01",
+      "date_max": "2016-12-28",
+      "distinct_expiries": 45,
+      "distinct_contract_date_expiry_strike_cp": 160408,
+      "nonzero_close_rows": 160408,
+      "nonzero_settle_rows": 153367,
+      "nonzero_oi_rows": 36418,
+      "nonzero_contracts_rows": 30558
+    },
+    "2017": {
+      "files": 12,
+      "rows": 223704,
+      "distinct_dates": 248,
+      "date_min": "2017-01-02",
+      "date_max": "2017-12-29",
+      "distinct_expiries": 62,
+      "distinct_contract_date_expiry_strike_cp": 223704,
+      "nonzero_close_rows": 223704,
+      "nonzero_settle_rows": 211101,
+      "nonzero_oi_rows": 46464,
+      "nonzero_contracts_rows": 40014
+    },
+    "2018": {
+      "files": 12,
+      "rows": 241382,
+      "distinct_dates": 246,
+      "date_min": "2018-01-01",
+      "date_max": "2018-12-31",
+      "distinct_expiries": 62,
+      "distinct_contract_date_expiry_strike_cp": 241382,
+      "nonzero_close_rows": 241382,
+      "nonzero_settle_rows": 231352,
+      "nonzero_oi_rows": 55426,
+      "nonzero_contracts_rows": 48757
+    },
+    "2019": {
+      "files": 12,
+      "rows": 272976,
+      "distinct_dates": 242,
+      "date_min": "2019-01-01",
+      "date_max": "2019-12-27",
+      "distinct_expiries": 62,
+      "distinct_contract_date_expiry_strike_cp": 272976,
+      "nonzero_close_rows": 272976,
+      "nonzero_settle_rows": 262485,
+      "nonzero_oi_rows": 67327,
+      "nonzero_contracts_rows": 58603
+    },
+    "2020": {
+      "files": 12,
+      "rows": 500308,
+      "distinct_dates": 250,
+      "date_min": "2020-01-01",
+      "date_max": "2020-12-31",
+      "distinct_expiries": 65,
+      "distinct_contract_date_expiry_strike_cp": 500308,
+      "nonzero_close_rows": 500308,
+      "nonzero_settle_rows": 498971,
+      "nonzero_oi_rows": 98997,
+      "nonzero_contracts_rows": 86542
+    },
+    "2021": {
+      "files": 12,
+      "rows": 544484,
+      "distinct_dates": 247,
+      "date_min": "2021-01-01",
+      "date_max": "2021-12-31",
+      "distinct_expiries": 65,
+      "distinct_contract_date_expiry_strike_cp": 544484,
+      "nonzero_close_rows": 544484,
+      "nonzero_settle_rows": 542199,
+      "nonzero_oi_rows": 150309,
+      "nonzero_contracts_rows": 129041
+    },
+    "2022": {
+      "files": 12,
+      "rows": 412066,
+      "distinct_dates": 246,
+      "date_min": "2022-01-03",
+      "date_max": "2022-12-28",
+      "distinct_expiries": 62,
+      "distinct_contract_date_expiry_strike_cp": 412066,
+      "nonzero_close_rows": 412066,
+      "nonzero_settle_rows": 409717,
+      "nonzero_oi_rows": 207003,
+      "nonzero_contracts_rows": 172528
+    },
+    "2023": {
+      "files": 12,
+      "rows": 305234,
+      "distinct_dates": 245,
+      "date_min": "2023-01-02",
+      "date_max": "2023-12-29",
+      "distinct_expiries": 67,
+      "distinct_contract_date_expiry_strike_cp": 305234,
+      "nonzero_close_rows": 305234,
+      "nonzero_settle_rows": 304639,
+      "nonzero_oi_rows": 178077,
+      "nonzero_contracts_rows": 150571
+    },
+    "2024": {
+      "files": 12,
+      "rows": 346528,
+      "distinct_dates": 246,
+      "date_min": "2024-01-01",
+      "date_max": "2024-12-31",
+      "distinct_expiries": 69,
+      "distinct_contract_date_expiry_strike_cp": 346528,
+      "nonzero_close_rows": 346528,
+      "nonzero_settle_rows": 345701,
+      "nonzero_oi_rows": 220800,
+      "nonzero_contracts_rows": 175543
+    },
+    "2025": {
+      "files": 12,
+      "rows": 230023,
+      "distinct_dates": 248,
+      "date_min": "2025-01-01",
+      "date_max": "2025-12-31",
+      "distinct_expiries": 28,
+      "distinct_contract_date_expiry_strike_cp": 230023,
+      "nonzero_close_rows": 230023,
+      "nonzero_settle_rows": 229749,
+      "nonzero_oi_rows": 140461,
+      "nonzero_contracts_rows": 105958
+    },
+    "2026": {
+      "files": 12,
+      "rows": 250761,
+      "distinct_dates": 237,
+      "date_min": "2026-01-01",
+      "date_max": "2026-12-18",
+      "distinct_expiries": 17,
+      "distinct_contract_date_expiry_strike_cp": 250761,
+      "nonzero_close_rows": 250761,
+      "nonzero_settle_rows": 249913,
+      "nonzero_oi_rows": 149025,
+      "nonzero_contracts_rows": 114047
+    }
+  },
+  "official_nse_crosscheck": [
+    {
+      "date": "20150102",
+      "official_rows": 264,
+      "restored_rows": 264,
+      "common_keys": 264,
+      "old_only": 0,
+      "official_only": 0,
+      "mismatches": 0
+    },
+    {
+      "date": "20170102",
+      "official_rows": 926,
+      "restored_rows": 926,
+      "common_keys": 926,
+      "old_only": 0,
+      "official_only": 0,
+      "mismatches": 0
+    },
+    {
+      "date": "20200102",
+      "official_rows": 1464,
+      "restored_rows": 1464,
+      "common_keys": 1464,
+      "old_only": 0,
+      "official_only": 0,
+      "mismatches": 0
+    },
+    {
+      "date": "20220103",
+      "official_rows": 2312,
+      "restored_rows": 2312,
+      "common_keys": 2312,
+      "old_only": 0,
+      "official_only": 0,
+      "mismatches": 0
+    },
+    {
+      "date": "20250102",
+      "official_rows": 684,
+      "restored_rows": 684,
+      "common_keys": 684,
+      "old_only": 0,
+      "official_only": 0,
+      "mismatches": 0
+    },
+    {
+      "date": "20260102",
+      "official_rows": 830,
+      "restored_rows": 830,
+      "common_keys": 830,
+      "old_only": 0,
+      "official_only": 0,
+      "mismatches": 0
+    }
+  ],
+  "intraday_availability": {
+    "banknifty_full_chain_1m": "2020-2024 packaged Kaggle source; 2023 committed monthly files; Dhan rolling 2021-2026 is ATM\u00b110 only",
+    "banknifty_eod": "2015-2026 available; suitable only for EOD/monthly/expiry-level tests, not causal intraday entries/exits",
+    "pre_2020_full_chain_1m": "not found in inspected public sources"
+  },
+  "strategy_blocker": "TradeEasyWithMe exact causal entry/exit/strike/expiry/lot/cost rules are not public; no genuine backtest should be claimed until supplied"
+}

@@ -1,6 +1,6 @@
 # New-sandbox resume guide
 
-Research date: 2026-12-25
+Research date: 2026-12-26
 Repository: `arshitasanchit/Call-put-resume-`  
 Draft PR: https://github.com/arshitasanchit/Call-put-resume-/pull/1  
 Branch: `vibe/rulebook-72a178`
@@ -46,6 +46,8 @@ Agar repo already cloned hai to `git fetch origin` ke baad usi PR checkout comma
 7. `memory/README.md` aur `memory/2026-12-25/auto-resume.md` — latest detailed work log.
 8. `backtest/deep_otm/verification_8_9/README.md` — #8/#9 evidence aur reproduction details.
 9. `harness/data/` — staged machine-readable evidence.
+
+Current candidate ranking (2026-12-26): `memory/2026-12-26/reference-verification-ranking.md`. Machine-readable summary: `backtest/deep_otm/closest_to_100/reference_verification_summary.json`. Follow-up replay evidence: `backtest/deep_otm/closest_to_100/reference_replay_expansion/README.md`. Read these before continuing; `STATE.json.next_action` points to them.
 
 ## 3. Current verified snapshot
 

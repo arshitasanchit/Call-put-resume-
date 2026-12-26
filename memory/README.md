@@ -30,10 +30,13 @@ Har cheez jo hum kar rahe hain, yahan log hoti hai taaki naya session chat se na
 | 2026-12-24 | [resume-session-rules-audit.md](2026-12-24/resume-session-rules-audit.md) | Naye session ka repo-se resume aur AGENTS.md rules compliance audit (saare checks PASS) |
 | 2026-12-24 | [pre-continue-rules-memory-audit.md](2026-12-24/pre-continue-rules-memory-audit.md) | Pre-continue AGENTS.md rules, memory durability aur existing-settings audit |
 | 2026-12-24 | [causal-bhairava-real-data-gate.md](2026-12-24/causal-bhairava-real-data-gate.md) | Real-data 37-contract replay, 43-date continuous constituent scan, backup 28-variant coverage and source-ledger reconciliation; #9 remains unverified |
+| 2026-12-25 | [closest-to-100-study.md](2026-12-25/closest-to-100-study.md) | TradeEasyWithMe #1 study list, Excel recomputation, failed verification, EOD 2015–2026 coverage and official NSE crosscheck |
 | 2026-12-25 | [auto-resume.md](2026-12-25/auto-resume.md) | Automatic repo scan, verification, resume packet and memory update |
 | 2026-12-25 | [ci-monitor.md](2026-12-25/ci-monitor.md) | PR #1 CI monitoring result: no Actions workflows, runs or checks configured |
 | 2026-12-25 | [ci-workflow.md](2026-12-25/ci-workflow.md) | User-approved basic GitHub Actions CI workflow and offline bootstrap verification |
 | 2026-12-25 | [portable-auto-resume.md](2026-12-25/portable-auto-resume.md) | Self-contained one-command apply output, clean no-.git portability test and CI archive test |
+| 2026-12-26 | [reference-verification-ranking.md](2026-12-26/reference-verification-ranking.md) | Reference-link verification, independent raw-data replays, original-rule replay expansion and risk-adjusted candidate ranking for resume |
+| 2026-12-26 | [auto-resume.md](2026-12-26/auto-resume.md) | Automatic repo scan, verification, resume packet and memory update |
 
 ## Rule
 

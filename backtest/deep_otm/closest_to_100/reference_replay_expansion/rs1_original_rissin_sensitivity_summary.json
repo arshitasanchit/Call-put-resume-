@@ -1,0 +1,150 @@
+{
+  "reference_page": {
+    "period": "2025-10-01 to 2026-09-30",
+    "published_trades": 52,
+    "published_wins": 50,
+    "published_wr_pct": 96.0,
+    "published_gross_pnl": 6299,
+    "published_after_costs": 1563,
+    "published_worst_day": -123,
+    "available_raw_expiry_dates_in_period": 42,
+    "missing_raw_expiry_dates_after_available_end": 10
+  },
+  "variants": {
+    "open": {
+      "entry_px": "open",
+      "periods": {
+        "reference_page_to_available_end": {
+          "trades": 41,
+          "wins_net": 39,
+          "wr_net_pct": 95.1219512195122,
+          "gross_pnl": 4647.5,
+          "net_pnl": 321.32000000000005,
+          "worst_trade": -232.41,
+          "stopped_trades": 2,
+          "loss_dates": [
+            "2026-03-24",
+            "2026-06-23"
+          ]
+        },
+        "calendar_2025": {
+          "trades": 52,
+          "wins_net": 43,
+          "wr_net_pct": 82.6923076923077,
+          "gross_pnl": 5066.1,
+          "net_pnl": -419.78000000000003,
+          "worst_trade": -242.12,
+          "stopped_trades": 9,
+          "loss_dates": [
+            "2025-01-02",
+            "2025-03-27",
+            "2025-04-17",
+            "2025-05-08",
+            "2025-05-15",
+            "2025-06-12",
+            "2025-06-19",
+            "2025-07-24",
+            "2025-09-02"
+          ]
+        },
+        "all_available": {
+          "trades": 80,
+          "wins_net": 69,
+          "wr_net_pct": 86.25,
+          "gross_pnl": 8117.85,
+          "net_pnl": -322.87,
+          "worst_trade": -242.12,
+          "stopped_trades": 11,
+          "loss_dates": [
+            "2025-01-02",
+            "2025-03-27",
+            "2025-04-17",
+            "2025-05-08",
+            "2025-05-15",
+            "2025-06-12",
+            "2025-06-19",
+            "2025-07-24",
+            "2025-09-02",
+            "2026-03-24",
+            "2026-06-23"
+          ]
+        }
+      },
+      "date_level_original_comparison": {
+        "common_dates": 65,
+        "both_strikes_match": 32,
+        "ce_entry_exact": 49,
+        "pe_entry_exact": 48,
+        "net_exact": 39
+      }
+    },
+    "prev_close": {
+      "entry_px": "prev_close",
+      "periods": {
+        "reference_page_to_available_end": {
+          "trades": 41,
+          "wins_net": 39,
+          "wr_net_pct": 95.1219512195122,
+          "gross_pnl": 4628.0,
+          "net_pnl": 301.88,
+          "worst_trade": -232.41,
+          "stopped_trades": 2,
+          "loss_dates": [
+            "2026-03-24",
+            "2026-06-23"
+          ]
+        },
+        "calendar_2025": {
+          "trades": 52,
+          "wins_net": 43,
+          "wr_net_pct": 82.6923076923077,
+          "gross_pnl": 5085.6,
+          "net_pnl": -400.28999999999996,
+          "worst_trade": -242.12,
+          "stopped_trades": 9,
+          "loss_dates": [
+            "2025-01-02",
+            "2025-03-27",
+            "2025-04-17",
+            "2025-05-08",
+            "2025-05-15",
+            "2025-06-12",
+            "2025-06-19",
+            "2025-07-24",
+            "2025-09-02"
+          ]
+        },
+        "all_available": {
+          "trades": 80,
+          "wins_net": 69,
+          "wr_net_pct": 86.25,
+          "gross_pnl": 8121.1,
+          "net_pnl": -319.58000000000004,
+          "worst_trade": -242.12,
+          "stopped_trades": 11,
+          "loss_dates": [
+            "2025-01-02",
+            "2025-03-27",
+            "2025-04-17",
+            "2025-05-08",
+            "2025-05-15",
+            "2025-06-12",
+            "2025-06-19",
+            "2025-07-24",
+            "2025-09-02",
+            "2026-03-24",
+            "2026-06-23"
+          ]
+        }
+      },
+      "date_level_original_comparison": {
+        "common_dates": 65,
+        "both_strikes_match": 32,
+        "ce_entry_exact": 41,
+        "pe_entry_exact": 46,
+        "net_exact": 19
+      }
+    }
+  },
+  "status": "BOUNDED_SOURCE_SENSITIVE_REPLAY_NOT_FULL_VERIFICATION: raw rissin chains through 2026-07-21; last 10 reference-period expiry dates unavailable; TradeMarkk spot used for parity/underlying; timestamp and stop-fill sensitive."
+}

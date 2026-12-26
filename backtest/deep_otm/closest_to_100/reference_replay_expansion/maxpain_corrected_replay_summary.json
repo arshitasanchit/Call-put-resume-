@@ -1,0 +1,73 @@
+{
+  "selected_original_trades": 21,
+  "evaluable_trades": 19,
+  "status_counts": {
+    "missing_quote": 1,
+    "no_oi": 1,
+    "ok": 19
+  },
+  "fixed65": {
+    "trades": 19,
+    "wins": 19,
+    "wr_pct": 100.0,
+    "net_pnl": 15565.88,
+    "worst_trade": 161.43
+  },
+  "official_lot": {
+    "trades": 19,
+    "wins": 19,
+    "wr_pct": 100.0,
+    "net_pnl": 16715.53,
+    "worst_trade": 193.53
+  },
+  "causal_max_pain_and_strike_matches": 16,
+  "causal_subset_fixed65_net": 12966.66,
+  "causal_subset_wins": 16,
+  "max_pain_matches": 16,
+  "strike_matches": 16,
+  "entry_price_exact_matches": 8,
+  "exit_price_exact_matches": 12,
+  "non_matching_or_unevaluable": [
+    {
+      "date": "2024-12-11",
+      "status": "no_oi",
+      "original_max_pain": 24650.0,
+      "computed_max_pain": null,
+      "original_strike": 25900,
+      "computed_strike": null
+    },
+    {
+      "date": "2025-08-13",
+      "status": "missing_quote",
+      "original_max_pain": 24800.0,
+      "computed_max_pain": 24800.0,
+      "original_strike": 26050,
+      "computed_strike": 26050
+    },
+    {
+      "date": "2025-09-15",
+      "status": "ok",
+      "original_max_pain": 25000.0,
+      "computed_max_pain": 24900.0,
+      "original_strike": 26250,
+      "computed_strike": 26150
+    },
+    {
+      "date": "2025-12-15",
+      "status": "ok",
+      "original_max_pain": 26000.0,
+      "computed_max_pain": 26200.0,
+      "original_strike": 27300,
+      "computed_strike": 27550
+    },
+    {
+      "date": "2026-06-15",
+      "status": "ok",
+      "original_max_pain": 24000.0,
+      "computed_max_pain": 23600.0,
+      "original_strike": 25200,
+      "computed_strike": 24800
+    }
+  ],
+  "status": "BOUNDED_CORRECTED_RISSIN_REPLAY_NOT_FULL_VERIFICATION: monthly-expiry OI filter corrected; 19 evaluable of 21 selected; full 60-trade log not replayed; raw source price differences remain."
+}

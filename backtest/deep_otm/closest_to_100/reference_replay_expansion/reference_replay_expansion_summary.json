@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-26",
+  "status": "RESEARCH_ONLY_BOUNDED_REPLAYS",
+  "raw_data_policy": "Raw market data remains in /tmp; only compact derived evidence is repo-durable.",
+  "wide_weekly_condor": {
+    "source": "Original wide-weekly-condor rules replayed through a local adapter over restored Kaggle NIFTY 1-minute option/spot CSVs",
+    "coverage": "2021-10-01 through 2024-09-30; 951 option days and 829 spot days available",
+    "replay": {
+      "trades": 153,
+      "net_wins": 140,
+      "net_wr_pct": 91.5033,
+      "net_pnl_inr": 10442.03,
+      "worst_trade_inr": -19034.65
+    },
+    "original_log_same_period": {
+      "trades": 155,
+      "net_wins": 141,
+      "net_wr_pct": 90.9677,
+      "net_pnl_inr": 3689.02
+    },
+    "overlap": {
+      "common_trades": 150,
+      "strike_and_exit_reason_matches": 150,
+      "entry_price_exact_matches": 135,
+      "exit_price_exact_matches": 149,
+      "net_price_exact_matches": 136,
+      "original_only": 5,
+      "replay_only": 3,
+      "common_replay_net_pnl_inr": 15539.71,
+      "common_original_net_pnl_inr": 15575.48
+    },
+    "status": "BOUNDED_CAUSAL_RULE_REPLAY_NOT_FULL_VERIFICATION: session-calendar/source differences leave eight unmatched trades and small price differences."
+  },
+  "expiry_day_rs1_far_otm_selling": {
+    "published_reference": {
+      "period": "2025-10-01 through 2026-09-30",
+      "trades": 52,
+      "gross_wins": 50,
+      "gross_wr_pct": 96.0,
+      "gross_pnl_inr": 6299,
+      "after_costs_inr": 1563,
+      "note": "Quantsapp narrative; statutory charges excluded"
+    },
+    "independent_rissin_replay_through_2026_07_21": {
+      "available_reference_period_expiry_dates": 42,
+      "missing_reference_period_dates": 10,
+      "open_entry": {
+        "trades": 41,
+        "gross_wins": 39,
+        "gross_wr_pct": 95.122,
+        "net_wins": 39,
+        "net_wr_pct": 95.122,
+        "gross_pnl_inr": 4647.50,
+        "net_pnl_inr": 321.32,
+        "worst_net_trade_inr": -232.41,
+        "stopped_trades": 2
+      },
+      "previous_close_entry_sensitivity": {
+        "trades": 41,
+        "gross_wins": 39,
+        "gross_wr_pct": 95.122,
+        "net_wins": 39,
+        "net_wr_pct": 95.122,
+        "gross_pnl_inr": 4628.00,
+        "net_pnl_inr": 301.88,
+        "worst_net_trade_inr": -232.41,
+        "stopped_trades": 2
+      },
+      "calendar_2025_open_sensitivity": {
+        "trades": 52,
+        "net_wins": 43,
+        "net_wr_pct": 82.6923,
+        "gross_pnl_inr": 5066.10,
+        "net_pnl_inr": -419.78,
+        "note": "Different period from the Quantsapp reference; do not compare as the same sample"
+      }
+    },
+    "status": "BOUNDED_SOURCE_AND_TIMESTAMP_SENSITIVE_REPLAY_NOT_FULL_VERIFICATION: TradeMarkk spot was used for parity/underlying; last 10 reference-period expiry days are unavailable; stop fills and entry-bar convention affect results."
+  },
+  "last_30_minute_otm_selling": {
+    "published_reference": {
+      "period": "2025-10-01 through 2026-09-30",
+      "trades": 52,
+      "gross_wins": 50,
+      "gross_wr_pct": 96.0,
+      "gross_pnl_inr": 2143,
+      "after_costs_inr": -2604,
+      "note": "Quantsapp narrative; after costs only 10% of trades were profitable"
+    },
+    "independent_original_rule_rissin_replay_through_2026_07_21": {
+      "trades": 42,
+      "gross_wins": 40,
+      "gross_wr_pct": 95.238,
+      "net_wins": 1,
+      "net_wr_pct": 2.381,
+      "gross_pnl_inr": 1248.00,
+      "net_pnl_inr": -3119.04,
+      "worst_net_trade_inr": -107.25
+    },
+    "original_log_same_available_period": {
+      "trades": 43,
+      "gross_wins": 42,
+      "gross_wr_pct": 97.6744,
+      "gross_pnl_inr": 1631.50,
+      "net_pnl_inr": -2848.13
+    },
+    "status": "REJECTED_AS_PROFITABLE_AFTER_COSTS; bounded replay confirms the cost problem, but the full 52-trade reference period is not independently replayed."
+  },
+  "max_pain_call_write": {
+    "original_github_log": {
+      "trades": 60,
+      "wr_pct": 98.33,
+      "net_pnl_inr": 35470.70,
+      "status": "source log, not independent full replay"
+    },
+    "corrected_rissin_subset": {
+      "selected_trades": 21,
+      "evaluable_trades": 19,
+      "wins_fixed65": 19,
+      "wr_pct_fixed65": 100.0,
+      "net_pnl_inr_fixed65": 15565.88,
+      "worst_trade_inr_fixed65": 161.43,
+      "net_pnl_inr_official_lot": 16715.53,
+      "causal_max_pain_and_strike_matches": 16,
+      "entry_price_exact_matches": 8,
+      "exit_price_exact_matches": 12,
+      "unevaluable": [
+        "2024-12-11 no monthly OI",
+        "2025-08-13 missing quote"
+      ],
+      "note": "The earlier mixed-expiry OI bug was corrected by filtering to the entry month's contract"
+    },
+    "trademarkk_crosscheck": {
+      "entry_strike_quotes": 0,
+      "exit_quotes": 20,
+      "exit_price_exact_matches": 8,
+      "complete_oi_chains_for_max_pain": 0,
+      "status": "insufficient for independent full causal verification"
+    },
+    "status": "BOUNDED_SUBSET_ONLY; full 60-trade claim remains unverified and the position is a naked call with unlimited loss."
+  },
+  "gates": {
+    "bot_status": "NOT_READY_NOT_APPROVED",
+    "multi_instrument_gate": "NOT_MET",
+    "deep_otm_hllp_buying": "NO_VERIFIED_95_TO_100_PERCENT_CANDIDATE"
+  }
+}

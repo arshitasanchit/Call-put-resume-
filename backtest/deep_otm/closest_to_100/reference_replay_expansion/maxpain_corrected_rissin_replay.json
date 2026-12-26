@@ -1,0 +1,808 @@
+[
+  {
+    "date": "2024-10-16",
+    "expiry": "2024-10-31",
+    "orig_max_pain": 25100.0,
+    "orig_strike": 26400,
+    "orig_entry": 7.75,
+    "orig_exit": 0.1,
+    "orig_net": 440.53,
+    "spot_before_entry": 24999.9,
+    "computed_max_pain": 25100.0,
+    "computed_strike": 26400,
+    "entry_quote": [
+      7.75,
+      "2024-10-16 15:00:00+05:30"
+    ],
+    "exit_quote": [
+      0.1,
+      "2024-10-31 15:15:00+05:30"
+    ],
+    "entry_time": "2024-10-16 15:00:00+05:30",
+    "exit_time": "2024-10-31 15:15:00+05:30",
+    "entry_px": 7.75,
+    "exit_px": 0.1,
+    "fixed65": {
+      "qty": 65,
+      "gross": 497.25,
+      "brokerage": 47.2,
+      "taxes": 0.72,
+      "slippage": 8.8,
+      "net": 440.53
+    },
+    "official": {
+      "qty": 75,
+      "gross": 573.75,
+      "brokerage": 47.2,
+      "taxes": 0.83,
+      "slippage": 10.16,
+      "net": 515.56
+    },
+    "status": "ok"
+  },
+  {
+    "date": "2024-11-13",
+    "expiry": "2024-11-28",
+    "orig_max_pain": 23900.0,
+    "orig_strike": 25100,
+    "orig_entry": 10.3,
+    "orig_exit": 0.1,
+    "orig_net": 606.05,
+    "spot_before_entry": 23558.05,
+    "computed_max_pain": 23900.0,
+    "computed_strike": 25100,
+    "entry_quote": [
+      10.3,
+      "2024-11-13 15:00:00+05:30"
+    ],
+    "exit_quote": [
+      0.1,
+      "2024-11-28 15:15:00+05:30"
+    ],
+    "entry_time": "2024-11-13 15:00:00+05:30",
+    "exit_time": "2024-11-28 15:15:00+05:30",
+    "entry_px": 10.3,
+    "exit_px": 0.1,
+    "fixed65": {
+      "qty": 65,
+      "gross": 663.0,
+      "brokerage": 47.2,
+      "taxes": 0.95,
+      "slippage": 8.8,
+      "net": 606.05
+    },
+    "official": {
+      "qty": 75,
+      "gross": 765.0,
+      "brokerage": 47.2,
+      "taxes": 1.1,
+      "slippage": 10.16,
+      "net": 706.54
+    },
+    "status": "ok"
+  },
+  {
+    "date": "2024-12-11",
+    "expiry": "2024-12-26",
+    "orig_max_pain": 24650.0,
+    "orig_strike": 25900,
+    "orig_entry": 9.05,
+    "orig_exit": 0.1,
+    "orig_net": 524.91,
+    "spot_before_entry": 24636.65,
+    "computed_max_pain": null,
+    "status": "no_oi"
+  },
+  {
+    "date": "2025-01-15",
+    "expiry": "2025-01-30",
+    "orig_max_pain": 23500.0,
+    "orig_strike": 24700,
+    "orig_entry": 8.55,
+    "orig_exit": 0.05,
+    "orig_net": 495.71,
+    "spot_before_entry": 23209.15,
+    "computed_max_pain": 23500.0,
+    "computed_strike": 24700,
+    "entry_quote": [
+      8.55,
+      "2025-01-15 15:00:00+05:30"
+    ],
+    "exit_quote": [
+      0.05,
+      "2025-01-30 15:15:00+05:30"
+    ],
+    "entry_time": "2025-01-15 15:00:00+05:30",
+    "exit_time": "2025-01-30 15:15:00+05:30",
+    "entry_px": 8.55,
+    "exit_px": 0.05,
+    "fixed65": {
+      "qty": 65,
+      "gross": 552.5,
+      "brokerage": 47.2,
+      "taxes": 0.79,
+      "slippage": 8.8,
+      "net": 495.71
+    },
+    "official": {
+      "qty": 75,
+      "gross": 637.5,
+      "brokerage": 47.2,
+      "taxes": 0.91,
+      "slippage": 10.16,
+      "net": 579.23
+    },
+    "status": "ok"
+  },
+  {
+    "date": "2025-02-12",
+    "expiry": "2025-02-27",
+    "orig_max_pain": 23200.0,
+    "orig_strike": 24400,
+    "orig_entry": 8.35,
+    "orig_exit": 0.1,
+    "orig_net": 479.48,
+    "spot_before_entry": 22989.45,
+    "computed_max_pain": 23200.0,
+    "computed_strike": 24400,
+    "entry_quote": [
+      8.6,
+      "2025-02-12 15:00:00+05:30"
+    ],
+    "exit_quote": [
+      0.05,
+      "2025-02-27 15:15:00+05:30"
+    ],
+    "entry_time": "2025-02-12 15:00:00+05:30",
+    "exit_time": "2025-02-27 15:15:00+05:30",
+    "entry_px": 8.6,
+    "exit_px": 0.05,
+    "fixed65": {
+      "qty": 65,
+      "gross": 555.75,
+      "brokerage": 47.2,
+      "taxes": 0.8,
+      "slippage": 8.8,
+      "net": 498.95
+    },
+    "official": {
+      "qty": 75,
+      "gross": 641.25,
+      "brokerage": 47.2,
+      "taxes": 0.92,
+      "slippage": 10.16,
+      "net": 582.97
+    },
+    "status": "ok"
+  },
+  {
+    "date": "2025-03-12",
+    "expiry": "2025-03-27",
+    "orig_max_pain": 22500.0,
+    "orig_strike": 23650,
+    "orig_entry": 6.4,
+    "orig_exit": 0.2,
+    "orig_net": 346.4,
+    "spot_before_entry": 22480.4,
+    "computed_max_pain": 22500.0,
+    "computed_strike": 23650,
+    "entry_quote": [
+      6.3,
+      "2025-03-12 15:00:00+05:30"
+    ],
+    "exit_quote": [
+      0.2,
+      "2025-03-27 15:15:00+05:30"
+    ],
+    "entry_time": "2025-03-12 15:00:00+05:30",
+    "exit_time": "2025-03-27 15:15:00+05:30",
+    "entry_px": 6.3,
+    "exit_px": 0.2,
+    "fixed65": {
+      "qty": 65,
+      "gross": 396.5,
+      "brokerage": 47.2,
+      "taxes": 0.59,
+      "slippage": 8.8,
+      "net": 339.91
+    },
+    "official": {
+      "qty": 75,
+      "gross": 457.5,
+      "brokerage": 47.2,
+      "taxes": 0.68,
+      "slippage": 10.16,
+      "net": 399.46
+    },
+    "status": "ok"
+  },
+  {
+    "date": "2025-04-15",
+    "expiry": "2025-04-30",
+    "orig_max_pain": 23300.0,
+    "orig_strike": 24500,
+    "orig_entry": 19.8,
+    "orig_exit": 0.1,
+    "orig_net": 1222.67,
+    "spot_before_entry": 23312.0,
+    "computed_max_pain": 23300.0,
+    "computed_strike": 24500,
+    "entry_quote": [
+      19.8,
+      "2025-04-15 15:00:00+05:30"
+    ],
+    "exit_quote": [
+      0.15,
+      "2025-04-30 15:15:00+05:30"
+    ],
+    "entry_time": "2025-04-15 15:00:00+05:30",
+    "exit_time": "2025-04-30 15:15:00+05:30",
+    "entry_px": 19.8,
+    "exit_px": 0.15,
+    "fixed65": {
+      "qty": 65,
+      "gross": 1277.25,
+      "brokerage": 47.2,
+      "taxes": 1.83,
+      "slippage": 8.8,
+      "net": 1219.42
+    },
+    "official": {
+      "qty": 75,
+      "gross": 1473.75,
+      "brokerage": 47.2,
+      "taxes": 2.11,
+      "slippage": 10.16,
+      "net": 1414.28
+    },
+    "status": "ok"
+  },
+  {
+    "date": "2025-05-14",
+    "expiry": "2025-05-29",
+    "orig_max_pain": 24600.0,
+    "orig_strike": 25850,
+    "orig_entry": 16.8,
+    "orig_exit": 0.15,
+    "orig_net": 1024.69,
+    "spot_before_entry": 24633.25,
+    "computed_max_pain": 24600.0,
+    "computed_strike": 25850,
+    "entry_quote": [
+      16.5,
+      "2025-05-14 15:00:00+05:30"
+    ],
+    "exit_quote": [
+      0.1,
+      "2025-05-29 15:15:00+05:30"
+    ],
+    "entry_time": "2025-05-14 15:00:00+05:30",
+    "exit_time": "2025-05-29 15:15:00+05:30",
+    "entry_px": 16.5,
+    "exit_px": 0.1,
+    "fixed65": {
+      "qty": 65,
+      "gross": 1066.0,
+      "brokerage": 47.2,
+      "taxes": 1.53,
+      "slippage": 8.8,
+      "net": 1008.47
+    },
+    "official": {
+      "qty": 75,
+      "gross": 1230.0,
+      "brokerage": 47.2,
+      "taxes": 1.76,
+      "slippage": 10.16,
+      "net": 1170.88
+    },
+    "status": "ok"
+  },
+  {
+    "date": "2025-06-11",
+    "expiry": "2025-06-26",
+    "orig_max_pain": 25000.0,
+    "orig_strike": 26250,
+    "orig_entry": 14.05,
+    "orig_exit": 0.05,
+    "orig_net": 852.7,
+    "spot_before_entry": 25144.9,
+    "computed_max_pain": 25000.0,
+    "computed_strike": 26250,
+    "entry_quote": [
+      14.1,
+      "2025-06-11 15:00:00+05:30"
+    ],
+    "exit_quote": [
+      0.05,
+      "2025-06-26 15:15:00+05:30"
+    ],
+    "entry_time": "2025-06-11 15:00:00+05:30",
+    "exit_time": "2025-06-26 15:15:00+05:30",
+    "entry_px": 14.1,
+    "exit_px": 0.05,
+    "fixed65": {
+      "qty": 65,
+      "gross": 913.25,
+      "brokerage": 47.2,
+      "taxes": 1.3,
+      "slippage": 8.8,
+      "net": 855.95
+    },
+    "official": {
+      "qty": 75,
+      "gross": 1053.75,
+      "brokerage": 47.2,
+      "taxes": 1.5,
+      "slippage": 10.16,
+      "net": 994.89
+    },
+    "status": "ok"
+  },
+  {
+    "date": "2025-07-16",
+    "expiry": "2025-07-31",
+    "orig_max_pain": 25300.0,
+    "orig_strike": 26600,
+    "orig_entry": 4.35,
+    "orig_exit": 0.1,
+    "orig_net": 219.85,
+    "spot_before_entry": 25227.5,
+    "computed_max_pain": 25300.0,
+    "computed_strike": 26600,
+    "entry_quote": [
+      4.35,
+      "2025-07-16 15:00:00+05:30"
+    ],
+    "exit_quote": [
+      0.1,
+      "2025-07-31 15:15:00+05:30"
+    ],
+    "entry_time": "2025-07-16 15:00:00+05:30",
+    "exit_time": "2025-07-31 15:15:00+05:30",
+    "entry_px": 4.35,
+    "exit_px": 0.1,
+    "fixed65": {
+      "qty": 65,
+      "gross": 276.25,
+      "brokerage": 47.2,
+      "taxes": 0.4,
+      "slippage": 8.8,
+      "net": 219.85
+    },
+    "official": {
+      "qty": 75,
+      "gross": 318.75,
+      "brokerage": 47.2,
+      "taxes": 0.47,
+      "slippage": 10.16,
+      "net": 260.92
+    },
+    "status": "ok"
+  },
+  {
+    "date": "2025-08-13",
+    "expiry": "2025-08-28",
+    "orig_max_pain": 24800.0,
+    "orig_strike": 26050,
+    "orig_entry": 5.0,
+    "orig_exit": 0.05,
+    "orig_net": 265.29,
+    "spot_before_entry": 24644.2,
+    "computed_max_pain": 24800.0,
+    "computed_strike": 26050,
+    "entry_quote": null,
+    "exit_quote": null,
+    "status": "missing_quote"
+  },
+  {
+    "date": "2025-09-15",
+    "expiry": "2025-09-30",
+    "orig_max_pain": 25000.0,
+    "orig_strike": 26250,
+    "orig_entry": 5.25,
+    "orig_exit": 0.1,
+    "orig_net": 278.26,
+    "spot_before_entry": 25083.75,
+    "computed_max_pain": 24900.0,
+    "computed_strike": 26150,
+    "entry_quote": [
+      6.85,
+      "2025-09-15 15:00:00+05:30"
+    ],
+    "exit_quote": [
+      0.1,
+      "2025-09-30 15:15:00+05:30"
+    ],
+    "entry_time": "2025-09-15 15:00:00+05:30",
+    "exit_time": "2025-09-30 15:15:00+05:30",
+    "entry_px": 6.85,
+    "exit_px": 0.1,
+    "fixed65": {
+      "qty": 65,
+      "gross": 438.75,
+      "brokerage": 47.2,
+      "taxes": 0.64,
+      "slippage": 8.8,
+      "net": 382.11
+    },
+    "official": {
+      "qty": 75,
+      "gross": 506.25,
+      "brokerage": 47.2,
+      "taxes": 0.73,
+      "slippage": 10.16,
+      "net": 448.16
+    },
+    "status": "ok"
+  },
+  {
+    "date": "2025-10-13",
+    "expiry": "2025-10-28",
+    "orig_max_pain": 25100.0,
+    "orig_strike": 26400,
+    "orig_entry": 6.65,
+    "orig_exit": 0.15,
+    "orig_net": 365.88,
+    "spot_before_entry": 25249.2,
+    "computed_max_pain": 25100.0,
+    "computed_strike": 26400,
+    "entry_quote": [
+      6.65,
+      "2025-10-13 15:00:00+05:30"
+    ],
+    "exit_quote": [
+      0.2,
+      "2025-10-28 15:15:00+05:30"
+    ],
+    "entry_time": "2025-10-13 15:00:00+05:30",
+    "exit_time": "2025-10-28 15:15:00+05:30",
+    "entry_px": 6.65,
+    "exit_px": 0.2,
+    "fixed65": {
+      "qty": 65,
+      "gross": 419.25,
+      "brokerage": 47.2,
+      "taxes": 0.62,
+      "slippage": 8.8,
+      "net": 362.63
+    },
+    "official": {
+      "qty": 75,
+      "gross": 483.75,
+      "brokerage": 47.2,
+      "taxes": 0.72,
+      "slippage": 10.16,
+      "net": 425.67
+    },
+    "status": "ok"
+  },
+  {
+    "date": "2025-11-10",
+    "expiry": "2025-11-25",
+    "orig_max_pain": 25800.0,
+    "orig_strike": 27100,
+    "orig_entry": 5.05,
+    "orig_exit": 0.05,
+    "orig_net": 268.53,
+    "spot_before_entry": 25605.9,
+    "computed_max_pain": 25800.0,
+    "computed_strike": 27100,
+    "entry_quote": [
+      5.05,
+      "2025-11-10 15:00:00+05:30"
+    ],
+    "exit_quote": [
+      0.05,
+      "2025-11-25 15:15:00+05:30"
+    ],
+    "entry_time": "2025-11-10 15:00:00+05:30",
+    "exit_time": "2025-11-25 15:15:00+05:30",
+    "entry_px": 5.05,
+    "exit_px": 0.05,
+    "fixed65": {
+      "qty": 65,
+      "gross": 325.0,
+      "brokerage": 47.2,
+      "taxes": 0.47,
+      "slippage": 8.8,
+      "net": 268.53
+    },
+    "official": {
+      "qty": 75,
+      "gross": 375.0,
+      "brokerage": 47.2,
+      "taxes": 0.54,
+      "slippage": 10.16,
+      "net": 317.1
+    },
+    "status": "ok"
+  },
+  {
+    "date": "2025-12-15",
+    "expiry": "2025-12-30",
+    "orig_max_pain": 26000.0,
+    "orig_strike": 27300,
+    "orig_entry": 4.6,
+    "orig_exit": 0.05,
+    "orig_net": 239.32,
+    "spot_before_entry": 26036.5,
+    "computed_max_pain": 26200.0,
+    "computed_strike": 27550,
+    "entry_quote": [
+      3.4,
+      "2025-12-15 15:00:00+05:30"
+    ],
+    "exit_quote": [
+      0.05,
+      "2025-12-30 15:15:00+05:30"
+    ],
+    "entry_time": "2025-12-15 15:00:00+05:30",
+    "exit_time": "2025-12-30 15:15:00+05:30",
+    "entry_px": 3.4,
+    "exit_px": 0.05,
+    "fixed65": {
+      "qty": 65,
+      "gross": 217.75,
+      "brokerage": 47.2,
+      "taxes": 0.32,
+      "slippage": 8.8,
+      "net": 161.43
+    },
+    "official": {
+      "qty": 75,
+      "gross": 251.25,
+      "brokerage": 47.2,
+      "taxes": 0.36,
+      "slippage": 10.16,
+      "net": 193.53
+    },
+    "status": "ok"
+  },
+  {
+    "date": "2026-01-12",
+    "expiry": "2026-01-27",
+    "orig_max_pain": 26000.0,
+    "orig_strike": 27300,
+    "orig_entry": 6.45,
+    "orig_exit": 0.1,
+    "orig_net": 356.15,
+    "spot_before_entry": 25810.45,
+    "computed_max_pain": 26000.0,
+    "computed_strike": 27300,
+    "entry_quote": [
+      6.6,
+      "2026-01-12 15:00:00+05:30"
+    ],
+    "exit_quote": [
+      0.1,
+      "2026-01-27 15:15:00+05:30"
+    ],
+    "entry_time": "2026-01-12 15:00:00+05:30",
+    "exit_time": "2026-01-27 15:15:00+05:30",
+    "entry_px": 6.6,
+    "exit_px": 0.1,
+    "fixed65": {
+      "qty": 65,
+      "gross": 422.5,
+      "brokerage": 47.2,
+      "taxes": 0.61,
+      "slippage": 8.8,
+      "net": 365.89
+    },
+    "official": {
+      "qty": 65,
+      "gross": 422.5,
+      "brokerage": 47.2,
+      "taxes": 0.61,
+      "slippage": 8.8,
+      "net": 365.89
+    },
+    "status": "ok"
+  },
+  {
+    "date": "2026-02-09",
+    "expiry": "2026-02-24",
+    "orig_max_pain": 25800.0,
+    "orig_strike": 27100,
+    "orig_entry": 10.05,
+    "orig_exit": 0.05,
+    "orig_net": 593.07,
+    "spot_before_entry": 25858.05,
+    "computed_max_pain": 25800.0,
+    "computed_strike": 27100,
+    "entry_quote": [
+      10.1,
+      "2026-02-09 15:00:00+05:30"
+    ],
+    "exit_quote": [
+      0.05,
+      "2026-02-24 15:15:00+05:30"
+    ],
+    "entry_time": "2026-02-09 15:00:00+05:30",
+    "exit_time": "2026-02-24 15:15:00+05:30",
+    "entry_px": 10.1,
+    "exit_px": 0.05,
+    "fixed65": {
+      "qty": 65,
+      "gross": 653.25,
+      "brokerage": 47.2,
+      "taxes": 0.93,
+      "slippage": 8.8,
+      "net": 596.32
+    },
+    "official": {
+      "qty": 65,
+      "gross": 653.25,
+      "brokerage": 47.2,
+      "taxes": 0.93,
+      "slippage": 8.8,
+      "net": 596.32
+    },
+    "status": "ok"
+  },
+  {
+    "date": "2026-03-16",
+    "expiry": "2026-03-30",
+    "orig_max_pain": 23500.0,
+    "orig_strike": 24700,
+    "orig_entry": 45.65,
+    "orig_exit": 0.05,
+    "orig_net": 2903.78,
+    "spot_before_entry": 23454.05,
+    "computed_max_pain": 23500.0,
+    "computed_strike": 24700,
+    "entry_quote": [
+      45.65,
+      "2026-03-16 15:00:00+05:30"
+    ],
+    "exit_quote": [
+      0.05,
+      "2026-03-30 15:15:00+05:30"
+    ],
+    "entry_time": "2026-03-16 15:00:00+05:30",
+    "exit_time": "2026-03-30 15:15:00+05:30",
+    "entry_px": 45.65,
+    "exit_px": 0.05,
+    "fixed65": {
+      "qty": 65,
+      "gross": 2964.0,
+      "brokerage": 47.2,
+      "taxes": 4.22,
+      "slippage": 8.8,
+      "net": 2903.78
+    },
+    "official": {
+      "qty": 65,
+      "gross": 2964.0,
+      "brokerage": 47.2,
+      "taxes": 4.22,
+      "slippage": 8.8,
+      "net": 2903.78
+    },
+    "status": "ok"
+  },
+  {
+    "date": "2026-04-13",
+    "expiry": "2026-04-28",
+    "orig_max_pain": 24000.0,
+    "orig_strike": 25200,
+    "orig_entry": 38.81,
+    "orig_exit": 0.0,
+    "orig_net": 2461.74,
+    "spot_before_entry": 23883.7,
+    "computed_max_pain": 24000.0,
+    "computed_strike": 25200,
+    "entry_quote": [
+      21.25,
+      "2026-04-13 15:00:00+05:30"
+    ],
+    "exit_quote": [
+      0.05,
+      "2026-04-28 15:15:00+05:30"
+    ],
+    "entry_time": "2026-04-13 15:00:00+05:30",
+    "exit_time": "2026-04-28 15:15:00+05:30",
+    "entry_px": 21.25,
+    "exit_px": 0.05,
+    "fixed65": {
+      "qty": 65,
+      "gross": 1378.0,
+      "brokerage": 47.2,
+      "taxes": 2.65,
+      "slippage": 8.8,
+      "net": 1319.35
+    },
+    "official": {
+      "qty": 65,
+      "gross": 1378.0,
+      "brokerage": 47.2,
+      "taxes": 2.65,
+      "slippage": 8.8,
+      "net": 1319.35
+    },
+    "status": "ok"
+  },
+  {
+    "date": "2026-05-11",
+    "expiry": "2026-05-26",
+    "orig_max_pain": 24000.0,
+    "orig_strike": 25200,
+    "orig_entry": 30.19,
+    "orig_exit": 0.0,
+    "orig_net": 1902.56,
+    "spot_before_entry": 23875.9,
+    "computed_max_pain": 24000.0,
+    "computed_strike": 25200,
+    "entry_quote": [
+      23.5,
+      "2026-05-11 15:00:00+05:30"
+    ],
+    "exit_quote": [
+      0.05,
+      "2026-05-26 15:15:00+05:30"
+    ],
+    "entry_time": "2026-05-11 15:00:00+05:30",
+    "exit_time": "2026-05-26 15:15:00+05:30",
+    "entry_px": 23.5,
+    "exit_px": 0.05,
+    "fixed65": {
+      "qty": 65,
+      "gross": 1524.25,
+      "brokerage": 47.2,
+      "taxes": 2.93,
+      "slippage": 8.8,
+      "net": 1465.32
+    },
+    "official": {
+      "qty": 65,
+      "gross": 1524.25,
+      "brokerage": 47.2,
+      "taxes": 2.93,
+      "slippage": 8.8,
+      "net": 1465.32
+    },
+    "status": "ok"
+  },
+  {
+    "date": "2026-06-15",
+    "expiry": "2026-06-30",
+    "orig_max_pain": 24000.0,
+    "orig_strike": 25200,
+    "orig_entry": 9.55,
+    "orig_exit": 0.0,
+    "orig_net": 563.64,
+    "spot_before_entry": 23894.6,
+    "computed_max_pain": 23600.0,
+    "computed_strike": 24800,
+    "entry_quote": [
+      32.6,
+      "2026-06-15 15:00:00+05:30"
+    ],
+    "exit_quote": [
+      0.05,
+      "2026-06-30 15:15:00+05:30"
+    ],
+    "entry_time": "2026-06-15 15:00:00+05:30",
+    "exit_time": "2026-06-30 15:15:00+05:30",
+    "entry_px": 32.6,
+    "exit_px": 0.05,
+    "fixed65": {
+      "qty": 65,
+      "gross": 2115.75,
+      "brokerage": 47.2,
+      "taxes": 4.07,
+      "slippage": 8.8,
+      "net": 2055.68
+    },
+    "official": {
+      "qty": 65,
+      "gross": 2115.75,
+      "brokerage": 47.2,
+      "taxes": 4.07,
+      "slippage": 8.8,
+      "net": 2055.68
+    },
+    "status": "ok"
+  }
+]

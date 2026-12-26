@@ -1,6 +1,6 @@
 # STRATEGY REGISTER — TESTS, COVERAGE AUR RESULTS
 
-**Last updated:** 2026-12-24  
+**Last updated:** 2026-12-25
 **Purpose:** ek durable, ek jagah register jahan har strategy ke liye kya test hua, kaun sa data use hua, kya result aaya, kya limitation hai aur agla step kya hai — sab record rahe.
 
 ## Ongoing update rule
@@ -25,6 +25,7 @@
 | 9 | bhairava-1dte-monday-555 | Claim/audit + raw 37-contract replay + 43-date continuous constituent scan + backup 28-variant reconciliation | Main 37/37 contracts; 43/43 traded+cash dates loaded, 15,024 minutes evaluated; claimed entries 0/31 invariant passes and 6/37 unevaluable; backup only 13/28 covered | 100% WR claim rejected as proof; main causal range sequences 29/37; backup 15/28 unmatched; source ledgers conflict | ₹20,000 ROI claim unverified; official NSE lot 65 and high/low verified for all 8 target dates; multi-instrument gate NOT MET |
 | 10 | filtered-opening-range-option-buy | Original trade-log recomputation + two bounded unchanged-source genuine-data chunks | Original NIFTY log 2021-10-01 through 2026-09-30; initial Q4 chunk and HF multi-expiry Q4 diagnostic (61 in-window sessions) | Original: 41.5829% WR; −₹205,661.73. Initial fixed_shift1: 25 trades, +₹13,706.30 (12/41 exact). HF chain-completed fixed_shift1: 42 trades, +₹3,788.71 (16/41 price/time; coverage/IV/futures-limited) | Not deep OTM; neither chunk is full-period validation |
 | 11 | swing-high-break-call | Original trade-log recomputation + two bounded unchanged-source genuine-data chunks | Original NIFTY log 2021-10-05 through 2026-09-29; initial Q4 chunk and HF multi-expiry Q4 diagnostic (61 in-window sessions) | Original: 40.6417% WR; −₹6,003.07. Initial fixed_shift1: 15 trades, −₹7,588.63 (15/18 exact). HF fixed_shift1: 18 trades, −₹8,333.14 (**18/18 exact**) | Not deep OTM; bounded negative result, no multi-instrument pass |
+| 12 | tradeeasy-banknifty-100-claim | Public claim/issue audit + independent XLSX monthly-aggregate recomputation | BankNifty monthly aggregates 2017–2020 (48 months); no raw trade-level data | 47/48 profitable months = 97.92% monthly aggregate; Oct 2017 −₹2,055.75; 100% claim failed verification | No public rules, raw trades, costs, margin or multi-instrument evidence; research-only, not approved |
 
 Detailed evidence links are below. These are historical research results, not live-trading proof or guaranteed returns.
 
@@ -182,6 +183,18 @@ Detailed evidence links are below. These are historical research results, not li
 - **Status:** rejected for not being deep OTM and negative expectancy. The bounded chunk confirms negative results but is not full-period or multi-instrument validation.
 - **Evidence:** `backtest/deep_otm/source/swing_break_call.csv`, exact source files, `backtest/deep_otm/genuine_nifty_candidates/`, `backtest/deep_otm/hf_multi_expiry_q4/`, and `harness/data/deep_otm_hf_multi_expiry_q4.json`.
 
+### #12 tradeeasy-banknifty-100-claim
+
+- **Source:** [TradeEasyWithMe repository](https://github.com/TradeEasyWithMe/Best-Banknifty-Option-Strategy-100-Successful-Strategy-With-backtested-results) and [open issue #1](https://github.com/TradeEasyWithMe/Best-Banknifty-Option-Strategy-100-Successful-Strategy-With-backtested-results/issues/1).
+- **Test performed:** public repository/issue inspection and independent recomputation of the XLSX monthly aggregates. No independent option-chain backtest was possible because public causal rules and raw trade-level data are absent.
+- **Coverage:** BankNifty monthly aggregates for 2017–2020, 48 monthly observations. The repository contains only README and XLSX; its forks contain the same two files.
+- **Result:** 47 positive months and 1 negative month; **47/48 = 97.9167% ≈ 97.92% monthly aggregate**. October 2017 is **−₹2,055.75**. The “100% Successful” and “Every Month is a Profitable Month” claims are contradicted by the supplied sheet.
+- **Issue evidence:** issue #1 is titled **“strategy not found”** and asks **“What is the strategy used to buy or sell”**; no public strategy rules or trade log were provided.
+- **Capital:** not evaluated. Exact rules, lot/margin/cost inputs, raw trades, OOS results and multi-instrument evidence are missing.
+- **Status:** research-only failed claim; not shortlisted for live trading. Multi-instrument gate **NOT_MET**; bot **NOT_READY_NOT_APPROVED**.
+- **Data availability (2026-12-25):** targeted EOD restore covers **2015-01 through 2026-12** (144 files, 3,561,332 rows, 2,946 dates); six official NSE sample dates matched exactly with zero mismatches. Full 1-minute BankNifty options are available only for **2020–2024** packaged coverage plus limited rolling later data; pre-2020 full-chain intraday coverage was not found.
+- **Evidence:** `backtest/deep_otm/closest_to_100/README.md` and `backtest/deep_otm/closest_to_100/data_coverage.json`. Raw XLSX and market data are not committed.
+
 ### Screened/rejected sources without verified deep-OTM buying evidence
 
 | Source | Status | Reason |
@@ -198,6 +211,17 @@ Detailed evidence links are below. These are historical research results, not li
 | [M0-AR/price-action-zero-to-hero-live-benchmark-2026](https://github.com/M0-AR/price-action-zero-to-hero-live-benchmark-2026) | equities, not options | Price-action equity benchmark. |
 
 ---
+
+### #13 reference-verification-ranking
+
+- **Date:** 2026-12-26.
+- **Test type:** reference-link audit plus independent raw-data replays, original-rule adapters and cross-source quote checks for the high-WR candidate table.
+- **Coverage:** options-lab 170 committed expiry sessions plus 79 rissin-covered sessions; corrected max-pain subset (19 evaluable of 21 selected); Rs1 and last-30-minute original-rule replays through 2026-07-21; wide condor restored raw replay for 2021-10-01 through 2024-09-30; Heston bounded subset. Raw market data remains outside the repository.
+- **Result:** risk-adjusted research ranking is recorded in `memory/2026-12-26/reference-verification-ranking.md` and `backtest/deep_otm/closest_to_100/reference_verification_summary.json`. Options-lab 0.75% OTM: **76/79 wins (96.2% WR), +₹36,107.50 quoted** in the independent rissin replay; 1.00% OTM: **79/79 wins (100% WR), +₹25,541.41 quoted / +₹26,457.52 roll**. Follow-up: wide condor **153 trades, 91.50% net WR, +₹10,442.03** with 150 overlapping strike/exit-reason matches; Rs1 **41 trades, 39 gross/net wins (95.12%), +₹4,647.50 gross / +₹321.32 net**; last-30-minute **42 trades, 40 gross wins but 1 net win, +₹1,248 gross / −₹3,119.04 net**; corrected max-pain subset **19/19 wins, +₹15,565.88 fixed-65 net**, with full 60-trade verification still incomplete.
+- **Capital:** no live-capital approval. Options-lab and max-pain/Rs1/last-30-minute candidates are option-selling structures with unbounded or full-margin risk, not deep-OTM buying proof. Actual margin, integer-lot capital and tail reserve remain required; ₹2,000–₹10,000 is insufficient for the standard one-lot selling positions discussed.
+- **Limitations:** NIFTY-only research; partial coverage for several candidates; no minimum-two-instrument consistency test. Rs1 remains source/timestamp-sensitive and its last 10 reference-period expiry days are missing. Last-30-minute OTM selling is rejected after costs. Wide condor has eight unmatched trades and small price differences. Max-pain full 60-trade replay and TradeMarkk OI/entry coverage remain incomplete.
+- **Status:** research-only. Bot **NOT_READY_NOT_APPROVED**; multi-instrument gate **NOT_MET**; no verified 95–100% deep-OTM/HLLP option-buying candidate.
+- **Evidence:** `memory/2026-12-26/reference-verification-ranking.md`, `backtest/deep_otm/closest_to_100/reference_verification_summary.json`, `backtest/deep_otm/closest_to_100/reference_replay_expansion/`.
 
 ## Capital register — ₹20,000 question
 

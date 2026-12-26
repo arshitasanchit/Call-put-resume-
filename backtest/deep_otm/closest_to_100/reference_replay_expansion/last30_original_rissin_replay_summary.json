@@ -1,0 +1,39 @@
+{
+  "date_range": [
+    "2025-01-01",
+    "2026-07-31"
+  ],
+  "available_expiry_files": 82,
+  "replay_trades": 82,
+  "replay_wins_net": 2,
+  "replay_wr_net_pct": 2.4390243902439024,
+  "replay_gross_pnl": 2730.0,
+  "replay_net_pnl": -5744.18,
+  "replay_worst_trade": -107.25,
+  "original_trades_same_period": 84,
+  "original_wr_net_pct": 3.571428571428571,
+  "original_net_pnl": -5541.479999999999,
+  "merge_counts": {
+    "both": 81,
+    "left_only": 3,
+    "right_only": 1
+  },
+  "common_trades": 81,
+  "entry_px_exact_matches": 30,
+  "entry_px_mean_abs_diff": 0.04012345679012346,
+  "exit_px_exact_matches": 76,
+  "exit_px_mean_abs_diff": 0.016666666666666666,
+  "gross_pnl_exact_matches": 29,
+  "gross_pnl_mean_abs_diff": 3.611111111111111,
+  "slippage_exact_matches": 81,
+  "slippage_mean_abs_diff": 0.0,
+  "brokerage_exact_matches": 81,
+  "brokerage_mean_abs_diff": 0.0,
+  "taxes_exact_matches": 80,
+  "taxes_mean_abs_diff": 0.0032098765432098768,
+  "net_pnl_exact_matches": 29,
+  "net_pnl_mean_abs_diff": 3.6086419753086414,
+  "qty_exact_matches": 81,
+  "qty_mean_abs_diff": 0.0,
+  "status": "BOUNDED_ORIGINAL_RULE_RISSIN_REPLAY; source and coverage limitations remain"
+}

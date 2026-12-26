@@ -1,0 +1,135 @@
+{
+  "date_range": [
+    "2021-10-01",
+    "2024-09-30"
+  ],
+  "replay": {
+    "trades": 153,
+    "wins_net": 140,
+    "wr_net_pct": 91.50326797385621,
+    "net_pnl": 10442.029999999999,
+    "worst_trade": -19034.65
+  },
+  "original_same_period": {
+    "trades": 155,
+    "wins_net": 141,
+    "wr_net_pct": 90.96774193548387,
+    "net_pnl": 3689.0200000000004,
+    "worst_trade": -19034.65
+  },
+  "merge_counts": {
+    "both": 150,
+    "left_only": 5,
+    "right_only": 3
+  },
+  "common_trades": 150,
+  "common_exit_reason_exact": 150,
+  "common_entry_time_exact": 150,
+  "common_exit_time_exact": 7,
+  "entry_px_exact_matches": 135,
+  "entry_px_mean_abs_diff": 0.006666666666666672,
+  "exit_px_exact_matches": 149,
+  "exit_px_mean_abs_diff": 0.0003333333333333381,
+  "gross_pnl_exact_matches": 136,
+  "gross_pnl_mean_abs_diff": 0.4116666666666667,
+  "slippage_exact_matches": 150,
+  "slippage_mean_abs_diff": 0.0,
+  "brokerage_exact_matches": 150,
+  "brokerage_mean_abs_diff": 0.0,
+  "taxes_exact_matches": 150,
+  "taxes_mean_abs_diff": 0.0004000000000000033,
+  "net_pnl_exact_matches": 136,
+  "net_pnl_mean_abs_diff": 0.4120666666666663,
+  "qty_exact_matches": 150,
+  "qty_mean_abs_diff": 0.0,
+  "common_replay": {
+    "wins_net": 140,
+    "wr_net_pct": 93.33333333333333,
+    "net_pnl": 15539.710000000003,
+    "worst_trade": -19034.65
+  },
+  "common_original": {
+    "wins_net": 140,
+    "wr_net_pct": 93.33333333333333,
+    "net_pnl": 15575.48,
+    "worst_trade": -19034.65
+  },
+  "original_only": [
+    {
+      "date": "2022-01-14",
+      "expiry": "2022-01-20",
+      "short_put": "17850",
+      "short_call": "18700",
+      "wing": "350",
+      "entry_px_original": "22.5",
+      "net_pnl_original": "-4758.75"
+    },
+    {
+      "date": "2023-06-22",
+      "expiry": "2023-06-27",
+      "short_put": "18500",
+      "short_call": "19150",
+      "wing": "400",
+      "entry_px_original": "14.6",
+      "net_pnl_original": "643.93"
+    },
+    {
+      "date": "2023-11-10",
+      "expiry": "2023-11-16",
+      "short_put": "19150",
+      "short_call": "19750",
+      "wing": "400",
+      "entry_px_original": "14.0",
+      "net_pnl_original": "-295.36"
+    },
+    {
+      "date": "2024-01-19",
+      "expiry": "2024-01-25",
+      "short_put": "21200",
+      "short_call": "22150",
+      "wing": "450",
+      "entry_px_original": "33.95",
+      "net_pnl_original": "-4726.4"
+    },
+    {
+      "date": "2024-05-17",
+      "expiry": "2024-05-23",
+      "short_put": "22050",
+      "short_call": "22900",
+      "wing": "450",
+      "entry_px_original": "28.55",
+      "net_pnl_original": "-2749.88"
+    }
+  ],
+  "replay_only": [
+    {
+      "date": "2022-01-17",
+      "expiry": "2022-01-20",
+      "short_put": "17850",
+      "short_call": "18800",
+      "wing": "350",
+      "entry_px_replay": "5.7",
+      "net_pnl_replay": "-964.59"
+    },
+    {
+      "date": "2024-01-20",
+      "expiry": "2024-01-25",
+      "short_put": "21150",
+      "short_call": "22100",
+      "wing": "450",
+      "entry_px_replay": "24.9",
+      "net_pnl_replay": "-4041.51"
+    },
+    {
+      "date": "2024-05-18",
+      "expiry": "2024-05-23",
+      "short_put": "22050",
+      "short_call": "22950",
+      "wing": "450",
+      "entry_px_replay": "19.35",
+      "net_pnl_replay": "-91.58"
+    }
+  ],
+  "common_trades_with_entry_or_net_difference": 15,
+  "status": "BOUNDED_RAW_REPLAY_NOT_FULL_VERIFICATION: 150 overlapping trades match strikes and exit reasons; 5 original-only and 3 replay-only sessions remain, plus small price differences."
+}

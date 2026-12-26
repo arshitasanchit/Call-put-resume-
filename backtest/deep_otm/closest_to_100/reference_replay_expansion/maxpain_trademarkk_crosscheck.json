@@ -1,0 +1,371 @@
+[
+  {
+    "date": "2024-10-16",
+    "expiry": "2024-10-31",
+    "original_strike": 26400,
+    "original_max_pain": 25100.0,
+    "original_entry": 7.75,
+    "original_exit": 0.1,
+    "entry_quote": null,
+    "exit_quote": [
+      0.1,
+      "2024-10-31 15:15:00+05:30"
+    ],
+    "spot": 24999.9,
+    "computed_max_pain": null,
+    "oi_method": "no entry rows",
+    "computed_strike": null,
+    "status": "ok"
+  },
+  {
+    "date": "2024-11-13",
+    "expiry": "2024-11-28",
+    "original_strike": 25100,
+    "original_max_pain": 23900.0,
+    "original_entry": 10.3,
+    "original_exit": 0.1,
+    "entry_quote": null,
+    "exit_quote": [
+      0.1,
+      "2024-11-28 15:15:00+05:30"
+    ],
+    "spot": 23558.05,
+    "computed_max_pain": null,
+    "oi_method": "fewer than 3 strikes",
+    "computed_strike": null,
+    "status": "ok"
+  },
+  {
+    "date": "2024-12-11",
+    "expiry": "2024-12-26",
+    "original_strike": 25900,
+    "original_max_pain": 24650.0,
+    "original_entry": 9.05,
+    "original_exit": 0.1,
+    "entry_quote": null,
+    "exit_quote": [
+      0.1,
+      "2024-12-26 15:15:00+05:30"
+    ],
+    "spot": 24636.65,
+    "computed_max_pain": null,
+    "oi_method": "fewer than 3 strikes",
+    "computed_strike": null,
+    "status": "ok"
+  },
+  {
+    "date": "2025-01-15",
+    "expiry": "2025-01-30",
+    "original_strike": 24700,
+    "original_max_pain": 23500.0,
+    "original_entry": 8.55,
+    "original_exit": 0.05,
+    "entry_quote": null,
+    "exit_quote": [
+      0.05,
+      "2025-01-30 15:15:00+05:30"
+    ],
+    "spot": 23209.15,
+    "computed_max_pain": null,
+    "oi_method": "no entry rows",
+    "computed_strike": null,
+    "status": "ok"
+  },
+  {
+    "date": "2025-02-12",
+    "expiry": "2025-02-27",
+    "original_strike": 24400,
+    "original_max_pain": 23200.0,
+    "original_entry": 8.35,
+    "original_exit": 0.1,
+    "entry_quote": null,
+    "exit_quote": [
+      0.05,
+      "2025-02-27 15:15:00+05:30"
+    ],
+    "spot": 22989.45,
+    "computed_max_pain": null,
+    "oi_method": "fewer than 3 strikes",
+    "computed_strike": null,
+    "status": "ok"
+  },
+  {
+    "date": "2025-03-12",
+    "expiry": "2025-03-27",
+    "original_strike": 23650,
+    "original_max_pain": 22500.0,
+    "original_entry": 6.4,
+    "original_exit": 0.2,
+    "entry_quote": null,
+    "exit_quote": [
+      0.2,
+      "2025-03-27 15:15:00+05:30"
+    ],
+    "spot": 22480.4,
+    "computed_max_pain": null,
+    "oi_method": "fewer than 3 strikes",
+    "computed_strike": null,
+    "status": "ok"
+  },
+  {
+    "date": "2025-04-15",
+    "expiry": "2025-04-30",
+    "original_strike": 24500,
+    "original_max_pain": 23300.0,
+    "original_entry": 19.8,
+    "original_exit": 0.1,
+    "entry_quote": null,
+    "exit_quote": [
+      0.1,
+      "2025-04-30 15:15:00+05:30"
+    ],
+    "spot": 23312.0,
+    "computed_max_pain": null,
+    "oi_method": "fewer than 3 strikes",
+    "computed_strike": null,
+    "status": "ok"
+  },
+  {
+    "date": "2025-05-14",
+    "expiry": "2025-05-29",
+    "original_strike": 25850,
+    "original_max_pain": 24600.0,
+    "original_entry": 16.8,
+    "original_exit": 0.15,
+    "entry_quote": null,
+    "exit_quote": [
+      0.1,
+      "2025-05-29 15:15:00+05:30"
+    ],
+    "spot": 24633.25,
+    "computed_max_pain": null,
+    "oi_method": "fewer than 3 strikes",
+    "computed_strike": null,
+    "status": "ok"
+  },
+  {
+    "date": "2025-06-11",
+    "expiry": "2025-06-26",
+    "original_strike": 26250,
+    "original_max_pain": 25000.0,
+    "original_entry": 14.05,
+    "original_exit": 0.05,
+    "entry_quote": null,
+    "exit_quote": [
+      0.05,
+      "2025-06-26 15:15:00+05:30"
+    ],
+    "spot": 25144.9,
+    "computed_max_pain": null,
+    "oi_method": "fewer than 3 strikes",
+    "computed_strike": null,
+    "status": "ok"
+  },
+  {
+    "date": "2025-07-16",
+    "expiry": "2025-07-31",
+    "original_strike": 26600,
+    "original_max_pain": 25300.0,
+    "original_entry": 4.35,
+    "original_exit": 0.1,
+    "entry_quote": null,
+    "exit_quote": [
+      0.05,
+      "2025-07-31 15:15:00+05:30"
+    ],
+    "spot": 25227.5,
+    "computed_max_pain": null,
+    "oi_method": "no entry rows",
+    "computed_strike": null,
+    "status": "ok"
+  },
+  {
+    "date": "2025-08-13",
+    "expiry": "2025-08-28",
+    "original_strike": 26050,
+    "original_max_pain": 24800.0,
+    "original_entry": 5.0,
+    "original_exit": 0.05,
+    "entry_quote": null,
+    "exit_quote": [
+      0.1,
+      "2025-08-28 15:15:00+05:30"
+    ],
+    "spot": 24644.2,
+    "computed_max_pain": null,
+    "oi_method": "no entry rows",
+    "computed_strike": null,
+    "status": "ok"
+  },
+  {
+    "date": "2025-09-15",
+    "expiry": "2025-09-30",
+    "original_strike": 26250,
+    "original_max_pain": 25000.0,
+    "original_entry": 5.25,
+    "original_exit": 0.1,
+    "entry_quote": null,
+    "exit_quote": [
+      0.05,
+      "2025-09-30 15:15:00+05:30"
+    ],
+    "spot": 25083.75,
+    "computed_max_pain": null,
+    "oi_method": "fewer than 3 strikes",
+    "computed_strike": null,
+    "status": "ok"
+  },
+  {
+    "date": "2025-10-13",
+    "expiry": "2025-10-28",
+    "original_strike": 26400,
+    "original_max_pain": 25100.0,
+    "original_entry": 6.65,
+    "original_exit": 0.15,
+    "entry_quote": null,
+    "exit_quote": [
+      0.2,
+      "2025-10-28 15:15:00+05:30"
+    ],
+    "spot": 25249.2,
+    "computed_max_pain": null,
+    "oi_method": "no entry rows",
+    "computed_strike": null,
+    "status": "ok"
+  },
+  {
+    "date": "2025-11-10",
+    "expiry": "2025-11-25",
+    "original_strike": 27100,
+    "original_max_pain": 25800.0,
+    "original_entry": 5.05,
+    "original_exit": 0.05,
+    "entry_quote": null,
+    "exit_quote": [
+      0.1,
+      "2025-11-25 15:15:00+05:30"
+    ],
+    "spot": 25605.9,
+    "computed_max_pain": null,
+    "oi_method": "no entry rows",
+    "computed_strike": null,
+    "status": "ok"
+  },
+  {
+    "date": "2025-12-15",
+    "expiry": "2025-12-30",
+    "original_strike": 27300,
+    "original_max_pain": 26000.0,
+    "original_entry": 4.6,
+    "original_exit": 0.05,
+    "entry_quote": null,
+    "exit_quote": [
+      0.1,
+      "2025-12-30 15:15:00+05:30"
+    ],
+    "spot": 26036.5,
+    "computed_max_pain": null,
+    "oi_method": "fewer than 3 strikes",
+    "computed_strike": null,
+    "status": "ok"
+  },
+  {
+    "date": "2026-01-12",
+    "expiry": "2026-01-27",
+    "original_strike": 27300,
+    "original_max_pain": 26000.0,
+    "original_entry": 6.45,
+    "original_exit": 0.1,
+    "entry_quote": null,
+    "exit_quote": [
+      0.15,
+      "2026-01-27 15:15:00+05:30"
+    ],
+    "spot": 25810.45,
+    "computed_max_pain": null,
+    "oi_method": "no entry rows",
+    "computed_strike": null,
+    "status": "ok"
+  },
+  {
+    "date": "2026-02-09",
+    "expiry": "2026-02-24",
+    "original_strike": 27100,
+    "original_max_pain": 25800.0,
+    "original_entry": 10.05,
+    "original_exit": 0.05,
+    "entry_quote": null,
+    "exit_quote": [
+      0.05,
+      "2026-02-24 15:15:00+05:30"
+    ],
+    "spot": 25858.05,
+    "computed_max_pain": null,
+    "oi_method": "no entry rows",
+    "computed_strike": null,
+    "status": "ok"
+  },
+  {
+    "date": "2026-03-16",
+    "expiry": "2026-03-30",
+    "original_strike": 24700,
+    "original_max_pain": 23500.0,
+    "original_entry": 45.65,
+    "original_exit": 0.05,
+    "entry_quote": null,
+    "exit_quote": [
+      0.1,
+      "2026-03-30 15:15:00+05:30"
+    ],
+    "spot": 23454.05,
+    "computed_max_pain": null,
+    "oi_method": "fewer than 3 strikes",
+    "computed_strike": null,
+    "status": "ok"
+  },
+  {
+    "date": "2026-04-13",
+    "expiry": "2026-04-28",
+    "original_strike": 25200,
+    "original_max_pain": 24000.0,
+    "original_entry": 38.81,
+    "original_exit": 0.0,
+    "entry_quote": null,
+    "exit_quote": [
+      0.05,
+      "2026-04-28 15:15:00+05:30"
+    ],
+    "spot": 23883.7,
+    "computed_max_pain": null,
+    "oi_method": "fewer than 3 strikes",
+    "computed_strike": null,
+    "status": "ok"
+  },
+  {
+    "date": "2026-05-11",
+    "expiry": "2026-05-26",
+    "original_strike": 25200,
+    "original_max_pain": 24000.0,
+    "original_entry": 30.19,
+    "original_exit": 0.0,
+    "entry_quote": null,
+    "exit_quote": [
+      0.05,
+      "2026-05-26 15:15:00+05:30"
+    ],
+    "spot": 23875.9,
+    "computed_max_pain": null,
+    "oi_method": "fewer than 3 strikes",
+    "computed_strike": null,
+    "status": "ok"
+  },
+  {
+    "date": "2026-06-15",
+    "expiry": "2026-06-30",
+    "original_strike": 25200,
+    "original_max_pain": 24000.0,
+    "original_entry": 9.55,
+    "original_exit": 0.0,
+    "status": "no_trademarkk_file"
+  }
+]
