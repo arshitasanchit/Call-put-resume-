@@ -1,0 +1,63 @@
+{
+  "source_repo": "addyfu/zerodha-data",
+  "raw_files_committed": false,
+  "provenance": "Third-party Zerodha-collected 1-minute OHLCV+OI bars; not official NSE fill evidence",
+  "files": [
+    {
+      "date": "2026-09-28",
+      "tag": "options-2026-09",
+      "file": "options_2026-09-28.parquet",
+      "url": "https://github.com/addyfu/zerodha-data/releases/download/options-2026-09/options_2026-09-28.parquet",
+      "bytes": 1779951,
+      "sha256": "329b08617b659b7e709046e017e1ec83b57f5cc81fdaa02d6136b339e39b7678"
+    },
+    {
+      "date": "2026-10-05",
+      "tag": "options-2026-10",
+      "file": "options_2026-10-05.parquet",
+      "url": "https://github.com/addyfu/zerodha-data/releases/download/options-2026-10/options_2026-10-05.parquet",
+      "bytes": 1796077,
+      "sha256": "86f10ead694f212005fbae4e9062be3142ddccadd44512ab6b14fba54b06d179"
+    },
+    {
+      "date": "2026-10-12",
+      "tag": "options-2026-10",
+      "file": "options_2026-10-12.parquet",
+      "url": "https://github.com/addyfu/zerodha-data/releases/download/options-2026-10/options_2026-10-12.parquet",
+      "bytes": 1603010,
+      "sha256": "ba2ac6992b71899767ac3b217d87546eede1336da5157355c0b3b30fe3aefe2a"
+    },
+    {
+      "date": "2026-10-19",
+      "tag": "options-2026-10",
+      "file": "options_2026-10-19.parquet",
+      "url": "https://github.com/addyfu/zerodha-data/releases/download/options-2026-10/options_2026-10-19.parquet",
+      "bytes": 1552458,
+      "sha256": "001023a94bd95e4232afad943dd01214a287dc6219fb4c3ff9a0df4a3a9901f1"
+    },
+    {
+      "date": "2026-10-26",
+      "tag": "options-2026-10",
+      "file": "options_2026-10-26.parquet",
+      "url": "https://github.com/addyfu/zerodha-data/releases/download/options-2026-10/options_2026-10-26.parquet",
+      "bytes": 1430281,
+      "sha256": "70e8ccabb21ecaac052c5856f75d8d6d8f4df50ebe59347a4e06f5d0ac65710a"
+    },
+    {
+      "date": "2026-11-02",
+      "tag": "options-2026-11",
+      "file": "options_2026-11-02.parquet",
+      "url": "https://github.com/addyfu/zerodha-data/releases/download/options-2026-11/options_2026-11-02.parquet",
+      "bytes": 1138150,
+      "sha256": "421552de2a6aeb4cbcb45d98ebf62e80ef99b1371058d1e60e2b43b2107764da"
+    },
+    {
+      "date": "2026-11-09",
+      "tag": "options-2026-11",
+      "file": "options_2026-11-09.parquet",
+      "url": "https://github.com/addyfu/zerodha-data/releases/download/options-2026-11/options_2026-11-09.parquet",
+      "bytes": 952430,
+      "sha256": "b811eadf9f80a436fc285134b41a262777de547580a504919880a365ebcf4be9"
+    }
+  ]
+}

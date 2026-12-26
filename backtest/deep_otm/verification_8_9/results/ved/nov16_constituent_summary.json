@@ -1,0 +1,22 @@
+{
+  "test_type": "bounded_pre_entry_constituent_diagnostic_not_full_causal_backtest",
+  "sessions": 1,
+  "source_dataset": "addyfu/zerodha-data minute-2026-11",
+  "raw_market_data_committed": false,
+  "timestamp_sensitivity": {
+    "-1": {
+      "sessions": 1,
+      "direction_gate_pass": 0
+    },
+    "0": {
+      "sessions": 1,
+      "direction_gate_pass": 0
+    },
+    "1": {
+      "sessions": 1,
+      "direction_gate_pass": 1
+    }
+  },
+  "warning": "Only the 2026-11-16 ledger session is covered. post_surge is not causally defined, so Omega, genuine entry signals, ratchet exits and fills cannot be replayed. Third-party candles are not official NSE order-book evidence.",
+  "bot_status": "NOT_READY_NOT_APPROVED"
+}

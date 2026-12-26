@@ -1,0 +1,26 @@
+{
+  "raw_market_data_committed": false,
+  "source_repository": "Ved-Aghera-15/dhan-nifty-sensex-options-1min",
+  "release": "data-v1",
+  "source_url": "https://github.com/Ved-Aghera-15/dhan-nifty-sensex-options-1min/releases/tag/data-v1",
+  "provenance": "README describes DhanHQ Data API collected 1-minute candles, provided as-is; third-party data, not official NSE order-book or fill evidence",
+  "tar": {
+    "file": "dhan_live_expiry_contracts.tar",
+    "bytes": 92492288,
+    "sha256": "6e27f228e774f4f9774c45804dc4d598b3d743fceedf9daf3c4210d5e0f3fbf2"
+  },
+  "member": {
+    "name": "live/NIFTY_2026-11-17_2026-11-16.json.gz",
+    "bytes": 4247590,
+    "sha256": "a6900cec1a240359ca719892cb5d055c56489f555de04c5603ad1c9573c7b078"
+  },
+  "contract": "NIFTY-Nov2026-25200-PE",
+  "date": "2026-11-16",
+  "expiry": "2026-11-17",
+  "strike": 25200,
+  "option_type": "PE",
+  "nov16_rows": 385,
+  "expected_official_high": 124.0,
+  "expected_official_low": 42.0,
+  "official_lot": 65
+}

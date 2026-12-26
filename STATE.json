@@ -1,0 +1,641 @@
+{
+  "last_exp": "reference-verification-ranking-2026-12-26-replay-expansion",
+  "next_exp": "options-lab-expiry-put-multi-instrument-validation",
+  "last_round_commit": "57a5cbdb16f31b6155ab271349967090ef2f4436",
+  "last_round_branch": "vibe/rulebook-72a178",
+  "next_action": "Resume from memory/2026-12-26/reference-verification-ranking.md, backtest/deep_otm/closest_to_100/reference_verification_summary.json and backtest/deep_otm/closest_to_100/reference_replay_expansion/README.md. Follow-up bounded original-rule replays: wide condor 153 trades, 91.50% net WR, +INR 10442.03 with 150 overlapping strike/exit-reason matches; Rs1 41 trades through 2026-07-21, 39 gross/net wins (95.12%), +INR 4647.50 gross/+INR 321.32 net; last-30-minute 42 trades, 40 gross wins but 1 net win, +INR 1248 gross/-INR 3119.04 net (rejected after costs); corrected max-pain subset 19/19 wins, +INR 15565.88 fixed65 net, 16/19 causal max-pain/strike matches. These are bounded NIFTY research results, not full-period proof or live approval. Next: authorized complete raw chains for Rs1 last 10 dates, last-30-minute remaining dates, max-pain full 60/OI coverage, wide-condor unmatched/later sessions and Heston; then 2-4 genuinely different instruments with actual margin, costs, liquidity and OOS validation. Options-lab remains strongest selling research candidate: 0.75% 76/79 wins (96.2%) +INR 36107.50; 1% 79/79 wins (100%) +INR 25541.41 quoted/+INR 26457.52 roll; naked short puts, not buying proof. Deep-OTM/HLLP buying has no verified 95-100% candidate. Bot NOT_READY_NOT_APPROVED; multi-instrument gate NOT_MET.",
+  "pending_user": "For the new ranking no immediate user input is required. Existing #8/#9 gates remain: provide the causal Bhairava post_surge/Omega/signal/exit/ratchet specification, warmup/lookback rules and authorized execution/fill/cost evidence if pursuing that variant; #8 still requires authorized ThetaData/P123 actual-symbol coverage. No payment, signup, deployment or live trading without explicit approval.",
+  "data_status": "Continuous Bhairava real-data gate delivered in PR #1: main 37/37 raw replay (29/37 causal range sequences), 43/43 traded+cash dates loaded with 15,024 evaluated minutes, 0/31 claimed-entry source-invariant passes and 6/37 unevaluable; backup 28-row variant 13/28 covered and 15/28 unmatched. Source ledger conflicts and missing causal implementation keep #9 100% WR unverified/rejected as proof. #8 remains not independently verified. Raw remote archives and raw 1-minute files remain external; multi-instrument gate NOT MET; bot NOT_READY_NOT_APPROVED. Reference replay expansion complete: wide condor bounded raw replay 153 trades/91.50% net WR/+INR 10442.03 with 150 overlapping matches; Rs1 41 trades/95.12% gross and net WR/+INR 321.32 net through 2026-07-21; last-30-minute 42 trades/40 gross wins but 1 net win/-INR 3119.04 net; corrected max-pain subset 19/19 wins/+INR 15565.88 fixed65 net with full 60 not replayed. Raw remote archives and raw 1-minute files remain external; multi-instrument gate NOT MET; bot NOT_READY_NOT_APPROVED.",
+  "bot_status": "NOT_READY_NOT_APPROVED",
+  "multi_instrument_gate": "minimum_2_preferably_4_consistent_results_required; candidates_1_to_11_not_met",
+  "rulebook": "AGENTS.md",
+  "strategy_register": "STRATEGY_REGISTER.md",
+  "memory_index": "memory/README.md",
+  "memory_update": "After every processed chat message and about every 1 minute during active work; update memory log/index and STATE.json when the resume-point changes; commit/push PR immediately on milestone or session end.",
+  "last_round_commit_pr17": "391e047506d64092db29b8e84cb7009f8b9beeeb",
+  "small_capital_rule": "integer_lots_only; fractional_lots_not_assumed; capital_below_one_lot_plus_margin_and_costs_is_paper_trading_only",
+  "leverage_concept_rule": "high_notional_low_premium_research_hypothesis_first; not_a_profit_guarantee; live_trading_not_approved",
+  "deep_otm_research": "research_screen_complete_no_verified_high_wr_deep_otm_buying_candidate; candidates_6_to_11_registered; candidate_6_bounded_chunk_negative; candidates_7_10_11_initial_q4_diagnostics_complete; hf_multi_expiry_q4_bundle_delivered; bounded_verification_8_9_bundle_ready; p123_not_independently_verified; bhairava_100_percent_wr_claim_unverified_rejected_as_proof; multi_instrument_gate_not_met; free_source_search_complete_with_bounded_entry_probes_not_full_validation; addyfu_36_of_37_bounded_diagnostics_official_lot_65_verified_nov16_intraday_missing; ved_nov16_exact_contract_restored_37_of_37_bounded_diagnostics_causal_29_of_37_official_high_low_8_of_8_lot_65_8_of_8; all_session_constituents_37_source_32_evaluated_5_warmup_failures_1_partial_0_invariant_pass; continuous_43_date_bhairava_scan_0_of_31_claimed_entry_invariant_pass_6_unevaluable; backup_28_variant_13_of_28_exact_entry_close_coverage_15_unmatched; source_ledger_conflicts_fail_closed",
+  "candidate_6_genuine_chunk": {
+    "status": "bounded_genuine_data_chunk_complete_negative_not_full_validation",
+    "bundle": "backtest/deep_otm/kaggle_nifty_genuine_chunk/",
+    "staged_evidence": "harness/data/deep_otm_kaggle_nifty_chunk.json",
+    "sessions": 12,
+    "date_min": "2021-10-14",
+    "date_max": "2021-12-30",
+    "fixed_shift1": {
+      "trades": 6,
+      "wins": 0,
+      "losses": 6,
+      "net_pnl_inr": -3833.24,
+      "exact_original_matches": 6
+    },
+    "official_shift1": {
+      "trades": 6,
+      "wins": 0,
+      "losses": 6,
+      "net_pnl_inr": -3014.0,
+      "exact_price_time_matches": 6
+    },
+    "official_verification": {
+      "trade_high_low_matches": "13/13",
+      "session_futures_high_low_matches": "12/12",
+      "verified_lot": 50
+    },
+    "multi_instrument_gate": "NOT_MET",
+    "bot_status": "NOT_READY_NOT_APPROVED",
+    "delivery_commit": "38d3867a47e62c58249f8c0cf5c19f5248c052da",
+    "delivery_pr": "https://github.com/arshitasanchit/Call-put-resume-/pull/1"
+  },
+  "candidate_7_10_11_genuine_chunk": {
+    "status": "bounded_genuine_data_diagnostics_complete_coverage_limited",
+    "bundle": "backtest/deep_otm/genuine_nifty_candidates/",
+    "staged_evidence": "harness/data/deep_otm_genuine_candidates.json",
+    "sessions": 62,
+    "date_min": "2021-10-01",
+    "date_max": "2021-12-30",
+    "raw_files": 210,
+    "writer_flow_fixed_shift1": {
+      "trades": 68,
+      "wins": 27,
+      "losses": 41,
+      "net_pnl_inr": 27542.08,
+      "exact_original_matches": 59
+    },
+    "filtered_orb_fixed_shift1": {
+      "trades": 25,
+      "wins": 16,
+      "losses": 9,
+      "net_pnl_inr": 13706.3,
+      "exact_original_matches": 12,
+      "no_chain_sessions": 26
+    },
+    "swing_break_fixed_shift1": {
+      "trades": 15,
+      "wins": 5,
+      "losses": 10,
+      "net_pnl_inr": -7588.63,
+      "exact_original_matches": 15,
+      "missing_next_weekly_dates": [
+        "2021-11-03",
+        "2021-12-02",
+        "2021-12-23"
+      ]
+    },
+    "p123_status": "parser_cache_audit_complete_not_independently_verified",
+    "bhairava_status": "bounded_24_contract_candle_diagnostic_complete_full_causal_validation_pending",
+    "multi_instrument_gate": "NOT_MET",
+    "bot_status": "NOT_READY_NOT_APPROVED",
+    "delivery_commit": "7a3e43fd8dbd74e99f44b66e934eb055bd698d73",
+    "delivery_pr": "https://github.com/arshitasanchit/Call-put-resume-/pull/1"
+  },
+  "candidate_10_11_hf_chain_completion": {
+    "status": "bounded_hf_multi_expiry_diagnostic_delivered_not_full_validation",
+    "bundle": "backtest/deep_otm/hf_multi_expiry_q4/",
+    "staged_evidence": "harness/data/deep_otm_hf_multi_expiry_q4.json",
+    "in_window_sessions": 61,
+    "lookback_days": 75,
+    "raw_files": {
+      "hf_option_files": 14,
+      "kaggle_files": 210,
+      "raw_archives_committed": false
+    },
+    "swing_break_fixed_shift1": {
+      "trades": 18,
+      "wins": 6,
+      "losses": 12,
+      "net_pnl_inr": -8333.14,
+      "exact_original_matches": 18
+    },
+    "filtered_orb_fixed_shift1": {
+      "trades": 42,
+      "wins": 23,
+      "losses": 19,
+      "net_pnl_inr": 3788.71,
+      "exact_price_time_matches": 16,
+      "status": "coverage_iv_futures_limited_not_exact_original_reproduction"
+    },
+    "coverage_correction": "61 in-window Q4 sessions; earlier 62 count included 2021-12-31 outside the stated window",
+    "p123_status": "parser_cache_audit_complete_not_independently_verified",
+    "bhairava_status": "bounded_24_contract_candle_diagnostic_complete_full_causal_validation_pending",
+    "multi_instrument_gate": "NOT_MET",
+    "bot_status": "NOT_READY_NOT_APPROVED",
+    "delivery_commit": "236c66b5a85d751ac2f6be2feadfdba28c02aff1",
+    "delivery_pr": "https://github.com/arshitasanchit/Call-put-resume-/pull/1"
+  },
+  "tech_stack_audit": {
+    "status": "complete_official_doc_audit_marketing_limits_recorded",
+    "document": "TECH_STACK_AUDIT.md",
+    "memory": "memory/2026-12-24/promotional-tech-stack-audit.md",
+    "bottom_line": "mostly_real_but_100_percent_free_is_too_broad",
+    "confirmed_with_conditions": [
+      "OpenCode open source/free models",
+      "GitHub Free repositories",
+      "Neon 100 projects and managed Auth",
+      "Cloudflare Workers 100000 requests/day",
+      "Cloudflare R2 Standard 10 GB-month/month",
+      "Cloudflare Web Analytics and free subdomains",
+      "PostHog 1000000 events/month"
+    ],
+    "not_guaranteed": [
+      "unlimited free usage",
+      "free custom domains",
+      "instant or guaranteed Dodo approval"
+    ],
+    "delivery_commit": "48017207a7bc27379b5cd4d6030f4efb6adbe76f",
+    "delivery_pr": "https://github.com/arshitasanchit/Call-put-resume-/pull/1"
+  },
+  "candidate_8_9_verification": {
+    "status": "continuous_real_data_gate_complete_not_full_validation",
+    "bundle": "backtest/deep_otm/verification_8_9/",
+    "staged_evidence": "harness/data/deep_otm_verification_8_9.json",
+    "p123": {
+      "status": "not_independently_verified",
+      "raw_input_rows": 492,
+      "zero_quantity_rows_excluded": 13,
+      "analyzed_positions": 479,
+      "executed": 155,
+      "skipped": 324,
+      "cached_net_usd": -14435.0,
+      "cache_greeks_oi": "all_zero",
+      "next_input": "authorized ThetaData/P123 coverage for the actual input symbols; no matching complete public dataset found in focused search",
+      "public_search": "backtest/deep_otm/verification_8_9/data/p123_public_data_search.json"
+    },
+    "bhairava": {
+      "status": "unverified_rejected_as_proof_continuous_real_data_gate_complete",
+      "covered_contracts": 37,
+      "bars_per_contract": [
+        375,
+        385
+      ],
+      "covered_date_min": "2026-01-05",
+      "covered_date_max": "2026-11-16",
+      "uncovered_claims": 0,
+      "entry_close_exact": "14/37",
+      "causal_peak_then_exit": "29/37",
+      "fixed_15m_replay": "combined diagnostic: 37/37 positive before costs at raw; -1/raw/+1 wins 34/37, 37/37, 37/37; official-lot-65 raw net ₹94,069.95; not validation",
+      "next_input": "Provide the causal Bhairava post_surge/Omega/signal/exit/ratchet specification, warmup/lookback rules and authorized execution/fill/cost evidence; if pursuing the backup variant, supply authorized coverage for its 15 unmatched contracts. #8 still requires authorized ThetaData/P123 actual-symbol coverage. No payment, signup, deployment or live trading without explicit approval.",
+      "uncovered_dates": [],
+      "entry_in_range": "36/37",
+      "peak_bar_after_entry": "36/37",
+      "exit_bar_after_entry": "37/37",
+      "timestamp_sensitivity": {
+        "-1": "30/37 causal sequences",
+        "0": "29/37 causal sequences",
+        "1": "28/37 causal sequences"
+      },
+      "constituent_pre_entry": {
+        "sessions": [
+          "2026-05-25",
+          "2026-06-01",
+          "2026-06-08",
+          "2026-06-15"
+        ],
+        "raw_constituent_files": 40,
+        "source": "opendataforresearch/nifty-50-stocks; Kaggle metadata Yahoo Finance API; third-party OHLCV",
+        "direction_breadth_gate_pass": {
+          "-1": "2/4",
+          "0": "1/4",
+          "1": "1/4"
+        },
+        "post_surge": "not_causally_defined",
+        "status": "bounded_pre_entry_diagnostic_not_full_causal_backtest"
+      },
+      "entry_near_range": "37/37",
+      "entry_bar_found": 37,
+      "ved_nov16_constituent": {
+        "source": "addyfu/zerodha-data minute-2026-11",
+        "bars_per_top10_stock": 360,
+        "direction_gate_pass": {
+          "-1": "0/1",
+          "0": "0/1",
+          "1": "1/1"
+        },
+        "status": "pre_entry_diagnostic_only_post_surge_and_causal_exit_not_available"
+      },
+      "combined_all_session_constituents": {
+        "claimed_sessions": 37,
+        "restored_sessions": 37,
+        "analyzed_sessions": 32,
+        "partial_dates": [
+          "2026-09-28"
+        ],
+        "failed_dates": [
+          "2026-02-23",
+          "2026-04-20",
+          "2026-06-29",
+          "2026-10-12",
+          "2026-10-19"
+        ],
+        "shift_failures": 17,
+        "source_invariant_diagnostic_pass": {
+          "-1": 0,
+          "0": 0,
+          "1": 0
+        },
+        "direction_gate_pass": {
+          "-1": "15/31",
+          "0": "10/31",
+          "1": "13/32"
+        },
+        "velocity_gate_pass": {
+          "-1": "0/31",
+          "0": "1/31",
+          "1": "1/32"
+        },
+        "claim_and_source_no_trade_overlap": [
+          "2026-03-09",
+          "2026-04-06",
+          "2026-05-11",
+          "2026-05-18",
+          "2026-05-25",
+          "2026-06-01",
+          "2026-06-08",
+          "2026-06-15",
+          "2026-07-27"
+        ],
+        "status": "bounded_pre_entry_diagnostic_not_full_causal_backtest"
+      },
+      "continuous_real_data_gate": {
+        "loaded_dates": 43,
+        "evaluated_minutes": 15024,
+        "claimed_entries_evaluated": 31,
+        "claimed_entries_source_invariant_pass": 0,
+        "claimed_entries_unevaluable_dates": [
+          "2026-02-23",
+          "2026-04-20",
+          "2026-06-29",
+          "2026-09-28",
+          "2026-10-12",
+          "2026-10-19"
+        ],
+        "invariant_ce_pass_minutes": 21,
+        "invariant_pe_pass_minutes": 2
+      },
+      "backup_28_variant": {
+        "covered": 13,
+        "uncovered": 15,
+        "causal_peak_then_exit": 13,
+        "timestamp_sensitivity_outcome_counts": {
+          "-1": {
+            "positive": 11,
+            "negative": 0,
+            "unevaluable": 2
+          },
+          "0": {
+            "positive": 13,
+            "negative": 0,
+            "unevaluable": 0
+          },
+          "1": {
+            "positive": 13,
+            "negative": 0,
+            "unevaluable": 0
+          }
+        },
+        "unmatched_dates": [
+          "2026-01-05",
+          "2026-01-12",
+          "2026-01-19",
+          "2026-02-02",
+          "2026-02-16",
+          "2026-02-23",
+          "2026-03-02",
+          "2026-03-16",
+          "2026-03-30",
+          "2026-04-13",
+          "2026-04-20",
+          "2026-04-27",
+          "2026-06-29",
+          "2026-08-17",
+          "2026-08-31"
+        ]
+      },
+      "source_reconciliation": {
+        "main_vs_backup_common_dates": 27,
+        "main_vs_backup_strike_matches": 4,
+        "main_vs_backup_peak_matches": 0,
+        "main_vs_backup_exit_matches": 0,
+        "main_cash_overlap_dates": [
+          "2026-03-09",
+          "2026-04-06",
+          "2026-05-11",
+          "2026-05-18",
+          "2026-05-25",
+          "2026-06-01",
+          "2026-06-08",
+          "2026-06-15",
+          "2026-07-27"
+        ],
+        "backup_post_surge_present": 21,
+        "backup_post_surge_missing": 7
+      }
+    },
+    "multi_instrument_gate": "NOT_MET",
+    "bot_status": "NOT_READY_NOT_APPROVED",
+    "delivery_commit": "efe07a3dc0178e4c167b364401c29b18a3d7a756",
+    "delivery_pr": "https://github.com/arshitasanchit/Call-put-resume-/pull/1",
+    "staged_evidence_extended": "harness/data/deep_otm_verification_8_9_extended.json",
+    "free_source_search": {
+      "status": "free_source_leads_and_bounded_entry_probes_complete_not_full_validation",
+      "evidence": "backtest/deep_otm/verification_8_9/data/free_source_search.json",
+      "summary": "backtest/deep_otm/verification_8_9/results/free_source_search_summary.json",
+      "raw_tick_dataset_dates_found": [
+        "2026-10-05",
+        "2026-10-12",
+        "2026-10-19",
+        "2026-10-26",
+        "2026-11-02",
+        "2026-11-09",
+        "2026-11-16"
+      ],
+      "raw_tick_dataset_not_accessible": [
+        "2026-09-28"
+      ],
+      "target_metadata_contracts": 6,
+      "entry_probes": [
+        {
+          "date": "2026-10-12",
+          "instrument_token": 11421442,
+          "selected_entry_minute_rows": 90,
+          "ledger_start_exact_matches": 3,
+          "ledger_peak_exact_matches": 1,
+          "ledger_exit_exact_matches": 0
+        },
+        {
+          "date": "2026-11-16",
+          "instrument_token": 11621122,
+          "selected_entry_minute_rows": 87,
+          "ledger_start_exact_matches": 4,
+          "ledger_peak_exact_matches": 0,
+          "ledger_exit_exact_matches": 0
+        }
+      ],
+      "official_lot_verification": "REQUIRED — dataset metadata lot_size 65 versus source engine LOT_SIZE 75",
+      "full_exact_contract_replay_completed": false,
+      "causal_signal_exit_fill_cost_validation": "NOT_PASS",
+      "delivery_commit": "efe07a3dc0178e4c167b364401c29b18a3d7a756"
+    },
+    "staged_evidence_free_source": "harness/data/deep_otm_free_source_search.json",
+    "youtube_followup": {
+      "status": "completed_free_vs_paid_source_audit_no_new_data_downloaded",
+      "memory": "memory/2026-12-24/youtube-data-source-search.md",
+      "upstox": "expired_instruments_require_upstox_plus_not_free",
+      "dhan": "expired_options_five_year_minute_ohlc_iv_oi_claim_requires_account_and_pricing_verification",
+      "nse": "free_eod_bhavcopy_for_official_crosscheck_not_1m_full_chain",
+      "limited_free_samples": "15_minute_drive_samples_not_sufficient_for_exact_9_replay",
+      "next_input": "Explicit user approval for Dhan pricing/exact-eight-date coverage check or bounded public raw-tick restore; no payment or signup without approval",
+      "delivery_commit": "53a7d0a2a45c61a9e35fb11b1f3fe317b4904a5f"
+    },
+    "addyfu_verification": {
+      "status": "bounded_public_1m_restoration_and_official_crosscheck_complete_not_full_validation",
+      "bundle": "backtest/deep_otm/verification_8_9/",
+      "staged_evidence": "harness/data/deep_otm_addyfu_verification.json",
+      "new_contracts": 7,
+      "combined_covered_contracts": 36,
+      "uncovered_dates": [
+        "2026-11-16"
+      ],
+      "new_causal_sequences": "6/7",
+      "combined_causal_sequences": "28/36",
+      "new_fixed_15m_replay": {
+        "wins": "7/7",
+        "net_75_before_costs": 24195.0,
+        "net_official_65_before_costs": 20969.0
+      },
+      "combined_fixed_15m_replay": {
+        "wins": "36/36",
+        "net_75_before_costs": 106761.0,
+        "net_official_65_before_costs": 92526.2
+      },
+      "official_verification": {
+        "new_high_low_matches": "7/7",
+        "target_lot_65_matches": "8/8",
+        "source_engine_lot_75_confirmed": false,
+        "intraday_missing_dates": [
+          "2026-11-16"
+        ]
+      },
+      "raw_manifest": "backtest/deep_otm/verification_8_9/data/addyfu_download_manifest.json",
+      "official_manifest": "backtest/deep_otm/verification_8_9/data/addyfu_official_manifest.json",
+      "derived_manifest": "backtest/deep_otm/verification_8_9/data/addyfu_derived_manifest.json",
+      "verifier": "python3 backtest/deep_otm/verification_8_9/scripts/verify_addyfu_results.py --stage",
+      "delivery_commit": "fb8c0132602e1a6f50810670e8ebeb6d60438900"
+    },
+    "ved_verification": {
+      "status": "bounded_public_exact_contract_restoration_complete_not_full_validation",
+      "bundle": "backtest/deep_otm/verification_8_9/",
+      "staged_evidence": "harness/data/deep_otm_ved_verification.json",
+      "combined_covered_contracts": 37,
+      "uncovered_dates": [],
+      "combined_causal_sequences": "29/37",
+      "combined_fixed_15m_replay": {
+        "wins": "37/37",
+        "net_75_before_costs": 108542.25,
+        "net_official_65_before_costs": 94069.95
+      },
+      "official_verification": {
+        "high_low_matches": "8/8",
+        "target_lot_65_matches": "8/8",
+        "source_engine_lot_75_confirmed": false,
+        "intraday_missing_dates": []
+      },
+      "nov16_restoration": {
+        "source": "Ved-Aghera-15/dhan-nifty-sensex-options-1min data-v1",
+        "contract": "NIFTY-Nov2026-25200-PE",
+        "bars": 385,
+        "official_high_low_match": true
+      },
+      "raw_manifest": "backtest/deep_otm/verification_8_9/data/ved_download_manifest.json",
+      "minute_manifest": "backtest/deep_otm/verification_8_9/data/addyfu_minute_download_manifest.json",
+      "derived_manifest": "backtest/deep_otm/verification_8_9/data/ved_derived_manifest.json",
+      "verifier": "python3 backtest/deep_otm/verification_8_9/scripts/verify_ved_results.py --stage",
+      "delivery_commit": "9b7354b15ecec297b7b368b8c9213bd6bdc367b6"
+    },
+    "all_constituents_verification": {
+      "status": "bounded_combined_source_restoration_and_pre_entry_diagnostic_complete_not_full_validation",
+      "bundle": "backtest/deep_otm/verification_8_9/",
+      "staged_evidence": "harness/data/deep_otm_all_constituents.json",
+      "claimed_sessions": 37,
+      "restored_sessions": 37,
+      "analyzed_sessions": 32,
+      "uncovered_dates": [],
+      "load_failed_dates": [],
+      "partial_dates": [
+        "2026-09-28"
+      ],
+      "failed_dates": [
+        "2026-02-23",
+        "2026-04-20",
+        "2026-06-29",
+        "2026-10-12",
+        "2026-10-19"
+      ],
+      "shift_failures": 17,
+      "source_invariant_diagnostic_pass": {
+        "-1": 0,
+        "0": 0,
+        "1": 0
+      },
+      "addyfu_manifest": "backtest/deep_otm/verification_8_9/data/addyfu_minute_all_manifest.json",
+      "mirror_manifest": "backtest/deep_otm/verification_8_9/data/mvignesh_top10_manifest.json",
+      "derived_manifest": "backtest/deep_otm/verification_8_9/data/all_constituents_derived_manifest.json",
+      "verifier": "python3 backtest/deep_otm/verification_8_9/scripts/verify_all_constituents.py --stage",
+      "delivery_commit": "dbcd79c8f8b2d2bca248cd6deb4cf51713217caf"
+    },
+    "staged_evidence_causal_gate": "harness/data/deep_otm_causal_gate.json"
+  },
+  "resume_guide": "RESUME.md",
+  "resume_bundle_version": "2026-12-24-new-sandbox-v1",
+  "new_sandbox": {
+    "repository": "arshitasanchit/Call-put-resume-",
+    "pull_request": "https://github.com/arshitasanchit/Call-put-resume-/pull/1",
+    "branch": "vibe/rulebook-72a178",
+    "read_order": [
+      "AGENTS.md",
+      "STATE.json",
+      "STRATEGY_REGISTER.md",
+      "CHECKPOINT.md",
+      "RESTORE.md",
+      "memory/README.md",
+      "RESUME.md"
+    ],
+    "raw_data_policy": "Raw multi-GB archives and raw 1-minute files remain external; restore only targeted files using committed manifests and hash-verifying scripts. /tmp and old sandbox scratch are not dependencies.",
+    "verification_command": "python3 backtest/deep_otm/verification_8_9/scripts/verify_resume_bundle.py --stage",
+    "delivery_commit": "933572d1a21b8f03f79d052819cf764ff6976db0"
+  },
+  "causal_gate_bundle_version": "2026-12-24-continuous-real-data-v1",
+  "causal_gate": {
+    "status": "complete_fail_closed_unverified_rejected_as_proof",
+    "staged_evidence": "harness/data/deep_otm_causal_gate.json",
+    "derived_manifest": "backtest/deep_otm/verification_8_9/data/causal_gate/derived_manifest.json",
+    "verifier": "python3 backtest/deep_otm/verification_8_9/scripts/verify_causal_gate.py",
+    "main_37_contract_replay": {
+      "covered": 37,
+      "causal_peak_then_exit": 29,
+      "entry_close_exact": 14,
+      "matches_committed_derived_metrics": true,
+      "timestamp_sensitivity_outcome_counts": {
+        "-1": {
+          "positive": 34,
+          "negative": 0,
+          "unevaluable": 3
+        },
+        "0": {
+          "positive": 37,
+          "negative": 0,
+          "unevaluable": 0
+        },
+        "1": {
+          "positive": 37,
+          "negative": 0,
+          "unevaluable": 0
+        }
+      }
+    },
+    "continuous_constituent_scan": {
+      "loaded_dates": 43,
+      "evaluated_minutes": 15024,
+      "claimed_entries_evaluated": 31,
+      "claimed_entries_source_invariant_pass": 0,
+      "claimed_entries_unevaluable_dates": [
+        "2026-02-23",
+        "2026-04-20",
+        "2026-06-29",
+        "2026-09-28",
+        "2026-10-12",
+        "2026-10-19"
+      ],
+      "invariant_ce_pass_minutes": 21,
+      "invariant_pe_pass_minutes": 2
+    },
+    "backup_28_variant": {
+      "covered": 13,
+      "uncovered": 15,
+      "causal_peak_then_exit": 13,
+      "timestamp_sensitivity_outcome_counts": {
+        "-1": {
+          "positive": 11,
+          "negative": 0,
+          "unevaluable": 2
+        },
+        "0": {
+          "positive": 13,
+          "negative": 0,
+          "unevaluable": 0
+        },
+        "1": {
+          "positive": 13,
+          "negative": 0,
+          "unevaluable": 0
+        }
+      },
+      "unmatched_dates": [
+        "2026-01-05",
+        "2026-01-12",
+        "2026-01-19",
+        "2026-02-02",
+        "2026-02-16",
+        "2026-02-23",
+        "2026-03-02",
+        "2026-03-16",
+        "2026-03-30",
+        "2026-04-13",
+        "2026-04-20",
+        "2026-04-27",
+        "2026-06-29",
+        "2026-08-17",
+        "2026-08-31"
+      ]
+    },
+    "source_reconciliation": {
+      "main_vs_backup_common_dates": 27,
+      "main_vs_backup_strike_matches": 4,
+      "main_vs_backup_peak_matches": 0,
+      "main_vs_backup_exit_matches": 0,
+      "main_cash_overlap_dates": [
+        "2026-03-09",
+        "2026-04-06",
+        "2026-05-11",
+        "2026-05-18",
+        "2026-05-25",
+        "2026-06-01",
+        "2026-06-08",
+        "2026-06-15",
+        "2026-07-27"
+      ],
+      "backup_post_surge_present": 21,
+      "backup_post_surge_missing": 7
+    },
+    "raw_data_policy": "raw market files external; derived evidence and small source aggregate audit ledgers only",
+    "delivery_commit": "76f6537857f628a8516a0749d72859d1b5446ac6"
+  },
+  "auto_resume": {
+    "last_scan_at": "2026-12-26T01:12:50.243881+00:00",
+    "report": "resume/latest.json",
+    "human_report": "resume/latest.md",
+    "verification": "PASS",
+    "checks_passed": 9,
+    "checks_total": 9,
+    "next_exp": "options-lab-expiry-put-multi-instrument-validation",
+    "memory_log": "2026-12-26/auto-resume.md",
+    "repo_state_applied": true,
+    "rulebook_in_packet": true,
+    "memory_index_in_packet": true
+  },
+  "reference_verification": {
+    "date": "2026-12-26",
+    "memory_log": "memory/2026-12-26/reference-verification-ranking.md",
+    "summary": "backtest/deep_otm/closest_to_100/reference_verification_summary.json",
+    "ranking_status": "RESEARCH_ONLY_BOUNDED_REPLAYS",
+    "bot_status": "NOT_READY_NOT_APPROVED",
+    "multi_instrument_gate": "NOT_MET",
+    "expansion_summary": "backtest/deep_otm/closest_to_100/reference_replay_expansion/reference_replay_expansion_summary.json",
+    "expansion_readme": "backtest/deep_otm/closest_to_100/reference_replay_expansion/README.md",
+    "wide_condor_status": "BOUNDED_CAUSAL_RULE_REPLAY_NOT_FULL_VERIFICATION",
+    "rs1_status": "BOUNDED_SOURCE_AND_TIMESTAMP_SENSITIVE_NOT_FULL_VERIFICATION",
+    "last30_status": "REJECTED_AS_PROFITABLE_AFTER_COSTS_BOUNDED_REPLAY",
+    "maxpain_status": "BOUNDED_19_TRADE_SUBSET_FULL_60_UNVERIFIED",
+    "deep_otm_hllp_buying": "NO_VERIFIED_95_TO_100_PERCENT_CANDIDATE"
+  }
+}

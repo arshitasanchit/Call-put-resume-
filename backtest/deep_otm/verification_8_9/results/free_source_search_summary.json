@@ -1,0 +1,67 @@
+{
+  "status": "free_source_leads_and_bounded_entry_probes_complete_not_full_validation",
+  "raw_tick_dataset_dates_found": [
+    "2026-10-05",
+    "2026-10-12",
+    "2026-10-19",
+    "2026-10-26",
+    "2026-11-02",
+    "2026-11-09",
+    "2026-11-16"
+  ],
+  "raw_tick_dataset_not_accessible": [
+    "2026-09-28"
+  ],
+  "target_metadata_contracts": 6,
+  "entry_probes": [
+    {
+      "date": "2026-10-12",
+      "expiry": "2026-10-13",
+      "strike": 22550,
+      "option_type": "PE",
+      "instrument_token": 11421442,
+      "window_utc": [
+        "2026-10-12T03:45:00+00:00",
+        "2026-10-12T03:46:00+00:00"
+      ],
+      "range_requests": 41,
+      "bytes_downloaded": 23592960,
+      "selected_entry_minute_rows": 90,
+      "last_price_min": 47.65,
+      "last_price_max": 69.25,
+      "ledger_start_price": 50.65,
+      "start_price_exact_matches": 3,
+      "ledger_peak_price": 69.25,
+      "peak_price_exact_matches": 1,
+      "ledger_exit_price": 62.182,
+      "exit_price_exact_matches": 0,
+      "status": "entry_minute_diagnostic_only_not_full_trade_validation"
+    },
+    {
+      "date": "2026-11-16",
+      "expiry": "2026-11-17",
+      "strike": 25200,
+      "option_type": "PE",
+      "instrument_token": 11621122,
+      "window_utc": [
+        "2026-11-16T04:50:00+00:00",
+        "2026-11-16T04:51:00+00:00"
+      ],
+      "range_requests": 41,
+      "bytes_downloaded": 23592960,
+      "selected_entry_minute_rows": 87,
+      "last_price_min": 56.65,
+      "last_price_max": 62.25,
+      "ledger_start_price": 61.5,
+      "start_price_exact_matches": 4,
+      "ledger_peak_price": 93.5,
+      "peak_price_exact_matches": 0,
+      "ledger_exit_price": 83.92,
+      "exit_price_exact_matches": 0,
+      "status": "entry_minute_diagnostic_only_not_full_trade_validation"
+    }
+  ],
+  "bot_status": "NOT_READY_NOT_APPROVED",
+  "multi_instrument_gate": "NOT_MET",
+  "warning": "Bounded source discovery and entry-minute diagnostics only; no full #9 backtest or 100% WR proof."
+}

@@ -1,0 +1,90 @@
+{
+  "test_type": "continuous_and_backup_real_data_causal_gate_diagnostic",
+  "status": "unverified_rejected_as_proof",
+  "bot_status": "NOT_READY_NOT_APPROVED",
+  "multi_instrument_gate": "NOT_MET",
+  "derived_manifest": "backtest/deep_otm/verification_8_9/data/causal_gate/derived_manifest.json",
+  "derived_manifest_sha256": "3354a2c61933fbd825b62318589fed4b2f709be4250c0a9537cee7ae58682ba1",
+  "main_37_contract_replay": {
+    "covered": 37,
+    "causal_peak_then_exit": 29,
+    "entry_close_exact": 14,
+    "timestamp_sensitivity_outcome_counts": {
+      "-1": {
+        "positive": 34,
+        "negative": 0,
+        "unevaluable": 3
+      },
+      "0": {
+        "positive": 37,
+        "negative": 0,
+        "unevaluable": 0
+      },
+      "1": {
+        "positive": 37,
+        "negative": 0,
+        "unevaluable": 0
+      }
+    },
+    "matches_committed_derived_metrics": true
+  },
+  "continuous_constituent_scan": {
+    "loaded_dates": 43,
+    "evaluated_minutes": 15024,
+    "claimed_entries_evaluated": 31,
+    "claimed_entries_source_invariant_pass": 0,
+    "claimed_entries_unevaluable_dates": [
+      "2026-02-23",
+      "2026-04-20",
+      "2026-06-29",
+      "2026-09-28",
+      "2026-10-12",
+      "2026-10-19"
+    ],
+    "invariant_ce_pass_minutes": 21,
+    "invariant_pe_pass_minutes": 2
+  },
+  "backup_28_variant": {
+    "covered": 13,
+    "uncovered": 15,
+    "causal_peak_then_exit": 13,
+    "timestamp_sensitivity_outcome_counts": {
+      "-1": {
+        "positive": 11,
+        "negative": 0,
+        "unevaluable": 2
+      },
+      "0": {
+        "positive": 13,
+        "negative": 0,
+        "unevaluable": 0
+      },
+      "1": {
+        "positive": 13,
+        "negative": 0,
+        "unevaluable": 0
+      }
+    }
+  },
+  "source_reconciliation": {
+    "main_vs_backup_common_dates": 27,
+    "main_vs_backup_strike_matches": 4,
+    "main_vs_backup_peak_matches": 0,
+    "main_vs_backup_exit_matches": 0,
+    "main_cash_overlap_dates": [
+      "2026-03-09",
+      "2026-04-06",
+      "2026-05-11",
+      "2026-05-18",
+      "2026-05-25",
+      "2026-06-01",
+      "2026-06-08",
+      "2026-06-15",
+      "2026-07-27"
+    ],
+    "backup_post_surge_present": 21,
+    "backup_post_surge_missing": 7
+  },
+  "raw_data_policy": "raw market files external; derived evidence only",
+  "next_action": "Provide and verify causal post_surge/signal/exit/ratchet rules, warmup handling, authorized fills/costs and independent replay; #8 still needs authorized ThetaData/P123 coverage; multi-instrument/OOS gate remains open."
+}

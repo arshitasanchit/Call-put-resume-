@@ -1,0 +1,244 @@
+{
+  "research_date": "2026-12-24",
+  "objective": "Free public data sources for #9 Bhairava missing sessions and constituent inputs",
+  "status": "free_source_leads_and_bounded_entry_probes_complete_not_full_validation",
+  "raw_market_data_committed": false,
+  "sources": [
+    {
+      "id": "vaibhav_raw_ticks",
+      "type": "Kaggle public full-mode NIFTY options tick JSONL + instrument metadata parquet",
+      "dataset": "vaibhav9401/nifty-raw-ticks-2026-<date>",
+      "url": "https://www.kaggle.com/datasets/vaibhav9401/nifty-raw-ticks-2026-10-12",
+      "coverage_dates_found": [
+        "2026-10-05",
+        "2026-10-12",
+        "2026-10-19",
+        "2026-10-26",
+        "2026-11-02",
+        "2026-11-09",
+        "2026-11-16"
+      ],
+      "coverage_date_not_accessible": [
+        "2026-09-28 (HTTP 403)"
+      ],
+      "file_sizes_bytes": {
+        "2026-10-05": {
+          "jsonl": 2914566107,
+          "metadata_parquet": null
+        },
+        "2026-10-12": {
+          "jsonl": 2926113138,
+          "metadata_parquet": 766490
+        },
+        "2026-10-19": {
+          "jsonl": 3144887678,
+          "metadata_parquet": 792243
+        },
+        "2026-10-26": {
+          "jsonl": 3059851978,
+          "metadata_parquet": 843676
+        },
+        "2026-11-02": {
+          "jsonl": 2944471632,
+          "metadata_parquet": 718528
+        },
+        "2026-11-09": {
+          "jsonl": 3145214908,
+          "metadata_parquet": 853867
+        },
+        "2026-11-16": {
+          "jsonl": 2921461732,
+          "metadata_parquet": 904642
+        }
+      },
+      "access": "Public metadata and HTTP Range requests; JSONL is time-sorted",
+      "provenance": "Uploader/source feed not documented in inspected metadata; full-mode tick schema, not official NSE fill evidence",
+      "raw_files_committed": false,
+      "dataset_urls": {
+        "2026-10-05": "https://www.kaggle.com/datasets/vaibhav9401/nifty-raw-ticks-2026-10-05",
+        "2026-10-12": "https://www.kaggle.com/datasets/vaibhav9401/nifty-raw-ticks-2026-10-12",
+        "2026-10-19": "https://www.kaggle.com/datasets/vaibhav9401/nifty-raw-ticks-2026-10-19",
+        "2026-10-26": "https://www.kaggle.com/datasets/vaibhav9401/nifty-raw-ticks-2026-10-26",
+        "2026-11-02": "https://www.kaggle.com/datasets/vaibhav9401/nifty-raw-ticks-2026-11-02",
+        "2026-11-09": "https://www.kaggle.com/datasets/vaibhav9401/nifty-raw-ticks-2026-11-09",
+        "2026-11-16": "https://www.kaggle.com/datasets/vaibhav9401/nifty-raw-ticks-2026-11-16"
+      }
+    },
+    {
+      "id": "pawan_snapshots",
+      "type": "Kaggle public option-chain snapshots parquet",
+      "dataset": "pawanmali/nifty-intraday-option-chain-snapshots",
+      "url": "https://www.kaggle.com/datasets/pawanmali/nifty-intraday-option-chain-snapshots",
+      "rows": 1181909,
+      "sessions_include": [
+        "2026-11-16"
+      ],
+      "exact_target_contract_on_2026-11-16": "absent; expiry rows were 2026-11-23 and 2026-12-29",
+      "raw_files_committed": false
+    },
+    {
+      "id": "mvignesh_stock_mirror",
+      "type": "Kaggle public per-stock 1-minute parquet mirror",
+      "dataset": "mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+      "url": "https://www.kaggle.com/datasets/mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+      "coverage": "2021-06-21 through 2026-06-19 for HDFCBANK; other stocks vary through June 2026",
+      "suitable_for_missing_sep_nov_sessions": false,
+      "companion_upstox_2026": "not publicly accessible in inspected requests; not bypassed",
+      "raw_files_committed": false
+    },
+    {
+      "id": "stocksrin_youtube",
+      "type": "YouTube public video description",
+      "url": "https://www.youtube.com/watch?v=cZwJ4IOGWJ8",
+      "finding": "Claims NIFTY/BANKNIFTY option history from Aug 2021, but page/comments include subscription/payment signals; not verified free",
+      "raw_files_committed": false
+    },
+    {
+      "id": "matic_algos_youtube",
+      "type": "YouTube public search result",
+      "url": "https://www.youtube.com/watch?v=7lgfJuOMOaw",
+      "finding": "Video is private on direct open; claimed free API could not be verified",
+      "raw_files_committed": false
+    },
+    {
+      "id": "openchart_youtube",
+      "type": "YouTube public video description",
+      "url": "https://www.youtube.com/watch?v=5U20BSxMi_E",
+      "finding": "Open-source NSE/NFO library; broker/API source and expired-option coverage remain unverified",
+      "raw_files_committed": false
+    }
+  ],
+  "target_metadata": [
+    {
+      "date": "2026-10-12",
+      "expiry": "2026-10-13",
+      "strike": 22550,
+      "option_type": "PE",
+      "instrument_token": 11421442,
+      "tradingsymbol": "NIFTY26O1322550PE",
+      "lot_size_dataset_metadata": 65,
+      "metadata_parquet_bytes": 766490,
+      "metadata_parquet_sha256": "07499864649d819ffa00fab794a0c1c4529c40a9ae5bb0ee9b3c6f5b77410144"
+    },
+    {
+      "date": "2026-10-19",
+      "expiry": "2026-10-19",
+      "strike": 23000,
+      "option_type": "PE",
+      "instrument_token": 12073474,
+      "tradingsymbol": "NIFTY26O1923000PE",
+      "lot_size_dataset_metadata": 65,
+      "metadata_parquet_bytes": 792243,
+      "metadata_parquet_sha256": "d50ec64b0419ce3effcc1254faa3366f086d71adb52752d1f5ea9b8fc7aec918"
+    },
+    {
+      "date": "2026-10-26",
+      "expiry": "2026-10-27",
+      "strike": 22650,
+      "option_type": "CE",
+      "instrument_token": 13142530,
+      "tradingsymbol": "NIFTY26OCT22650CE",
+      "lot_size_dataset_metadata": 65,
+      "metadata_parquet_bytes": 843676,
+      "metadata_parquet_sha256": "1240157a3e39c177058267a3f451ab34261794421ed9c22e7f50d4f822fb6d74"
+    },
+    {
+      "date": "2026-11-02",
+      "expiry": "2026-11-03",
+      "strike": 23200,
+      "option_type": "PE",
+      "instrument_token": 13806338,
+      "tradingsymbol": "NIFTY26N0323200PE",
+      "lot_size_dataset_metadata": 65,
+      "metadata_parquet_bytes": 718528,
+      "metadata_parquet_sha256": "918d9b1b7d8b65475e0659743bc6fbf74ed1d1536c8ad1902576a53b22e82d06"
+    },
+    {
+      "date": "2026-11-09",
+      "expiry": "2026-11-09",
+      "strike": 25050,
+      "option_type": "CE",
+      "instrument_token": 10249986,
+      "tradingsymbol": "NIFTY26N0925050CE",
+      "lot_size_dataset_metadata": 65,
+      "metadata_parquet_bytes": 853867,
+      "metadata_parquet_sha256": "3c2e17b2e821ff7da8ce02e8bd6b703c171aa1dbb0cc0648c8786a340ca2699d"
+    },
+    {
+      "date": "2026-11-16",
+      "expiry": "2026-11-17",
+      "strike": 25200,
+      "option_type": "PE",
+      "instrument_token": 11621122,
+      "tradingsymbol": "NIFTY26N1725200PE",
+      "lot_size_dataset_metadata": 65,
+      "metadata_parquet_bytes": 904642,
+      "metadata_parquet_sha256": "19eae5da806acaf67832af69f0f7e6036f3870efbcaa08932c5364ed2106f33c"
+    }
+  ],
+  "entry_probes": [
+    {
+      "date": "2026-10-12",
+      "expiry": "2026-10-13",
+      "strike": 22550,
+      "option_type": "PE",
+      "instrument_token": 11421442,
+      "window_utc": [
+        "2026-10-12T03:45:00+00:00",
+        "2026-10-12T03:46:00+00:00"
+      ],
+      "range_requests": 41,
+      "bytes_downloaded": 23592960,
+      "selected_entry_minute_rows": 90,
+      "last_price_min": 47.65,
+      "last_price_max": 69.25,
+      "ledger_start_price": 50.65,
+      "start_price_exact_matches": 3,
+      "ledger_peak_price": 69.25,
+      "peak_price_exact_matches": 1,
+      "ledger_exit_price": 62.182,
+      "exit_price_exact_matches": 0,
+      "status": "entry_minute_diagnostic_only_not_full_trade_validation"
+    },
+    {
+      "date": "2026-11-16",
+      "expiry": "2026-11-17",
+      "strike": 25200,
+      "option_type": "PE",
+      "instrument_token": 11621122,
+      "window_utc": [
+        "2026-11-16T04:50:00+00:00",
+        "2026-11-16T04:51:00+00:00"
+      ],
+      "range_requests": 41,
+      "bytes_downloaded": 23592960,
+      "selected_entry_minute_rows": 87,
+      "last_price_min": 56.65,
+      "last_price_max": 62.25,
+      "ledger_start_price": 61.5,
+      "start_price_exact_matches": 4,
+      "ledger_peak_price": 93.5,
+      "peak_price_exact_matches": 0,
+      "ledger_exit_price": 83.92,
+      "exit_price_exact_matches": 0,
+      "status": "entry_minute_diagnostic_only_not_full_trade_validation"
+    }
+  ],
+  "coverage_conclusion": {
+    "raw_tick_dataset_found_for_missing_dates": [
+      "2026-10-05",
+      "2026-10-12",
+      "2026-10-19",
+      "2026-10-26",
+      "2026-11-02",
+      "2026-11-09",
+      "2026-11-16"
+    ],
+    "raw_tick_dataset_not_accessible": [
+      "2026-09-28"
+    ],
+    "full_exact_contract_replay_completed": false,
+    "causal_signal_exit_fill_cost_validation": "NOT_PASS",
+    "bot_status": "NOT_READY_NOT_APPROVED"
+  }
+}

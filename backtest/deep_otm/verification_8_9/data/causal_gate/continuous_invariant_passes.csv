@@ -1,0 +1,24 @@
+date,option_type,timestamp,source_dataset,claimed_trade,claimed_cash
+2026-03-02,CE,2026-03-02T14:03:00+05:30,mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror,True,False
+2026-03-02,CE,2026-03-02T14:04:00+05:30,mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror,True,False
+2026-03-02,CE,2026-03-02T14:35:00+05:30,mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror,True,False
+2026-03-09,CE,2026-03-09T14:46:00+05:30,mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror,True,True
+2026-03-16,CE,2026-03-16T14:19:00+05:30,mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror,True,False
+2026-03-16,CE,2026-03-16T14:20:00+05:30,mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror,True,False
+2026-03-16,CE,2026-03-16T14:21:00+05:30,mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror,True,False
+2026-03-16,CE,2026-03-16T14:23:00+05:30,mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror,True,False
+2026-03-30,CE,2026-03-30T12:03:00+05:30,mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror,True,False
+2026-03-30,CE,2026-03-30T12:05:00+05:30,mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror,True,False
+2026-03-30,PE,2026-03-30T15:00:00+05:30,mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror,True,False
+2026-05-04,PE,2026-05-04T13:30:00+05:30,mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror,True,False
+2026-05-18,CE,2026-05-18T15:00:00+05:30,mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror,True,True
+2026-05-18,CE,2026-05-18T15:01:00+05:30,mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror,True,True
+2026-05-18,CE,2026-05-18T15:02:00+05:30,mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror,True,True
+2026-05-18,CE,2026-05-18T15:03:00+05:30,mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror,True,True
+2026-06-29,CE,2026-06-29T15:00:00+05:30,addyfu/zerodha-data minute releases,True,False
+2026-06-29,CE,2026-06-29T15:01:00+05:30,addyfu/zerodha-data minute releases,True,False
+2026-06-29,CE,2026-06-29T15:02:00+05:30,addyfu/zerodha-data minute releases,True,False
+2026-10-05,CE,2026-10-05T13:41:00+05:30,addyfu/zerodha-data minute releases,True,False
+2026-10-26,CE,2026-10-26T09:57:00+05:30,addyfu/zerodha-data minute releases,True,False
+2026-11-09,CE,2026-11-09T11:36:00+05:30,addyfu/zerodha-data minute releases,True,False
+2026-11-09,CE,2026-11-09T11:37:00+05:30,addyfu/zerodha-data minute releases,True,False

@@ -1,0 +1,38 @@
+date,status,successful_shifts,bars_per_stock,source_dataset,mirror_fallback
+2026-01-05,ok,3,375,mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror,False
+2026-01-12,ok,3,375,mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror,False
+2026-01-19,ok,3,277,addyfu/zerodha-data minute releases,True
+2026-02-02,ok,3,375,mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror,False
+2026-02-16,ok,3,375,mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror,False
+2026-02-23,failed,0,375,mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror,False
+2026-03-02,ok,3,375,mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror,False
+2026-03-09,ok,3,375,mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror,False
+2026-03-16,ok,3,375,mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror,False
+2026-03-30,ok,3,375,mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror,False
+2026-04-06,ok,3,375,mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror,False
+2026-04-13,ok,3,375,mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror,False
+2026-04-20,failed,0,375,mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror,False
+2026-04-27,ok,3,375,mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror,False
+2026-05-04,ok,3,375,mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror,False
+2026-05-11,ok,3,375,mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror,False
+2026-05-18,ok,3,375,mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror,False
+2026-05-25,ok,3,375,mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror,False
+2026-06-01,ok,3,375,mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror,False
+2026-06-08,ok,3,375,mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror,False
+2026-06-15,ok,3,375,mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror,False
+2026-06-29,failed,0,375,addyfu/zerodha-data minute releases,False
+2026-07-13,ok,3,375,addyfu/zerodha-data minute releases,False
+2026-07-20,ok,3,375,addyfu/zerodha-data minute releases,False
+2026-07-27,ok,3,375,addyfu/zerodha-data minute releases,False
+2026-08-17,ok,3,360,addyfu/zerodha-data minute releases,False
+2026-08-24,ok,3,360,addyfu/zerodha-data minute releases,False
+2026-08-31,ok,3,360,addyfu/zerodha-data minute releases,False
+2026-09-21,ok,3,360,addyfu/zerodha-data minute releases,False
+2026-09-28,partial,1,360,addyfu/zerodha-data minute releases,False
+2026-10-05,ok,3,360,addyfu/zerodha-data minute releases,False
+2026-10-12,failed,0,360,addyfu/zerodha-data minute releases,False
+2026-10-19,failed,0,360,addyfu/zerodha-data minute releases,False
+2026-10-26,ok,3,360,addyfu/zerodha-data minute releases,False
+2026-11-02,ok,3,360,addyfu/zerodha-data minute releases,False
+2026-11-09,ok,3,360,addyfu/zerodha-data minute releases,False
+2026-11-16,ok,3,360,addyfu/zerodha-data minute releases,False

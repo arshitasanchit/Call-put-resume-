@@ -1,0 +1,251 @@
+{
+  "test_type": "bounded_third_party_1m_candle_range_diagnostic_not_full_causal_backtest",
+  "status": "unverified_rejected_as_proof",
+  "source_dataset": "addyfu/zerodha-data public options releases + official NSE F&O UDiFF bhavcopy",
+  "selection_method": "unique entry-bar close match to ledger start_px; diagnostic only, not independent signal selection",
+  "covered_contracts": 36,
+  "covered_bars_per_contract": [
+    375,
+    385
+  ],
+  "uncovered_claims": 1,
+  "covered_date_min": "2026-01-05",
+  "covered_date_max": "2026-11-09",
+  "uncovered_dates": [
+    "2026-11-16"
+  ],
+  "entry_bar_found": 36,
+  "entry_close_exact": 14,
+  "entry_in_range": 35,
+  "entry_near_range": 36,
+  "peak_bar_after_entry": 35,
+  "exit_bar_after_entry": 36,
+  "causal_peak_then_exit": 28,
+  "timestamp_sensitivity": {
+    "-1": {
+      "covered_contracts": 36,
+      "entry_close_exact": 0,
+      "entry_in_range": 12,
+      "causal_sequence": 29,
+      "fixed_15m_replay_wins_before_costs": 33,
+      "fixed_15m_replay_net_1lot_before_costs": 77336.25
+    },
+    "0": {
+      "covered_contracts": 36,
+      "entry_close_exact": 14,
+      "entry_in_range": 35,
+      "causal_sequence": 28,
+      "fixed_15m_replay_wins_before_costs": 36,
+      "fixed_15m_replay_net_1lot_before_costs": 106761.0
+    },
+    "1": {
+      "covered_contracts": 36,
+      "entry_close_exact": 0,
+      "entry_in_range": 31,
+      "causal_sequence": 27,
+      "fixed_15m_replay_wins_before_costs": 36,
+      "fixed_15m_replay_net_1lot_before_costs": 92820.0
+    }
+  },
+  "fixed_15m_replay_diagnostic": {
+    "formula": "enter at stated entry bar close; exit at stated entry +15 minute bar close; 75 quantity; before costs",
+    "wins": 36,
+    "losses": 0,
+    "net_1lot_before_costs": 106761.0,
+    "warning": "Predetermined ledger entry times and a different exit rule; does not validate signals, ratchet exits, fills, all sessions, or the 37/37 claim."
+  },
+  "official_lot_65_fixed_15m_replay_diagnostic": {
+    "formula": "enter at stated entry bar close; exit at stated entry +15 minute bar close; official NSE lot 65; before costs",
+    "wins": 36,
+    "losses": 0,
+    "net_1lot_before_costs": 92526.2,
+    "warning": "Official-lot sensitivity only; predetermined ledger entries and a different exit rule, not validation."
+  },
+  "new_source_coverage": [
+    {
+      "date": "2026-09-28",
+      "status": "unique_entry_close_match",
+      "symbol": "NIFTY26SEP22800PE",
+      "expiry": "2026-09-29",
+      "bars": 385
+    },
+    {
+      "date": "2026-10-05",
+      "status": "unique_entry_close_match",
+      "symbol": "NIFTY26O0622550CE",
+      "expiry": "2026-10-06",
+      "bars": 385
+    },
+    {
+      "date": "2026-10-12",
+      "status": "unique_entry_close_match",
+      "symbol": "NIFTY26O1322550PE",
+      "expiry": "2026-10-13",
+      "bars": 385
+    },
+    {
+      "date": "2026-10-19",
+      "status": "unique_entry_close_match",
+      "symbol": "NIFTY26O1923000PE",
+      "expiry": "2026-10-19",
+      "bars": 385
+    },
+    {
+      "date": "2026-10-26",
+      "status": "unique_entry_close_match",
+      "symbol": "NIFTY26OCT22650CE",
+      "expiry": "2026-10-27",
+      "bars": 385
+    },
+    {
+      "date": "2026-11-02",
+      "status": "unique_entry_close_match",
+      "symbol": "NIFTY26N0323200PE",
+      "expiry": "2026-11-03",
+      "bars": 385
+    },
+    {
+      "date": "2026-11-09",
+      "status": "unique_entry_close_match",
+      "symbol": "NIFTY26N0925050CE",
+      "expiry": "2026-11-09",
+      "bars": 385
+    }
+  ],
+  "bot_status": "NOT_READY_NOT_APPROVED",
+  "official_verification": {
+    "status": "official_eod_and_bounded_intraday_crosscheck_complete_not_fill_proof",
+    "official_files": 8,
+    "target_contracts_verified": 8,
+    "high_low_matches": 7,
+    "official_lot_65_matches": 8,
+    "official_lot_size_values": [
+      65
+    ],
+    "source_engine_lot_75_confirmed": false,
+    "intraday_missing_dates": [
+      "2026-11-16"
+    ],
+    "rows": [
+      {
+        "date": "2026-09-28",
+        "symbol": "NIFTY26SEP22800PE",
+        "expiry": "2026-09-29",
+        "official_high": 94.0,
+        "official_low": 8.4,
+        "official_lot": 65,
+        "official_close": 71.45,
+        "official_last": 67.7,
+        "raw_bars": 385,
+        "raw_high": 94.0,
+        "raw_low": 8.4,
+        "high_low_match": true,
+        "intraday_status": "official_high_low_verified"
+      },
+      {
+        "date": "2026-10-05",
+        "symbol": "NIFTY26O0622550CE",
+        "expiry": "2026-10-06",
+        "official_high": 148.0,
+        "official_low": 50.85,
+        "official_lot": 65,
+        "official_close": 82.6,
+        "official_last": 79.5,
+        "raw_bars": 385,
+        "raw_high": 148.0,
+        "raw_low": 50.85,
+        "high_low_match": true,
+        "intraday_status": "official_high_low_verified"
+      },
+      {
+        "date": "2026-10-12",
+        "symbol": "NIFTY26O1322550PE",
+        "expiry": "2026-10-13",
+        "official_high": 253.0,
+        "official_low": 46.7,
+        "official_lot": 65,
+        "official_close": 236.65,
+        "official_last": 227.7,
+        "raw_bars": 385,
+        "raw_high": 253.0,
+        "raw_low": 46.7,
+        "high_low_match": true,
+        "intraday_status": "official_high_low_verified"
+      },
+      {
+        "date": "2026-10-19",
+        "symbol": "NIFTY26O1923000PE",
+        "expiry": "2026-10-19",
+        "official_high": 163.5,
+        "official_low": 17.05,
+        "official_lot": 65,
+        "official_close": 89.3,
+        "official_last": 110.75,
+        "raw_bars": 385,
+        "raw_high": 163.5,
+        "raw_low": 17.05,
+        "high_low_match": true,
+        "intraday_status": "official_high_low_verified"
+      },
+      {
+        "date": "2026-10-26",
+        "symbol": "NIFTY26OCT22650CE",
+        "expiry": "2026-10-27",
+        "official_high": 214.75,
+        "official_low": 53.55,
+        "official_lot": 65,
+        "official_close": 168.5,
+        "official_last": 171.0,
+        "raw_bars": 385,
+        "raw_high": 214.75,
+        "raw_low": 53.55,
+        "high_low_match": true,
+        "intraday_status": "official_high_low_verified"
+      },
+      {
+        "date": "2026-11-02",
+        "symbol": "NIFTY26N0323200PE",
+        "expiry": "2026-11-03",
+        "official_high": 125.0,
+        "official_low": 21.8,
+        "official_lot": 65,
+        "official_close": 30.4,
+        "official_last": 23.35,
+        "raw_bars": 385,
+        "raw_high": 125.0,
+        "raw_low": 21.8,
+        "high_low_match": true,
+        "intraday_status": "official_high_low_verified"
+      },
+      {
+        "date": "2026-11-09",
+        "symbol": "NIFTY26N0925050CE",
+        "expiry": "2026-11-09",
+        "official_high": 154.95,
+        "official_low": 0.05,
+        "official_lot": 65,
+        "official_close": 12.3,
+        "official_last": 0.05,
+        "raw_bars": 385,
+        "raw_high": 154.95,
+        "raw_low": 0.05,
+        "high_low_match": true,
+        "intraday_status": "official_high_low_verified"
+      },
+      {
+        "date": "2026-11-16",
+        "symbol": "NIFTY26N1725200PE",
+        "expiry": "2026-11-17",
+        "official_high": 124.0,
+        "official_low": 42.0,
+        "official_lot": 65,
+        "official_close": 60.2,
+        "official_last": 44.9,
+        "raw_bars": 0,
+        "high_low_match": null,
+        "intraday_status": "official_eod_only_intraday_missing"
+      }
+    ],
+    "warning": "Official EOD high/low and lot verification does not prove intraday fills, causal signals, exits or costs."
+  }
+}

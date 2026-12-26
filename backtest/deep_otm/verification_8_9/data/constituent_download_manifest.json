@@ -1,0 +1,406 @@
+{
+  "dataset": "opendataforresearch/nifty-50-stocks",
+  "description": "Kaggle metadata says collected using Yahoo Finance API; third-party OHLCV, not official NSE order-book data",
+  "files": [
+    {
+      "date": "2026-05-25",
+      "stock": "HDFCBANK",
+      "name": "nifty50_25May/nifty50_25May/HDFCBANK_25May.csv",
+      "file": "HDFCBANK_25May.csv",
+      "bytes": 156343,
+      "sha256": "df49ba38429fe0ac13468f17bdc7e461ea8bc3224ef1df76b980257c93081ac2",
+      "source": "downloaded",
+      "kaggle_total_bytes": 156343
+    },
+    {
+      "date": "2026-05-25",
+      "stock": "RELIANCE",
+      "name": "nifty50_25May/nifty50_25May/RELIANCE_25May.csv",
+      "file": "RELIANCE_25May.csv",
+      "bytes": 154177,
+      "sha256": "564ab11e54dda4f848c7eefd194f88dea1ba97e85456f5cef4a6445278a2281c",
+      "source": "downloaded",
+      "kaggle_total_bytes": 154177
+    },
+    {
+      "date": "2026-05-25",
+      "stock": "ICICIBANK",
+      "name": "nifty50_25May/nifty50_25May/ICICIBANK_25May.csv",
+      "file": "ICICIBANK_25May.csv",
+      "bytes": 155558,
+      "sha256": "a430f80282f9ed3ac537683fbf2c18a2c608b0f4f8b2253705e03865ef390ab0",
+      "source": "downloaded",
+      "kaggle_total_bytes": 155558
+    },
+    {
+      "date": "2026-05-25",
+      "stock": "INFY",
+      "name": "nifty50_25May/nifty50_25May/INFY_25May.csv",
+      "file": "INFY_25May.csv",
+      "bytes": 155634,
+      "sha256": "6c03ba37f47b960cd79e2bda2e5a397954a3a83301739f23cfbdd869567b6169",
+      "source": "downloaded",
+      "kaggle_total_bytes": 155634
+    },
+    {
+      "date": "2026-05-25",
+      "stock": "TCS",
+      "name": "nifty50_25May/nifty50_25May/TCS_25May.csv",
+      "file": "TCS_25May.csv",
+      "bytes": 156342,
+      "sha256": "313a97eedb1e395d0674fdb0d65127be906c86a3c86b82dd7a01517dd099eb47",
+      "source": "downloaded",
+      "kaggle_total_bytes": 156342
+    },
+    {
+      "date": "2026-05-25",
+      "stock": "ITC",
+      "name": "nifty50_25May/nifty50_25May/ITC_25May.csv",
+      "file": "ITC_25May.csv",
+      "bytes": 153779,
+      "sha256": "82bb24a6e0777ccf606a6fa64242b80bcd13fb50dc174634a9bad9e7f004c5b1",
+      "source": "downloaded",
+      "kaggle_total_bytes": 153779
+    },
+    {
+      "date": "2026-05-25",
+      "stock": "LT",
+      "name": "nifty50_25May/nifty50_25May/LT_25May.csv",
+      "file": "LT_25May.csv",
+      "bytes": 154726,
+      "sha256": "e8ee7e0b184f0810f9959ba48e80db3f7b0dc4d693cc671453e606f4d1d60d90",
+      "source": "downloaded",
+      "kaggle_total_bytes": 154726
+    },
+    {
+      "date": "2026-05-25",
+      "stock": "BHARTIARTL",
+      "name": "nifty50_25May/nifty50_25May/BHARTIARTL_25May.csv",
+      "file": "BHARTIARTL_25May.csv",
+      "bytes": 158338,
+      "sha256": "5363e0060f9b4fbd2c2bdef6c6c1c0494542663b054c60544fa205ba993fb87b",
+      "source": "downloaded",
+      "kaggle_total_bytes": 158338
+    },
+    {
+      "date": "2026-05-25",
+      "stock": "AXISBANK",
+      "name": "nifty50_25May/nifty50_25May/AXISBANK_25May.csv",
+      "file": "AXISBANK_25May.csv",
+      "bytes": 156488,
+      "sha256": "61f2b38ac8b5f81cb06bf9e7b5e19af77ba38cf2a47dde310b3144d5ae5dec2d",
+      "source": "downloaded",
+      "kaggle_total_bytes": 156488
+    },
+    {
+      "date": "2026-05-25",
+      "stock": "SBIN",
+      "name": "nifty50_25May/nifty50_25May/SBIN_25May.csv",
+      "file": "SBIN_25May.csv",
+      "bytes": 155673,
+      "sha256": "a2dffc16e3ee729d4a6ba71a7dfe84885034d8f386a1d89cb1895740ee777baa",
+      "source": "downloaded",
+      "kaggle_total_bytes": 155673
+    },
+    {
+      "date": "2026-06-01",
+      "stock": "HDFCBANK",
+      "name": "nifty50_01Jun/nifty50_01Jun/HDFCBANK_01Jun.csv",
+      "file": "HDFCBANK_01Jun.csv",
+      "bytes": 157875,
+      "sha256": "05db7f827ed91a4b346a7fe9adceb0117c64d3059be76d16be976d6fc98cdc30",
+      "source": "cache",
+      "kaggle_total_bytes": 157875
+    },
+    {
+      "date": "2026-06-01",
+      "stock": "RELIANCE",
+      "name": "nifty50_01Jun/nifty50_01Jun/RELIANCE_01Jun.csv",
+      "file": "RELIANCE_01Jun.csv",
+      "bytes": 157820,
+      "sha256": "19b58f3a223f9a8cf7e8cd0a4edd1dc1367520e770201583f3e16abe497f7f99",
+      "source": "cache",
+      "kaggle_total_bytes": 157820
+    },
+    {
+      "date": "2026-06-01",
+      "stock": "ICICIBANK",
+      "name": "nifty50_01Jun/nifty50_01Jun/ICICIBANK_01Jun.csv",
+      "file": "ICICIBANK_01Jun.csv",
+      "bytes": 157954,
+      "sha256": "cf44935b3f23c7e2e71d6755f5cf3677a330077a5f385827f0d25a0f038d2af4",
+      "source": "cache",
+      "kaggle_total_bytes": 157954
+    },
+    {
+      "date": "2026-06-01",
+      "stock": "INFY",
+      "name": "nifty50_01Jun/nifty50_01Jun/INFY_01Jun.csv",
+      "file": "INFY_01Jun.csv",
+      "bytes": 155962,
+      "sha256": "1e137e0b63b501621363b889a2474fb0bfe9bc3a31790bb140f3f9d0fba0aab2",
+      "source": "cache",
+      "kaggle_total_bytes": 155962
+    },
+    {
+      "date": "2026-06-01",
+      "stock": "TCS",
+      "name": "nifty50_01Jun/nifty50_01Jun/TCS_01Jun.csv",
+      "file": "TCS_01Jun.csv",
+      "bytes": 157012,
+      "sha256": "ff8bf94d58e82ce3617ba48996cb829756102fa27953d1b09848af039f5e79ba",
+      "source": "cache",
+      "kaggle_total_bytes": 157012
+    },
+    {
+      "date": "2026-06-01",
+      "stock": "ITC",
+      "name": "nifty50_01Jun/nifty50_01Jun/ITC_01Jun.csv",
+      "file": "ITC_01Jun.csv",
+      "bytes": 154653,
+      "sha256": "29bfb2187c2c9f5d30ba84bb985c90adca4d634a5c39325f25e9ef6e1caacd47",
+      "source": "cache",
+      "kaggle_total_bytes": 154653
+    },
+    {
+      "date": "2026-06-01",
+      "stock": "LT",
+      "name": "nifty50_01Jun/nifty50_01Jun/LT_01Jun.csv",
+      "file": "LT_01Jun.csv",
+      "bytes": 157304,
+      "sha256": "31c77b46650bd5463d818a0e683d04c33ba4f5a880b19943966ddc3c99857807",
+      "source": "cache",
+      "kaggle_total_bytes": 157304
+    },
+    {
+      "date": "2026-06-01",
+      "stock": "BHARTIARTL",
+      "name": "nifty50_01Jun/nifty50_01Jun/BHARTIARTL_01Jun.csv",
+      "file": "BHARTIARTL_01Jun.csv",
+      "bytes": 158889,
+      "sha256": "742d622905e4258cebb9d080768677dd192d7b7f2dc0a98ed8c6b6c06745a64b",
+      "source": "cache",
+      "kaggle_total_bytes": 158889
+    },
+    {
+      "date": "2026-06-01",
+      "stock": "AXISBANK",
+      "name": "nifty50_01Jun/nifty50_01Jun/AXISBANK_01Jun.csv",
+      "file": "AXISBANK_01Jun.csv",
+      "bytes": 158063,
+      "sha256": "bea7b3c4579ac2e7afc9708c04682d00f06228d2e2fdcde596ced4e9473dc29c",
+      "source": "cache",
+      "kaggle_total_bytes": 158063
+    },
+    {
+      "date": "2026-06-01",
+      "stock": "SBIN",
+      "name": "nifty50_01Jun/nifty50_01Jun/SBIN_01Jun.csv",
+      "file": "SBIN_01Jun.csv",
+      "bytes": 157772,
+      "sha256": "cabaf8d0a5d06d3f306d469ae51fb757fa14c03a258f0ecd09eebda219720927",
+      "source": "cache",
+      "kaggle_total_bytes": 157772
+    },
+    {
+      "date": "2026-06-08",
+      "stock": "HDFCBANK",
+      "name": "nifty50_08Jun/nifty50_08Jun/HDFCBANK_08Jun.csv",
+      "file": "HDFCBANK_08Jun.csv",
+      "bytes": 157751,
+      "sha256": "fb142fc6a9ddb8bb3b3003c409b86774325a51ce887e01eca27ae36b54b228c0",
+      "source": "cache",
+      "kaggle_total_bytes": 157751
+    },
+    {
+      "date": "2026-06-08",
+      "stock": "RELIANCE",
+      "name": "nifty50_08Jun/nifty50_08Jun/RELIANCE_08Jun.csv",
+      "file": "RELIANCE_08Jun.csv",
+      "bytes": 157850,
+      "sha256": "90e3b0be10f352afd2dd27e8495db12ee6295189f2ea0d4874b9cd98cfa8f898",
+      "source": "cache",
+      "kaggle_total_bytes": 157850
+    },
+    {
+      "date": "2026-06-08",
+      "stock": "ICICIBANK",
+      "name": "nifty50_08Jun/nifty50_08Jun/ICICIBANK_08Jun.csv",
+      "file": "ICICIBANK_08Jun.csv",
+      "bytes": 157535,
+      "sha256": "e27c541df8b1cb0677eac727a03f0c7eaca4d8f03958fc5ec261509bc0bc64f1",
+      "source": "cache",
+      "kaggle_total_bytes": 157535
+    },
+    {
+      "date": "2026-06-08",
+      "stock": "INFY",
+      "name": "nifty50_08Jun/nifty50_08Jun/INFY_08Jun.csv",
+      "file": "INFY_08Jun.csv",
+      "bytes": 156949,
+      "sha256": "cc6d5bc78559a5fe32dc31d3e22a539018ed0d6b028ce0a83570bdbdbb395574",
+      "source": "cache",
+      "kaggle_total_bytes": 156949
+    },
+    {
+      "date": "2026-06-08",
+      "stock": "TCS",
+      "name": "nifty50_08Jun/nifty50_08Jun/TCS_08Jun.csv",
+      "file": "TCS_08Jun.csv",
+      "bytes": 154347,
+      "sha256": "91385d56151c09a2dfa76e1d084d02402ea5816757cd7273aef731fbb5735721",
+      "source": "cache",
+      "kaggle_total_bytes": 154347
+    },
+    {
+      "date": "2026-06-08",
+      "stock": "ITC",
+      "name": "nifty50_08Jun/nifty50_08Jun/ITC_08Jun.csv",
+      "file": "ITC_08Jun.csv",
+      "bytes": 153276,
+      "sha256": "0dab084476e394ef82c75b0df6d378cce9cf3d7d6b48f5aff29b8f878081d097",
+      "source": "cache",
+      "kaggle_total_bytes": 153276
+    },
+    {
+      "date": "2026-06-08",
+      "stock": "LT",
+      "name": "nifty50_08Jun/nifty50_08Jun/LT_08Jun.csv",
+      "file": "LT_08Jun.csv",
+      "bytes": 157164,
+      "sha256": "939ce146aba1228f87f1e13393237e0253dc340eae9a021350c2ec0e09bd3759",
+      "source": "cache",
+      "kaggle_total_bytes": 157164
+    },
+    {
+      "date": "2026-06-08",
+      "stock": "BHARTIARTL",
+      "name": "nifty50_08Jun/nifty50_08Jun/BHARTIARTL_08Jun.csv",
+      "file": "BHARTIARTL_08Jun.csv",
+      "bytes": 158999,
+      "sha256": "af996577abf62562860ef0356df4ad1a1ea2c76b34a9f4c1e402a62e3010f372",
+      "source": "cache",
+      "kaggle_total_bytes": 158999
+    },
+    {
+      "date": "2026-06-08",
+      "stock": "AXISBANK",
+      "name": "nifty50_08Jun/nifty50_08Jun/AXISBANK_08Jun.csv",
+      "file": "AXISBANK_08Jun.csv",
+      "bytes": 157037,
+      "sha256": "bdee91e146d8e26f06ada376dc71e510f8b5a60c12722ec4405926ab6cb547ed",
+      "source": "cache",
+      "kaggle_total_bytes": 157037
+    },
+    {
+      "date": "2026-06-08",
+      "stock": "SBIN",
+      "name": "nifty50_08Jun/nifty50_08Jun/SBIN_08Jun.csv",
+      "file": "SBIN_08Jun.csv",
+      "bytes": 159875,
+      "sha256": "76833a8c35bd5845578eb1cc8c2faf7b564d5e22eb611cb3506032f1b345066b",
+      "source": "cache",
+      "kaggle_total_bytes": 159875
+    },
+    {
+      "date": "2026-06-15",
+      "stock": "HDFCBANK",
+      "name": "nifty50_15Jun/nifty50_15Jun/HDFCBANK_15Jun.csv",
+      "file": "HDFCBANK_15Jun.csv",
+      "bytes": 158816,
+      "sha256": "59c96f9c217874769d6fc1db3a7b0462dd82a0c637e9dd9d6020f6a88d84fa14",
+      "source": "downloaded",
+      "kaggle_total_bytes": 158816
+    },
+    {
+      "date": "2026-06-15",
+      "stock": "RELIANCE",
+      "name": "nifty50_15Jun/nifty50_15Jun/RELIANCE_15Jun.csv",
+      "file": "RELIANCE_15Jun.csv",
+      "bytes": 154216,
+      "sha256": "737944699eb0f82bb824289e21dac46ad45fbac07840c838b5bf550ec09cd0a0",
+      "source": "downloaded",
+      "kaggle_total_bytes": 154216
+    },
+    {
+      "date": "2026-06-15",
+      "stock": "ICICIBANK",
+      "name": "nifty50_15Jun/nifty50_15Jun/ICICIBANK_15Jun.csv",
+      "file": "ICICIBANK_15Jun.csv",
+      "bytes": 158347,
+      "sha256": "dd05dc8c5bb72cc83d7ff919a9e3a7360438b167bdb7fd5e692038de865e5ad1",
+      "source": "downloaded",
+      "kaggle_total_bytes": 158347
+    },
+    {
+      "date": "2026-06-15",
+      "stock": "INFY",
+      "name": "nifty50_15Jun/nifty50_15Jun/INFY_15Jun.csv",
+      "file": "INFY_15Jun.csv",
+      "bytes": 157104,
+      "sha256": "3f984ff9561f6ac0cd59ae1faf32c8d76b2a389714c8ca53aac8641eceeaed35",
+      "source": "downloaded",
+      "kaggle_total_bytes": 157104
+    },
+    {
+      "date": "2026-06-15",
+      "stock": "TCS",
+      "name": "nifty50_15Jun/nifty50_15Jun/TCS_15Jun.csv",
+      "file": "TCS_15Jun.csv",
+      "bytes": 156776,
+      "sha256": "8a56d1435ae1c5b7242548ce7f96d606033151562dece8b583411cb34fae0eb2",
+      "source": "downloaded",
+      "kaggle_total_bytes": 156776
+    },
+    {
+      "date": "2026-06-15",
+      "stock": "ITC",
+      "name": "nifty50_15Jun/nifty50_15Jun/ITC_15Jun.csv",
+      "file": "ITC_15Jun.csv",
+      "bytes": 152103,
+      "sha256": "e8280197561d0994e87f7c207fd176c78e8c36ab7f9285dd390d18840861cead",
+      "source": "downloaded",
+      "kaggle_total_bytes": 152103
+    },
+    {
+      "date": "2026-06-15",
+      "stock": "LT",
+      "name": "nifty50_15Jun/nifty50_15Jun/LT_15Jun.csv",
+      "file": "LT_15Jun.csv",
+      "bytes": 155121,
+      "sha256": "92d1eadc7aa3b946922c7b055dcd4aa342208b7aa032145767658fade7ed55f2",
+      "source": "downloaded",
+      "kaggle_total_bytes": 155121
+    },
+    {
+      "date": "2026-06-15",
+      "stock": "BHARTIARTL",
+      "name": "nifty50_15Jun/nifty50_15Jun/BHARTIARTL_15Jun.csv",
+      "file": "BHARTIARTL_15Jun.csv",
+      "bytes": 157151,
+      "sha256": "ec35dcf9a02a47772551c1b6da528b24793ef7d76fa45a67cffd5ad7009ff42e",
+      "source": "downloaded",
+      "kaggle_total_bytes": 157151
+    },
+    {
+      "date": "2026-06-15",
+      "stock": "AXISBANK",
+      "name": "nifty50_15Jun/nifty50_15Jun/AXISBANK_15Jun.csv",
+      "file": "AXISBANK_15Jun.csv",
+      "bytes": 158958,
+      "sha256": "9b908bbfcb71e754d3ac28c198a9aada9314ba987ebdfcda3ac752e06080dc31",
+      "source": "downloaded",
+      "kaggle_total_bytes": 158958
+    },
+    {
+      "date": "2026-06-15",
+      "stock": "SBIN",
+      "name": "nifty50_15Jun/nifty50_15Jun/SBIN_15Jun.csv",
+      "file": "SBIN_15Jun.csv",
+      "bytes": 158418,
+      "sha256": "be1eb0c90b3fed5ac823605b898f174c1330881195f853481abfebdab7e76fc0",
+      "source": "downloaded",
+      "kaggle_total_bytes": 158418
+    }
+  ]
+}

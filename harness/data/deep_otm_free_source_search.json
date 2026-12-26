@@ -1,0 +1,53 @@
+{
+  "research": "Deep OTM candidates #8/#9 — free public-source search and bounded entry probes",
+  "research_date": "2026-12-24",
+  "bot_status": "NOT_READY_NOT_APPROVED",
+  "multi_instrument_gate": "NOT_MET",
+  "candidate_8": {
+    "status": "not_independently_verified",
+    "required_input": "authorized ThetaData/P123 coverage for the actual input symbols",
+    "new_genuine_full_backtest": false
+  },
+  "candidate_9": {
+    "status": "unverified_rejected_as_proof_free_source_leads_and_entry_minute_diagnostics_only",
+    "existing_extended_coverage": "29/37 exact contracts through 2026-09-21; 8 claims uncovered",
+    "raw_tick_dataset_dates_found": [
+      "2026-10-05",
+      "2026-10-12",
+      "2026-10-19",
+      "2026-10-26",
+      "2026-11-02",
+      "2026-11-09",
+      "2026-11-16"
+    ],
+    "raw_tick_dataset_not_accessible": [
+      "2026-09-28"
+    ],
+    "target_metadata_contracts": 6,
+    "entry_probes": [
+      {
+        "date": "2026-10-12",
+        "instrument_token": 11421442,
+        "selected_entry_minute_rows": 90,
+        "ledger_start_exact_matches": 3,
+        "ledger_peak_exact_matches": 1,
+        "ledger_exit_exact_matches": 0
+      },
+      {
+        "date": "2026-11-16",
+        "instrument_token": 11621122,
+        "selected_entry_minute_rows": 87,
+        "ledger_start_exact_matches": 4,
+        "ledger_peak_exact_matches": 0,
+        "ledger_exit_exact_matches": 0
+      }
+    ],
+    "warning": "Entry-minute diagnostics are not full-trade validation, causal signal replay, fill proof, or proof of 100% WR. Dataset metadata lot_size 65 conflicts with the source engine LOT_SIZE 75 and requires official NSE verification."
+  },
+  "source_evidence": "backtest/deep_otm/verification_8_9/data/free_source_search.json",
+  "summary_evidence": "backtest/deep_otm/verification_8_9/results/free_source_search_summary.json",
+  "verifier": "python3 backtest/deep_otm/verification_8_9/scripts/verify_free_source_search.py",
+  "raw_market_data_committed": false,
+  "full_exact_contract_replay_completed": false,
+  "causal_signal_exit_fill_cost_validation": "NOT_PASS"
+}

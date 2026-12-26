@@ -1,0 +1,17 @@
+date,day_range_pts,net_change_pts,max_15m_spot_vel,max_dB_dt,reliance_ret,hdfc_ret,corr_rel_hdfc,max_opt_gain_15m,regime,conforms_to_pinning_or_slow_grind
+2026-02-09,89.45,30.05,2.51,0.0116,0.01,-0.2,-0.33,0.0,TIGHT CHOP PINNING (Both factions absorb),True
+2026-03-09,351.45,96.7,11.49,0.0244,1.21,1.35,0.41,0.0,SLOW GRIND (No velocity shock),True
+2026-03-23,264.65,-168.1,10.03,0.0449,0.36,-2.41,-0.05,0.0,SLOW GRIND (No velocity shock),True
+2026-04-06,444.1,267.5,9.63,0.0306,-2.98,2.3,-0.56,0.0,SLOW GRIND (No velocity shock),True
+2026-05-11,190.15,-122.95,5.99,0.0283,-2.66,-0.44,0.43,0.0,TIGHT CHOP PINNING (Both factions absorb),True
+2026-05-18,363.55,240.8,6.48,0.0194,0.53,2.23,0.79,0.0,SLOW GRIND (No velocity shock),True
+2026-05-25,124.4,66.9,3.41,0.0149,0.05,0.84,0.52,0.0,TIGHT CHOP PINNING (Both factions absorb),True
+2026-06-01,281.1,-252.75,4.42,0.0138,-0.73,-0.34,0.65,0.0,SLOW GRIND (No velocity shock),True
+2026-06-08,165.45,1.95,4.58,0.0162,-1.29,-0.35,0.35,0.0,TIGHT CHOP PINNING (Both factions absorb),True
+2026-06-15,183.25,-106.25,4.91,0.0187,-0.09,-1.41,0.82,0.0,TIGHT CHOP PINNING (Both factions absorb),True
+2026-06-22,82.45,-11.05,2.53,0.026,0.52,0.1,0.11,0.0,TIGHT CHOP PINNING (Both factions absorb),True
+2026-07-06,118.55,86.65,2.67,0.0182,1.38,1.94,0.79,0.0,TIGHT CHOP PINNING (Both factions absorb),True
+2026-07-27,115.15,61.05,2.75,0.0127,-0.4,-0.76,0.68,0.0,TIGHT CHOP PINNING (Both factions absorb),True
+2026-08-10,101.65,16.85,6.17,0.0268,-0.14,-0.13,0.51,8.0,TIGHT CHOP PINNING (Both factions absorb),True
+2026-09-07,119.4,-59.25,2.06,0.0114,-0.82,0.04,0.02,3.3,TIGHT CHOP PINNING (Both factions absorb),True
+2026-11-16,157.3,-1.25,5.32,0.0267,-0.08,1.1,-0.09,0.0,TIGHT CHOP PINNING (Both factions absorb),True

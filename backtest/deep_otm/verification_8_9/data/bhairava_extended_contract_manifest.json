@@ -1,0 +1,97 @@
+{
+  "source_url": "https://huggingface.co/datasets/manishbaliii/nifty-options-data/resolve/main/upstox_FINAL_COMPLETE.parquet?download=true",
+  "remote_bytes": 201951644,
+  "remote_rows": 19250778,
+  "remote_row_groups": 19,
+  "remote_lfs_sha256": "a0edf4f83645dbfbb54a5e85ebb62cd2e0706c4db9042cdfe0f2a2df7a583b91",
+  "access": "HTTP range requests for footer and selected row groups/columns; no full-file download",
+  "range_requests": 5,
+  "bytes_downloaded": 39239541,
+  "row_groups_read": [
+    15,
+    16,
+    17,
+    18
+  ],
+  "contracts": [
+    {
+      "file": "2026-07-27_2026-07-28_23850_PE.csv",
+      "date": "2026-07-27",
+      "expiry": "2026-07-28",
+      "strike": 23850,
+      "option_type": "PE",
+      "rows": 375,
+      "remote_row_groups": [
+        15
+      ],
+      "remote_row_idx_min": 16417656,
+      "remote_row_idx_max": 16418030,
+      "compact_csv_sha256": "ea6081caeae6b0fa7274b30407878f6eace04186a112756fb5290e773b4b6f4d",
+      "compact_csv_bytes": 50000
+    },
+    {
+      "file": "2026-08-17_2026-08-18_24400_CE.csv",
+      "date": "2026-08-17",
+      "expiry": "2026-08-18",
+      "strike": 24400,
+      "option_type": "CE",
+      "rows": 385,
+      "remote_row_groups": [
+        16
+      ],
+      "remote_row_idx_min": 17515156,
+      "remote_row_idx_max": 17515540,
+      "compact_csv_sha256": "6f2d2510eb698b56aa6b19fc2a1cb2773b427beacf6a64e46dee4a06ad1ac5bc",
+      "compact_csv_bytes": 51834
+    },
+    {
+      "file": "2026-08-24_2026-08-25_24200_PE.csv",
+      "date": "2026-08-24",
+      "expiry": "2026-08-25",
+      "strike": 24200,
+      "option_type": "PE",
+      "rows": 385,
+      "remote_row_groups": [
+        17
+      ],
+      "remote_row_idx_min": 17915108,
+      "remote_row_idx_max": 17915492,
+      "compact_csv_sha256": "1e0f17f6b25f6ac9f48f551136011287b83003871c2a651bc17b6714e7ccfc03",
+      "compact_csv_bytes": 51789
+    },
+    {
+      "file": "2026-08-31_2026-09-01_24150_CE.csv",
+      "date": "2026-08-31",
+      "expiry": "2026-09-01",
+      "strike": 24150,
+      "option_type": "CE",
+      "rows": 385,
+      "remote_row_groups": [
+        17
+      ],
+      "remote_row_idx_min": 18282961,
+      "remote_row_idx_max": 18283345,
+      "compact_csv_sha256": "68e2f1ed0c31426804371399ef4ee3a368dd55b2793d0467bd21e46d673fb235",
+      "compact_csv_bytes": 51638
+    },
+    {
+      "file": "2026-09-21_2026-09-22_23550_CE.csv",
+      "date": "2026-09-21",
+      "expiry": "2026-09-22",
+      "strike": 23550,
+      "option_type": "CE",
+      "rows": 385,
+      "remote_row_groups": [
+        18
+      ],
+      "remote_row_idx_min": 19234993,
+      "remote_row_idx_max": 19235377,
+      "compact_csv_sha256": "13bbb11b31a95edeee851bb124382d85bc15c4117cbd363583f89975511a87b9",
+      "compact_csv_bytes": 51299
+    }
+  ],
+  "total_contracts": 5,
+  "total_bars": 1915,
+  "raw_contract_csvs_committed": false,
+  "provenance": "Third-party public candles; feed/provenance not independently documented; not official NSE order-book/fill evidence"
+}

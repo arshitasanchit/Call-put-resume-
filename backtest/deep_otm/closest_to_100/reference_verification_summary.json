@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-26",
+  "status": "RESEARCH_ONLY",
+  "memory_log": "memory/2026-12-26/reference-verification-ranking.md",
+  "ranking": [
+    {
+      "rank": 1,
+      "candidate": "options-lab 0.75% expiry put",
+      "scenario": "calm/range-bound expiry days",
+      "result": "independent rissin 76/79 wins (96.2% WR), +INR 36107.50 quoted; full cache 97.65% WR",
+      "status": "strongest risk-adjusted research candidate; naked short put, unbounded loss"
+    },
+    {
+      "rank": 2,
+      "candidate": "options-lab 1% expiry put",
+      "scenario": "highest-WR candidate with tail-risk acceptance",
+      "result": "independent rissin 79/79 wins (100% WR), +INR 25541.41 quoted / +INR 26457.52 roll; full cache quoted 99.41%, roll 100%",
+      "status": "highest WR but cost-model/sample sensitive; naked short put"
+    },
+    {
+      "rank": 3,
+      "candidate": "max-pain call write",
+      "scenario": "calm monthly market",
+      "result": "GitHub 60 trades, 98.33% WR, +INR 35470.70; corrected rissin subset: 19/19 wins, +INR 15565.88 fixed65 net, 16/19 max-pain/strike matches; full 60 not proven",
+      "status": "bounded 19-trade subset; naked call unlimited loss"
+    },
+    {
+      "rank": 4,
+      "candidate": "Quantsapp max-pain monthly",
+      "scenario": "latest calm monthly expiry",
+      "result": "12 trades, 100% WR, +INR 10580 before costs / +INR 9990 after costs; independent 9/9 wins",
+      "status": "partial; last 3 trades missing"
+    },
+    {
+      "rank": 5,
+      "candidate": "expiry-day Rs1 far-OTM selling",
+      "scenario": "quiet expiry sessions",
+      "result": "published 52 trades, 96% gross WR, +INR 6299 before / +INR 1563 after costs; independent original-rule replay through 2026-07-21: 41 trades, 39 gross wins (95.12%), +INR 4647.50 gross / +INR 321.32 net",
+      "status": "partial and source/timestamp-sensitive; last 10 expiry days missing"
+    },
+    {
+      "rank": 6,
+      "candidate": "wide weekly condor",
+      "scenario": "range-bound weeks",
+      "result": "GitHub 232 trades, 90.95% WR; restored raw replay: 153 trades, 91.50% net WR, +INR 10442.03; 150 overlapping trades match strikes and exit reasons",
+      "status": "bounded causal-rule replay; full causal verification incomplete"
+    },
+    {
+      "rank": 7,
+      "candidate": "last-30-minute OTM selling",
+      "scenario": "research only",
+      "result": "published 96% gross WR, +INR 2143 before costs / -INR 2604 after costs; independent original-rule replay through 2026-07-21: 42 trades, 40 gross wins (95.24%), +INR 1248 gross but -INR 3119.04 net",
+      "status": "rejected as profitable after-cost strategy; bounded replay confirms cost problem"
+    },
+    {
+      "rank": 8,
+      "candidate": "Heston ATM option buying",
+      "scenario": "research only",
+      "result": "four sessions entry prices within INR 0.40; 2026-07-14 PE blended points 24.35 vs CSV 18.64",
+      "status": "unverified; full 29/29 claim not proven"
+    },
+    {
+      "rank": 9,
+      "candidate": "TradeEasyWithMe",
+      "scenario": "research only",
+      "result": "47/48 profitable months = 97.92% monthly aggregate, not trade-level WR",
+      "status": "unverified; no causal rules/raw trades"
+    },
+    {
+      "rank": 10,
+      "candidate": "YouTube 100% claims",
+      "scenario": "do not rely as proof",
+      "result": "official pages/comments but no raw rules/data; comments include losses",
+      "status": "unverified/contradicted"
+    },
+    {
+      "rank": 11,
+      "candidate": "deep OTM/HLLP option buying",
+      "scenario": "not selectable yet",
+      "result": "no verified 95-100% candidate found",
+      "status": "unverified"
+    }
+  ],
+  "key_results": {
+    "options_lab_full_cache": {
+      "sessions": 170,
+      "otm_075_quoted_fixed65": {
+        "wins": 166,
+        "win_rate_pct": 97.65,
+        "net_inr_repo_cli": 67042,
+        "net_inr_independent_spot": 67910.35
+      },
+      "otm_100_roll_fixed65": {
+        "wins": 170,
+        "win_rate_pct": 100.0,
+        "net_inr": 46004
+      },
+      "otm_100_quoted_fixed65": {
+        "wins": 169,
+        "win_rate_pct": 99.41,
+        "net_inr": 44065
+      },
+      "otm_100_quoted_dated_lots": {
+        "wins": 167,
+        "win_rate_pct": 98.24,
+        "net_inr": 33905
+      }
+    },
+    "options_lab_independent_rissin": {
+      "covered_sessions": 79,
+      "skipped": "2024-12-26 thin chain",
+      "otm_075_quoted": {
+        "wins": 76,
+        "win_rate_pct": 96.2,
+        "net_inr": 36107.5,
+        "holdout_wins": 29,
+        "holdout_sessions": 30
+      },
+      "otm_100_quoted": {
+        "wins": 79,
+        "win_rate_pct": 100.0,
+        "net_inr": 25541.41,
+        "holdout_wins": 30,
+        "holdout_sessions": 30
+      },
+      "otm_100_roll": {
+        "wins": 79,
+        "win_rate_pct": 100.0,
+        "net_inr": 26457.52,
+        "holdout_wins": 30,
+        "holdout_sessions": 30
+      }
+    },
+    "wide_weekly_condor_raw_quote_check": {
+      "fully_quoted_trades": 75,
+      "selected_trades": 77,
+      "wins": 68,
+      "win_rate_pct": 90.67,
+      "net_inr": 31766.82,
+      "entry_exact_matches": 16,
+      "exit_exact_matches": 64,
+      "note": "not a full causal replay"
+    },
+    "heston_crosscheck": {
+      "sessions": 4,
+      "entry_price_max_abs_diff_inr": 0.4,
+      "material_mismatch": "2026-07-14 PE blended points 24.35 vs CSV 18.64",
+      "status": "unverified"
+    },
+    "reference_replay_expansion": {
+      "wide_weekly_condor_restored": "153 trades; 91.5033% net WR; +INR 10442.03; 150 overlapping trades with strike/exit-reason agreement; not full verification",
+      "rs1_original_rule": "41 trades through 2026-07-21; 39 gross/net wins (95.122%); +INR 4647.50 gross / +INR 321.32 net; 10 reference dates missing",
+      "last30_original_rule": "42 trades through 2026-07-21; 40 gross wins (95.238%) but 1 net win; +INR 1248 gross / -INR 3119.04 net",
+      "maxpain_corrected_subset": "19 evaluable trades; 19/19 wins; +INR 15565.88 fixed65 net; 16/19 causal max-pain/strike matches; full 60 not replayed"
+    }
+  },
+  "gates": {
+    "bot_status": "NOT_READY_NOT_APPROVED",
+    "multi_instrument_gate": "NOT_MET"
+  },
+  "raw_data_policy": "Raw market data remains in /tmp; only compact derived evidence is repo-durable.",
+  "expansion_evidence": "backtest/deep_otm/closest_to_100/reference_replay_expansion/README.md",
+  "expansion_summary": "backtest/deep_otm/closest_to_100/reference_replay_expansion/reference_replay_expansion_summary.json"
+}

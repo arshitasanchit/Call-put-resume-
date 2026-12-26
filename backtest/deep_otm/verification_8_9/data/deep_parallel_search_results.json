@@ -1,0 +1,3521 @@
+[
+  {
+    "id": "hf-01",
+    "kind": "hf_search",
+    "query": "nifty options 2026",
+    "url": "https://huggingface.co/api/datasets?search=nifty%20options%202026&limit=100",
+    "endpoint": null,
+    "http_status": "200",
+    "bytes": 2,
+    "count": 0,
+    "items": [],
+    "seconds": 0.34
+  },
+  {
+    "id": "hf-02",
+    "kind": "hf_search",
+    "query": "nifty option chain",
+    "url": "https://huggingface.co/api/datasets?search=nifty%20option%20chain&limit=100",
+    "endpoint": null,
+    "http_status": "200",
+    "bytes": 2,
+    "count": 0,
+    "items": [],
+    "seconds": 0.4
+  },
+  {
+    "id": "hf-03",
+    "kind": "hf_search",
+    "query": "nifty intraday options",
+    "url": "https://huggingface.co/api/datasets?search=nifty%20intraday%20options&limit=100",
+    "endpoint": null,
+    "http_status": "200",
+    "bytes": 2,
+    "count": 0,
+    "items": [],
+    "seconds": 0.4
+  },
+  {
+    "id": "hf-04",
+    "kind": "hf_search",
+    "query": "zerodha options",
+    "url": "https://huggingface.co/api/datasets?search=zerodha%20options&limit=100",
+    "endpoint": null,
+    "http_status": "200",
+    "bytes": 2,
+    "count": 0,
+    "items": [],
+    "seconds": 0.41
+  },
+  {
+    "id": "hf-05",
+    "kind": "hf_search",
+    "query": "upstox intraday NIFTY",
+    "url": "https://huggingface.co/api/datasets?search=upstox%20intraday%20NIFTY&limit=100",
+    "endpoint": null,
+    "http_status": "200",
+    "bytes": 2,
+    "count": 0,
+    "items": [],
+    "seconds": 0.72
+  },
+  {
+    "id": "hf-08",
+    "kind": "hf_search",
+    "query": "NSE options 2026",
+    "url": "https://huggingface.co/api/datasets?search=NSE%20options%202026&limit=100",
+    "endpoint": null,
+    "http_status": "200",
+    "bytes": 2,
+    "count": 0,
+    "items": [],
+    "seconds": 0.32
+  },
+  {
+    "id": "hf-07",
+    "kind": "hf_search",
+    "query": "nifty50 stocks 1min",
+    "url": "https://huggingface.co/api/datasets?search=nifty50%20stocks%201min&limit=100",
+    "endpoint": null,
+    "http_status": "200",
+    "bytes": 2,
+    "count": 0,
+    "items": [],
+    "seconds": 0.41
+  },
+  {
+    "id": "hf-06",
+    "kind": "hf_search",
+    "query": "india index options",
+    "url": "https://huggingface.co/api/datasets?search=india%20index%20options&limit=100",
+    "endpoint": null,
+    "http_status": "200",
+    "bytes": 13923,
+    "count": 11,
+    "items": [
+      {
+        "id": "thetrademarkk/india-index-options-1m",
+        "gated": false,
+        "lastModified": "2026-07-12T18:21:26.000Z"
+      },
+      {
+        "id": "codepyx23/india-index-options-1m",
+        "gated": false,
+        "lastModified": "2026-09-08T19:30:45.000Z"
+      },
+      {
+        "id": "professorRakesh/india-index-options-1m",
+        "gated": false,
+        "lastModified": "2026-11-06T14:08:43.000Z"
+      },
+      {
+        "id": "hariballabh/india-index-options-1m",
+        "gated": false,
+        "lastModified": "2026-11-06T20:50:03.000Z"
+      },
+      {
+        "id": "RahulRao44/india-index-options-1m",
+        "gated": false,
+        "lastModified": "2026-11-15T21:08:18.000Z"
+      },
+      {
+        "id": "bsakash137/india-index-options-1m",
+        "gated": false,
+        "lastModified": "2026-11-17T16:49:04.000Z"
+      },
+      {
+        "id": "bheekharam005/india-index-options-1m",
+        "gated": false,
+        "lastModified": "2026-12-03T14:11:56.000Z"
+      },
+      {
+        "id": "Dhanush287/india-index-options-1m",
+        "gated": false,
+        "lastModified": "2026-12-04T14:23:10.000Z"
+      },
+      {
+        "id": "Ashishkumarchauhan/india-index-options-1m",
+        "gated": false,
+        "lastModified": "2026-12-06T08:47:50.000Z"
+      },
+      {
+        "id": "sarVesh1233/india-index-options-1m",
+        "gated": false,
+        "lastModified": "2026-12-06T19:41:30.000Z"
+      },
+      {
+        "id": "YuktK86/india-index-options-1m",
+        "gated": false,
+        "lastModified": "2026-12-09T11:00:33.000Z"
+      }
+    ],
+    "seconds": 0.75
+  },
+  {
+    "id": "github-03",
+    "kind": "github_search",
+    "query": "nifty intraday options 1minute",
+    "url": null,
+    "endpoint": null,
+    "http_status": 0,
+    "bytes": 5741,
+    "total_count": 1,
+    "items": [
+      {
+        "name": "sachinmore57/Straddle-Backtest",
+        "url": "https://github.com/sachinmore57/Straddle-Backtest",
+        "description": "Intraday Options Straddlle Backtstin on 1minute Bank Nifty Options.",
+        "updated_at": "2024-07-16T07:51:23Z"
+      }
+    ],
+    "seconds": 0.9
+  },
+  {
+    "id": "github-02",
+    "kind": "github_search",
+    "query": "nifty option chain parquet",
+    "url": null,
+    "endpoint": null,
+    "http_status": 0,
+    "bytes": 5774,
+    "total_count": 1,
+    "items": [
+      {
+        "name": "manojvermamv/oa-recorder",
+        "url": "https://github.com/manojvermamv/oa-recorder",
+        "description": "Records OpenAlgo market data (ticks, depth, option chain, Greeks, OHLCV with OI) to Parquet, every trading day.",
+        "updated_at": "2026-11-16T12:54:40Z"
+      }
+    ],
+    "seconds": 1.01
+  },
+  {
+    "id": "hf-09",
+    "kind": "hf_search",
+    "query": "NIFTY November 2026",
+    "url": "https://huggingface.co/api/datasets?search=NIFTY%20November%202026&limit=100",
+    "endpoint": null,
+    "http_status": "200",
+    "bytes": 2,
+    "count": 0,
+    "items": [],
+    "seconds": 0.61
+  },
+  {
+    "id": "hf-10",
+    "kind": "hf_search",
+    "query": "option chain parquet",
+    "url": "https://huggingface.co/api/datasets?search=option%20chain%20parquet&limit=100",
+    "endpoint": null,
+    "http_status": "200",
+    "bytes": 2,
+    "count": 0,
+    "items": [],
+    "seconds": 0.63
+  },
+  {
+    "id": "hf-11",
+    "kind": "hf_search",
+    "query": "nifty raw ticks",
+    "url": "https://huggingface.co/api/datasets?search=nifty%20raw%20ticks&limit=100",
+    "endpoint": null,
+    "http_status": "200",
+    "bytes": 2,
+    "count": 0,
+    "items": [],
+    "seconds": 0.33
+  },
+  {
+    "id": "hf-12",
+    "kind": "hf_search",
+    "query": "stock options historical quotes",
+    "url": "https://huggingface.co/api/datasets?search=stock%20options%20historical%20quotes&limit=100",
+    "endpoint": null,
+    "http_status": "200",
+    "bytes": 2,
+    "count": 0,
+    "items": [],
+    "seconds": 0.34
+  },
+  {
+    "id": "github-01",
+    "kind": "github_search",
+    "query": "nifty options 2026",
+    "url": null,
+    "endpoint": null,
+    "http_status": 0,
+    "bytes": 63739,
+    "total_count": 19,
+    "items": [
+      {
+        "name": "Ved-Aghera-15/dhan-nifty-sensex-options-1min",
+        "url": "https://github.com/Ved-Aghera-15/dhan-nifty-sensex-options-1min",
+        "description": "Free NIFTY and SENSEX options 1-minute candles (Nov 2021 - Nov 2026) from the DhanHQ Data API, shared for backtesting",
+        "updated_at": "2026-12-15T13:09:16Z"
+      },
+      {
+        "name": "mimran-khan/deltaforge",
+        "url": "https://github.com/mimran-khan/deltaforge",
+        "description": "\ud83c\udfc1 Archived \u2014 Autonomous Nifty options trading system. 228 trades, +222% return (paper). Jun\u2013Oct 2026.",
+        "updated_at": "2026-10-19T20:50:47Z"
+      },
+      {
+        "name": "ArunAed7/nifty-orb-options",
+        "url": "https://github.com/ArunAed7/nifty-orb-options",
+        "description": "NIFTY ORB options backtester: signal-based hedged spreads, Pure ORB, multi-leg P&L and bundled 2021-2026 data",
+        "updated_at": "2026-11-02T14:01:17Z"
+      },
+      {
+        "name": "afk-robin/nifty50_ism_2026",
+        "url": "https://github.com/afk-robin/nifty50_ism_2026",
+        "description": "Implementation of the Iterative Sort\u2011Mix algorithm for Nifty\u202f50 basket options. Complete pipeline: SABR marginals, sample rearrangement, local volatility calibration, Monte Carlo pricing. MSc research project \u2014 reveals symmetry\u2011assumption limitations in sector\u2011clustered indices.",
+        "updated_at": "2026-05-08T05:07:12Z"
+      },
+      {
+        "name": "HR7608/nifty-iv-surface-reconstruction",
+        "url": "https://github.com/HR7608/nifty-iv-surface-reconstruction",
+        "description": "NIFTY Options Implied Volatility Surface Reconstruction \u2014 FinClub IIT Roorkee Open Project 2026",
+        "updated_at": "2026-06-06T14:18:31Z"
+      },
+      {
+        "name": "tanishkkumar466/21-02-2026-nifty-option-buying-failed-backtest-",
+        "url": "https://github.com/tanishkkumar466/21-02-2026-nifty-option-buying-failed-backtest-",
+        "description": "OPTIONS BACKTEST  \u2014  55 EMA + VWAP + CPR  (VECTORIZED v4)   Instrument  : Nifty 50 Options (CE / PE)   Timeframe   : 1-min data  \u2192  5-min signals   Data Source : NIFTY50_1MIN_ALL_OPTIONS.csv (Zerodha Kite)",
+        "updated_at": "2026-12-11T19:55:23Z"
+      },
+      {
+        "name": "PiyaSolanki/nifty-iv-surface-prediction-",
+        "url": "https://github.com/PiyaSolanki/nifty-iv-surface-prediction-",
+        "description": "NIFTY50 Options Implied Volatility Surface Reconstruction \u2014 Finance Club IIT Roorkee Open Project 2026",
+        "updated_at": "2026-06-05T19:50:51Z"
+      },
+      {
+        "name": "Vspatil254/NIFTY-SENSEX-Systematic-Options-Backtester_",
+        "url": "https://github.com/Vspatil254/NIFTY-SENSEX-Systematic-Options-Backtester_",
+        "description": "Multi-year (2021\u20132026) quantitative research and event-driven backtesting engine for NIFTY & SENSEX weekly ATM straddles, 0-DTE/multi-DTE regime filtering, and Indian statutory cost modeling.",
+        "updated_at": "2026-12-10T16:43:00Z"
+      },
+      {
+        "name": "myawshome259-a11y/nifty-options-1min-historical-data",
+        "url": "https://github.com/myawshome259-a11y/nifty-options-1min-historical-data",
+        "description": "NIFTY options 1-minute historical data sample: 508,011 rows, 15-17 Sep 2026, Parquet + CSV, with schema and Python/DuckDB quickstart. Full packs at optionsdata.shop",
+        "updated_at": "2026-12-21T06:49:56Z"
+      },
+      {
+        "name": "myawshome259-a11y/nifty-options-1sec-historical-data",
+        "url": "https://github.com/myawshome259-a11y/nifty-options-1sec-historical-data",
+        "description": "NIFTY options 1-second historical data sample: 829,582 rows, 10 Sep 2026, options + spot, Parquet, with schema and Python/DuckDB quickstart. Full packs at optionsdata.shop",
+        "updated_at": "2026-12-21T06:50:12Z"
+      }
+    ],
+    "seconds": 1.18
+  },
+  {
+    "id": "github-04",
+    "kind": "github_search",
+    "query": "zerodha options data",
+    "url": null,
+    "endpoint": null,
+    "http_status": 0,
+    "bytes": 62905,
+    "total_count": 19,
+    "items": [
+      {
+        "name": "vikassharma545/Historical-Market-data-From-Zerodha",
+        "url": "https://github.com/vikassharma545/Historical-Market-data-From-Zerodha",
+        "description": "pyzdata: download historical and intraday stock, index and options data from Zerodha. Python library, CLI and web app. NSE, BSE, NFO, MCX.",
+        "updated_at": "2026-12-19T09:02:40Z"
+      },
+      {
+        "name": "deshwalmahesh/NSE-Stock-Scanner",
+        "url": "https://github.com/deshwalmahesh/NSE-Stock-Scanner",
+        "description": "National Stock Exchange (NSE), India based Stock screener program. Supports Live Data, Swing / Momentum Trading, Intraday Trading, Connect to online brokers as Zerodha Kite, Risk Management, Emotion Control, Screening, Strategies, Backtesting, Automatic Stock Downloading after closing, live free day trading data and much more",
+        "updated_at": "2026-12-19T16:40:45Z"
+      },
+      {
+        "name": "wesley1001/Agentic_FnO_Trader",
+        "url": "https://github.com/wesley1001/Agentic_FnO_Trader",
+        "description": "\ud83e\udd16 AI-Powered F&O Trading System  Fast-track analysis with market regime detection for Indian options trading. Features premium selling strategies (short strangles, iron condors), ultra-conservative position management, and pre-market global data analysis. Built with CrewAI, Python 3.12, and Zerodha Kite Connect.  \u26a0\ufe0f Educational use only",
+        "updated_at": "2025-08-11T01:38:51Z"
+      },
+      {
+        "name": "sebastiansandeshkj-ops/claude-zerodha-options-trader",
+        "url": "https://github.com/sebastiansandeshkj-ops/claude-zerodha-options-trader",
+        "description": "Copilot-powered Claude Zerodha integration for options trading with hedge learning from historical data",
+        "updated_at": "2026-09-02T16:36:24Z"
+      },
+      {
+        "name": "Pranav-Jannu/Zerodha-Trade-Analytics-Dashboard",
+        "url": "https://github.com/Pranav-Jannu/Zerodha-Trade-Analytics-Dashboard",
+        "description": "Python script to clean data for option trades in zerodha",
+        "updated_at": "2024-10-15T11:20:50Z"
+      },
+      {
+        "name": "sivakannang/md_analytics",
+        "url": "https://github.com/sivakannang/md_analytics",
+        "description": "Market-data and options analytics platform on Zerodha Kite: C++23 multi-process engine + React web app",
+        "updated_at": "2026-10-24T02:33:27Z"
+      },
+      {
+        "name": "binilnx-code/Zerodha_Trading_Agent",
+        "url": "https://github.com/binilnx-code/Zerodha_Trading_Agent",
+        "description": "AI-assisted trading signal system for NIFTY, SENSEX, Crude Oil and Natural Gas options. Uses Zerodha Kite market data and local Qwen AI to review setups, deliver concise Telegram alerts, and monitor targets, stop-losses and reversal risks. Built for user-controlled manual trading.",
+        "updated_at": "2026-09-21T14:38:10Z"
+      },
+      {
+        "name": "tanishkkumar466/21-02-2026-nifty-option-buying-failed-backtest-",
+        "url": "https://github.com/tanishkkumar466/21-02-2026-nifty-option-buying-failed-backtest-",
+        "description": "OPTIONS BACKTEST  \u2014  55 EMA + VWAP + CPR  (VECTORIZED v4)   Instrument  : Nifty 50 Options (CE / PE)   Timeframe   : 1-min data  \u2192  5-min signals   Data Source : NIFTY50_1MIN_ALL_OPTIONS.csv (Zerodha Kite)",
+        "updated_at": "2026-12-11T19:55:23Z"
+      },
+      {
+        "name": "akshaypandekar13/kite-quant-toolkit",
+        "url": "https://github.com/akshaypandekar13/kite-quant-toolkit",
+        "description": "Zerodha Kite Connect & NSE trading infrastructure: data pipelines, live depth recorder, options analytics, cost models and pre-registered backtests (portfolio)",
+        "updated_at": "2026-10-31T23:42:29Z"
+      },
+      {
+        "name": "shankarpandala/ml4t-india",
+        "url": "https://github.com/shankarpandala/ml4t-india",
+        "description": "Pre-alpha Python extension of ML4T for Indian markets, integrating Zerodha Kite, NSE/BSE data, options analytics, backtesting, and broker execution.",
+        "updated_at": "2026-11-05T22:33:21Z"
+      }
+    ],
+    "seconds": 1.23
+  },
+  {
+    "id": "hf-13",
+    "kind": "hf_search",
+    "query": "NIFTY options October 2026",
+    "url": "https://huggingface.co/api/datasets?search=NIFTY%20options%20October%202026&limit=100",
+    "endpoint": null,
+    "http_status": "200",
+    "bytes": 2,
+    "count": 0,
+    "items": [],
+    "seconds": 0.58
+  },
+  {
+    "id": "hf-14",
+    "kind": "hf_search",
+    "query": "NIFTY options September 2026",
+    "url": "https://huggingface.co/api/datasets?search=NIFTY%20options%20September%202026&limit=100",
+    "endpoint": null,
+    "http_status": "200",
+    "bytes": 2,
+    "count": 0,
+    "items": [],
+    "seconds": 0.58
+  },
+  {
+    "id": "kaggle-01",
+    "kind": "kaggle_search",
+    "query": "nifty options 2026",
+    "url": "https://www.kaggle.com/api/v1/datasets/list?search=nifty%20options%202026&page_size=50",
+    "endpoint": null,
+    "http_status": "200",
+    "bytes": 65333,
+    "count": 20,
+    "items": [
+      {
+        "ref": "pawanmali/nifty-banknifty-options-eod-2020-2026",
+        "title": "NIFTY & BANKNIFTY Options EOD 2020-2026",
+        "subtitle": "6.0M option-chain rows with the index close already joined",
+        "totalBytes": 80532483
+      },
+      {
+        "ref": "debashis74017/nifty-50-minute-data",
+        "title": "NSE - Nifty 50 Index Minute data (2015 to 2026)",
+        "subtitle": "Nifty 50 index (OHLC) data for 1min and Daily data - Weekly Updated",
+        "totalBytes": 874033380
+      },
+      {
+        "ref": "npartha/nifty-50-weekly-options-1-minute-ohlcv-oi",
+        "title": "NIFTY 50 weekly options: 1-minute OHLCV + OI",
+        "subtitle": "1-min OHLCV + open interest for NIFTY 50 weekly options (CE/PE), 2024-2026",
+        "totalBytes": 47970678
+      },
+      {
+        "ref": "pariminikhil/nifty-option-chain-3-oct-24-to-24-mar-26",
+        "title": "NIFTY OPTION CHAIN - 3-Oct-24 to 24-Mar-26",
+        "subtitle": "NIFTY OPTION CHAIN HISTORICAL DATA - OHLC | OI | VOLUME & GREEKS",
+        "totalBytes": 1708053939
+      },
+      {
+        "ref": "pawanmali/nifty-banknifty-index-history-india-vix",
+        "title": "NIFTY & BANKNIFTY Index History + India VIX",
+        "subtitle": "Daily, hourly and 1-minute index bars, futures, and India VIX",
+        "totalBytes": 10360905
+      },
+      {
+        "ref": "rahultr1/nifty-options-chain-2024-to-2026",
+        "title": "NIFTY OPTIONS CHAIN 2024 TO 2026",
+        "subtitle": "",
+        "totalBytes": 247355612
+      },
+      {
+        "ref": "kalyan197/nifty50-stocks1999-2026-daily-ohlcv-and-fundamentals",
+        "title": "Nifty50 Stocks(1999-2026) Daily OHLCV&Fundamentals",
+        "subtitle": "",
+        "totalBytes": 24409673
+      },
+      {
+        "ref": "ahaanverma00/nifty-500-and-india-vix-daily-data-2010-2026",
+        "title": "NIFTY 500 & India VIX Daily Data 2010-2026",
+        "subtitle": "Daily OHLCV for India's broad market index and volatility gauge",
+        "totalBytes": 162840
+      },
+      {
+        "ref": "rahultr1/nifty-options-weekly-1min-2025-01-01-to-2026-07-25",
+        "title": "nifty options weekly 1min 2025-01-01 to 2026-07-25",
+        "subtitle": "",
+        "totalBytes": 339906867
+      },
+      {
+        "ref": "djjain21/nse-bse-and-mcx-f-and-o-historical-data-1-min-and-tick",
+        "title": "NSE MCX Futures and options Historical Data ",
+        "subtitle": "High-precision OHLCV and market depth datasets for Indian derivatives backtestin",
+        "totalBytes": 330980
+      },
+      {
+        "ref": "amogharyan10/nifty-daily-options-data-apr-2026",
+        "title": "NIFTY daily options data(-Jun 2026)",
+        "subtitle": "",
+        "totalBytes": 157201525
+      },
+      {
+        "ref": "teddykayal/nse-nifty-options-tracked-on-16-04-2026",
+        "title": "NSE Nifty Options tracked on 16-04-2026",
+        "subtitle": "",
+        "totalBytes": 265599417
+      },
+      {
+        "ref": "optionsdatashop/indian-index-options-data-samples",
+        "title": "Indian Index Options Samples: NIFTY to SENSEX",
+        "subtitle": "NIFTY, BANKNIFTY, SENSEX, FINNIFTY 1-min and 1-sec options, Parquet + CSV",
+        "totalBytes": 29665970
+      },
+      {
+        "ref": "optionsdatashop/nifty-options-1sec-historical-data",
+        "title": "NIFTY Options 1-Sec Historical Data Sample",
+        "subtitle": "NIFTY options + spot 1-second: 829,582 rows in 3 Parquet + 1 CSV files",
+        "totalBytes": 7129559
+      },
+      {
+        "ref": "optionsdatashop/nifty-options-1min-historical-data",
+        "title": "NIFTY Options 1-Min Historical Data Sample",
+        "subtitle": "NIFTY options 1-minute: 508,011 rows in 9 Parquet + 9 CSV files",
+        "totalBytes": 13198488
+      },
+      {
+        "ref": "mvignesh2k19/nifty50-swing-research-panel",
+        "title": "Nifty 50 Swing Research Panel (2015-2026)",
+        "subtitle": "Daily Nifty 50 stock features: volume profile, futures OI, option gamma/skew",
+        "totalBytes": 196911514
+      },
+      {
+        "ref": "vaibhav9401/nifty-raw-ticks-2026-10-08",
+        "title": "NIFTY raw ticks 2026-10-08",
+        "subtitle": "Full-mode tick data, NIFTY options, 2026-10-08",
+        "totalBytes": 382280745
+      },
+      {
+        "ref": "vaibhav9401/nifty-raw-ticks-2026-10-07",
+        "title": "NIFTY raw ticks 2026-10-07",
+        "subtitle": "Full-mode tick data, NIFTY options, 2026-10-07",
+        "totalBytes": 371056002
+      },
+      {
+        "ref": "vaibhav9401/nifty-raw-ticks-2026-10-06",
+        "title": "NIFTY raw ticks 2026-10-06",
+        "subtitle": "Full-mode tick data, NIFTY options, 2026-10-06",
+        "totalBytes": 0
+      },
+      {
+        "ref": "vaibhav9401/nifty-raw-ticks-2026-10-05",
+        "title": "NIFTY raw ticks 2026-10-05",
+        "subtitle": "Full-mode tick data, NIFTY options, 2026-10-05",
+        "totalBytes": 422021145
+      }
+    ],
+    "seconds": 0.52
+  },
+  {
+    "id": "kaggle-03",
+    "kind": "kaggle_search",
+    "query": "nifty intraday options",
+    "url": "https://www.kaggle.com/api/v1/datasets/list?search=nifty%20intraday%20options&page_size=50",
+    "endpoint": null,
+    "http_status": "200",
+    "bytes": 22407,
+    "count": 5,
+    "items": [
+      {
+        "ref": "djjain21/nse-bse-and-mcx-f-and-o-historical-data-1-min-and-tick",
+        "title": "NSE MCX Futures and options Historical Data ",
+        "subtitle": "High-precision OHLCV and market depth datasets for Indian derivatives backtestin",
+        "totalBytes": 330980
+      },
+      {
+        "ref": "pawanmali/nifty-banknifty-index-history-india-vix",
+        "title": "NIFTY & BANKNIFTY Index History + India VIX",
+        "subtitle": "Daily, hourly and 1-minute index bars, futures, and India VIX",
+        "totalBytes": 10360905
+      },
+      {
+        "ref": "kalyan197/nifty50-stocks1999-2026-daily-ohlcv-and-fundamentals",
+        "title": "Nifty50 Stocks(1999-2026) Daily OHLCV&Fundamentals",
+        "subtitle": "",
+        "totalBytes": 24409673
+      },
+      {
+        "ref": "mvignesh2k19/nifty50-swing-research-panel",
+        "title": "Nifty 50 Swing Research Panel (2015-2026)",
+        "subtitle": "Daily Nifty 50 stock features: volume profile, futures OI, option gamma/skew",
+        "totalBytes": 196911514
+      },
+      {
+        "ref": "pawanmali/nifty-banknifty-options-eod-2020-2026",
+        "title": "NIFTY & BANKNIFTY Options EOD 2020-2026",
+        "subtitle": "6.0M option-chain rows with the index close already joined",
+        "totalBytes": 80532483
+      }
+    ],
+    "seconds": 0.44
+  },
+  {
+    "id": "kaggle-02",
+    "kind": "kaggle_search",
+    "query": "nifty option chain parquet",
+    "url": "https://www.kaggle.com/api/v1/datasets/list?search=nifty%20option%20chain%20parquet&page_size=50",
+    "endpoint": null,
+    "http_status": "200",
+    "bytes": 20172,
+    "count": 4,
+    "items": [
+      {
+        "ref": "pawanmali/nifty-banknifty-options-eod-2020-2026",
+        "title": "NIFTY & BANKNIFTY Options EOD 2020-2026",
+        "subtitle": "6.0M option-chain rows with the index close already joined",
+        "totalBytes": 80532483
+      },
+      {
+        "ref": "pawanmali/nifty-intraday-option-chain-snapshots",
+        "title": "NIFTY Intraday Option Chain with Bid-Ask",
+        "subtitle": "1.2M quoted option rows over 25 sessions, caveats included",
+        "totalBytes": 22808858
+      },
+      {
+        "ref": "pawanmali/nifty-banknifty-index-history-india-vix",
+        "title": "NIFTY & BANKNIFTY Index History + India VIX",
+        "subtitle": "Daily, hourly and 1-minute index bars, futures, and India VIX",
+        "totalBytes": 10360905
+      },
+      {
+        "ref": "mvignesh2k19/nifty50-swing-research-panel",
+        "title": "Nifty 50 Swing Research Panel (2015-2026)",
+        "subtitle": "Daily Nifty 50 stock features: volume profile, futures OI, option gamma/skew",
+        "totalBytes": 196911514
+      }
+    ],
+    "seconds": 0.5
+  },
+  {
+    "id": "kaggle-04",
+    "kind": "kaggle_search",
+    "query": "zerodha options data",
+    "url": "https://www.kaggle.com/api/v1/datasets/list?search=zerodha%20options%20data&page_size=50",
+    "endpoint": null,
+    "http_status": "200",
+    "bytes": 7685,
+    "count": 2,
+    "items": [
+      {
+        "ref": "djjain21/nse-bse-and-mcx-f-and-o-historical-data-1-min-and-tick",
+        "title": "NSE MCX Futures and options Historical Data ",
+        "subtitle": "High-precision OHLCV and market depth datasets for Indian derivatives backtestin",
+        "totalBytes": 330980
+      },
+      {
+        "ref": "npartha/nifty-50-weekly-options-1-minute-ohlcv-oi",
+        "title": "NIFTY 50 weekly options: 1-minute OHLCV + OI",
+        "subtitle": "1-min OHLCV + open interest for NIFTY 50 weekly options (CE/PE), 2024-2026",
+        "totalBytes": 47970678
+      }
+    ],
+    "seconds": 0.51
+  },
+  {
+    "id": "github-05",
+    "kind": "github_search",
+    "query": "upstox nifty options 2026",
+    "url": null,
+    "endpoint": null,
+    "http_status": 0,
+    "bytes": 55,
+    "total_count": 0,
+    "items": [],
+    "seconds": 1.65
+  },
+  {
+    "id": "github-06",
+    "kind": "github_search",
+    "query": "india index options 1m",
+    "url": null,
+    "endpoint": null,
+    "http_status": 0,
+    "bytes": 55,
+    "total_count": 0,
+    "items": [],
+    "seconds": 1.78
+  },
+  {
+    "id": "kaggle-05",
+    "kind": "kaggle_search",
+    "query": "upstox nifty options 2026",
+    "url": "https://www.kaggle.com/api/v1/datasets/list?search=upstox%20nifty%20options%202026&page_size=50",
+    "endpoint": null,
+    "http_status": "200",
+    "bytes": 8033,
+    "count": 2,
+    "items": [
+      {
+        "ref": "mvignesh2k19/nifty50-swing-research-panel",
+        "title": "Nifty 50 Swing Research Panel (2015-2026)",
+        "subtitle": "Daily Nifty 50 stock features: volume profile, futures OI, option gamma/skew",
+        "totalBytes": 196911514
+      },
+      {
+        "ref": "mvignesh2k19/dhan-rolling-options-r33",
+        "title": "Dhan rolling index options 1-min (r33)",
+        "subtitle": "Dhan rolling 1-min BANKNIFTY & SENSEX options with IV, OI, spot",
+        "totalBytes": 269203473
+      }
+    ],
+    "seconds": 0.72
+  },
+  {
+    "id": "kaggle-06",
+    "kind": "kaggle_search",
+    "query": "india index options 1m",
+    "url": "https://www.kaggle.com/api/v1/datasets/list?search=india%20index%20options%201m&page_size=50",
+    "endpoint": null,
+    "http_status": "200",
+    "bytes": 2,
+    "count": 0,
+    "items": [],
+    "seconds": 0.8
+  },
+  {
+    "id": "kaggle-07",
+    "kind": "kaggle_search",
+    "query": "nifty50 stocks 1min 2026",
+    "url": "https://www.kaggle.com/api/v1/datasets/list?search=nifty50%20stocks%201min%202026&page_size=50",
+    "endpoint": null,
+    "http_status": "200",
+    "bytes": 7650,
+    "count": 2,
+    "items": [
+      {
+        "ref": "mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+        "title": "NIFTY 50 stocks 1-min 2021-2026 mirror",
+        "subtitle": "1-min OHLCV for all 50 NIFTY 50 stocks, Jun 2021 - Jun 2026, parquet",
+        "totalBytes": 292546501
+      },
+      {
+        "ref": "shreyashautomation/nifty50-1min-data",
+        "title": "nifty50_1min_data",
+        "subtitle": "5 Years of 1-Minute OHLCV Historical Data for all Nifty 50 Companies (2021-2026)",
+        "totalBytes": 285680047
+      }
+    ],
+    "seconds": 0.74
+  },
+  {
+    "id": "github-07",
+    "kind": "github_search",
+    "query": "nifty50 stocks 1min 2026",
+    "url": null,
+    "endpoint": null,
+    "http_status": 0,
+    "bytes": 55,
+    "total_count": 0,
+    "items": [],
+    "seconds": 1.96
+  },
+  {
+    "id": "kaggle-08",
+    "kind": "kaggle_search",
+    "query": "NSE options historical data",
+    "url": "https://www.kaggle.com/api/v1/datasets/list?search=NSE%20options%20historical%20data&page_size=50",
+    "endpoint": null,
+    "http_status": "200",
+    "bytes": 73375,
+    "count": 20,
+    "items": [
+      {
+        "ref": "akshaypawar7/nse-daily-bhavcopy",
+        "title": "NSE Stock Market Daily Update Bhavcopy",
+        "subtitle": "Stock, Options, Futures, Currency, Commodity Market Dataset Daily Update",
+        "totalBytes": 179222891
+      },
+      {
+        "ref": "djjain21/nse-bse-and-mcx-f-and-o-historical-data-1-min-and-tick",
+        "title": "NSE MCX Futures and options Historical Data ",
+        "subtitle": "High-precision OHLCV and market depth datasets for Indian derivatives backtestin",
+        "totalBytes": 330980
+      },
+      {
+        "ref": "kaalicharan9080/nse-future-and-options-data",
+        "title": "NSE FUTURE AND OPTIONS DATASET 2024",
+        "subtitle": "NSE FUTURE AND OPTIONS DATA FOR INDEX AND STOCKS 2024",
+        "totalBytes": 186974606
+      },
+      {
+        "ref": "reapersden/nse-tradable-stocks-instruments",
+        "title": "NSE Tradable Stocks/Instruments List",
+        "subtitle": "One year of historical price data for these instruments will be available soon.",
+        "totalBytes": 117079
+      },
+      {
+        "ref": "kalyan197/nifty50-stocks1999-2026-daily-ohlcv-and-fundamentals",
+        "title": "Nifty50 Stocks(1999-2026) Daily OHLCV&Fundamentals",
+        "subtitle": "",
+        "totalBytes": 24409673
+      },
+      {
+        "ref": "pariminikhil/nifty-option-chain-3-oct-24-to-24-mar-26",
+        "title": "NIFTY OPTION CHAIN - 3-Oct-24 to 24-Mar-26",
+        "subtitle": "NIFTY OPTION CHAIN HISTORICAL DATA - OHLC | OI | VOLUME & GREEKS",
+        "totalBytes": 1708053939
+      },
+      {
+        "ref": "sandeepgupta441/nifty-fractional-black-scholes-master-dataset-csv",
+        "title": "NIFTY_Fractional_Black_Scholes_Master_Dataset.csv",
+        "subtitle": "NIFTY 50 Index Options Dataset for Black-Scholes and Fractional Black-Scholes Op",
+        "totalBytes": 13121949
+      },
+      {
+        "ref": "yashkmd/nifty-historical-futures-updated-apr-2023",
+        "title": "Nifty Historical Data Updated - Apr 2023",
+        "subtitle": "OHLC data of NIFTY50(Indian  Equity benchmark) with a daily timeframe.",
+        "totalBytes": 63088
+      },
+      {
+        "ref": "techsalerator/end-of-day-pricing-market-data-kenya-techsalerator",
+        "title": "End-of-Day Pricing Market Data Kenya Techsalerator",
+        "subtitle": "This is a representative sample of Techsalerator End-of-Day Pricing Data Kenya",
+        "totalBytes": 18688
+      },
+      {
+        "ref": "optionsdatashop/nse-stock-options-futures-1min-historical-data",
+        "title": "NSE Stock Options & Futures 1-Min Sample",
+        "subtitle": "NSE stock options and futures 1-min: RELIANCE, SBIN, INFY, HDFCBANK, Parquet+CSV",
+        "totalBytes": 2540280
+      },
+      {
+        "ref": "optionsdatashop/indian-index-options-data-samples",
+        "title": "Indian Index Options Samples: NIFTY to SENSEX",
+        "subtitle": "NIFTY, BANKNIFTY, SENSEX, FINNIFTY 1-min and 1-sec options, Parquet + CSV",
+        "totalBytes": 29665970
+      },
+      {
+        "ref": "optionsdatashop/nifty-options-1min-historical-data",
+        "title": "NIFTY Options 1-Min Historical Data Sample",
+        "subtitle": "NIFTY options 1-minute: 508,011 rows in 9 Parquet + 9 CSV files",
+        "totalBytes": 13198488
+      },
+      {
+        "ref": "optionsdatashop/sensex-options-1sec-historical-data",
+        "title": "SENSEX Options 1-Sec Historical Data Sample",
+        "subtitle": "SENSEX options + spot 1-second: 365,727 rows in 3 Parquet + 3 CSV files",
+        "totalBytes": 8033914
+      },
+      {
+        "ref": "optionsdatashop/nifty-options-1sec-historical-data",
+        "title": "NIFTY Options 1-Sec Historical Data Sample",
+        "subtitle": "NIFTY options + spot 1-second: 829,582 rows in 3 Parquet + 1 CSV files",
+        "totalBytes": 7129559
+      },
+      {
+        "ref": "optionsdatashop/banknifty-options-1min-historical-data",
+        "title": "BANKNIFTY Options 1-Min Historical Sample",
+        "subtitle": "BANKNIFTY options/futures/spot 1-minute: 96,737 rows in 7 Parquet + 7 CSV files",
+        "totalBytes": 2110246
+      },
+      {
+        "ref": "optionsdatashop/sensex-options-1min-historical-data",
+        "title": "SENSEX Options 1-Min Historical Data Sample",
+        "subtitle": "SENSEX options + futures + spot 1-minute: 90,915 rows in 7 Parquet + 7 CSV files",
+        "totalBytes": 2588440
+      },
+      {
+        "ref": "optionsdatashop/finnifty-options-1min-historical-data",
+        "title": "FINNIFTY Options 1-Min Historical Sample",
+        "subtitle": "FINNIFTY options/futures/spot 1-minute: 10,914 rows in 5 Parquet + 5 CSV files",
+        "totalBytes": 351854
+      },
+      {
+        "ref": "optionsdatashop/nifty-expiry-day-options-1min-data",
+        "title": "NIFTY Expiry Day 1-Min Options Data Sample",
+        "subtitle": "NIFTY options + futures + spot 1-minute: 185,095 rows in 9 Parquet + 9 CSV files",
+        "totalBytes": 4290141
+      },
+      {
+        "ref": "techsalerator/end-of-day-pricing-market-data-india-techsalerator",
+        "title": "End-of-Day Pricing Market Data India Techsalerator",
+        "subtitle": "This is a representative sample of Techsalerator End-of-Day Pricing Data India",
+        "totalBytes": 17922
+      },
+      {
+        "ref": "techsalerator/end-of-day-pricing-data-nigeria-techsalerator",
+        "title": "End-of-Day Pricing Data Nigeria Techsalerator",
+        "subtitle": "This is a representative sample of Techsalerator End-of-Day Pricing Data Nigeria",
+        "totalBytes": 18692
+      }
+    ],
+    "seconds": 0.82
+  },
+  {
+    "id": "kaggle-09",
+    "kind": "kaggle_search",
+    "query": "ThetaData historical options",
+    "url": "https://www.kaggle.com/api/v1/datasets/list?search=ThetaData%20historical%20options&page_size=50",
+    "endpoint": null,
+    "http_status": "200",
+    "bytes": 2,
+    "count": 0,
+    "items": [],
+    "seconds": 0.78
+  },
+  {
+    "id": "fo-20261116",
+    "kind": "nse_head",
+    "query": null,
+    "url": "https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261116_F_0000.csv.zip",
+    "endpoint": null,
+    "http_status": "502",
+    "bytes": 0,
+    "seconds": 0.36
+  },
+  {
+    "id": "kaggle-10",
+    "kind": "kaggle_search",
+    "query": "small cap options historical quotes",
+    "url": "https://www.kaggle.com/api/v1/datasets/list?search=small%20cap%20options%20historical%20quotes&page_size=50",
+    "endpoint": null,
+    "http_status": "200",
+    "bytes": 2,
+    "count": 0,
+    "items": [],
+    "seconds": 0.87
+  },
+  {
+    "id": "eq-20261116",
+    "kind": "nse_head",
+    "query": null,
+    "url": "https://nsearchives.nseindia.com/content/echo/eqd/EQUITY_LB_20261116.csv.zip",
+    "endpoint": null,
+    "http_status": "502",
+    "bytes": 0,
+    "seconds": 0.36
+  },
+  {
+    "id": "kaggle-11",
+    "kind": "kaggle_search",
+    "query": "NIFTY November 2026 options",
+    "url": "https://www.kaggle.com/api/v1/datasets/list?search=NIFTY%20November%202026%20options&page_size=50",
+    "endpoint": null,
+    "http_status": "200",
+    "bytes": 2,
+    "count": 0,
+    "items": [],
+    "seconds": 0.87
+  },
+  {
+    "id": "github-08",
+    "kind": "github_search",
+    "query": "NSE options historical data",
+    "url": null,
+    "endpoint": null,
+    "http_status": 0,
+    "bytes": 63750,
+    "total_count": 26,
+    "items": [
+      {
+        "name": "vikassharma545/Historical-Market-data-From-Zerodha",
+        "url": "https://github.com/vikassharma545/Historical-Market-data-From-Zerodha",
+        "description": "pyzdata: download historical and intraday stock, index and options data from Zerodha. Python library, CLI and web app. NSE, BSE, NFO, MCX.",
+        "updated_at": "2026-12-19T09:02:40Z"
+      },
+      {
+        "name": "marketcalls/openchart",
+        "url": "https://github.com/marketcalls/openchart",
+        "description": "OpenChart is a Python library for downloading intraday and EOD (End of Day) historical data from the NSE (National Stock Exchange of India) and NFO (NSE Futures and Options) exchanges",
+        "updated_at": "2026-12-13T05:33:26Z"
+      },
+      {
+        "name": "rajmaurya0904/bhav",
+        "url": "https://github.com/rajmaurya0904/bhav",
+        "description": "Open-source NSE options backtesting engine, built for Upstox historical data. Realistic Indian cost model, deterministic Parquet outputs, Next.js dashboard.",
+        "updated_at": "2026-12-15T13:52:36Z"
+      },
+      {
+        "name": "kbizme/nsemine",
+        "url": "https://github.com/kbizme/nsemine",
+        "description": "Efficient and Reliable Python Library for Scraping Real-Time and Historical Data of Stocks, Futures, Options and Indices From The NSE Exchange.",
+        "updated_at": "2026-12-04T04:38:35Z"
+      },
+      {
+        "name": "Khushalsawant/Extract-Historical-Data-from-NSE-for-FUTURE-OPTION",
+        "url": "https://github.com/Khushalsawant/Extract-Historical-Data-from-NSE-for-FUTURE-OPTION",
+        "description": "Extract Historical Data from NSE for FUTURE/OPTION",
+        "updated_at": "2025-12-27T09:35:11Z"
+      },
+      {
+        "name": "OMCHOKSI108/FastAPI-Stock-data-",
+        "url": "https://github.com/OMCHOKSI108/FastAPI-Stock-data-",
+        "description": "This is a FastAPI-based microservice for fetching real-time Indian stock market data with options analytics. It provides RESTful endpoints to access stock quotes, historical data, market indices, options chains, and comprehensive analytics using NSE data and various providers.",
+        "updated_at": "2026-04-17T11:05:58Z"
+      },
+      {
+        "name": "myawshome259-a11y/nse-options-historical-data-samples",
+        "url": "https://github.com/myawshome259-a11y/nse-options-historical-data-samples",
+        "description": "Real 1-minute and 1-second NIFTY, BANKNIFTY, SENSEX & FINNIFTY historical options, futures & spot Parquet/CSV samples from Options Data.",
+        "updated_at": "2026-12-21T08:22:35Z"
+      },
+      {
+        "name": "sangeethaprem-bit/NSEOptionAndIndiaVIXData",
+        "url": "https://github.com/sangeethaprem-bit/NSEOptionAndIndiaVIXData",
+        "description": "Historical Nifty 50 options and India VIX data",
+        "updated_at": "2026-12-19T14:49:55Z"
+      },
+      {
+        "name": "socials-zanskar/nubra-historical-options-data",
+        "url": "https://github.com/socials-zanskar/nubra-historical-options-data",
+        "description": "Fetch historical OHLCV, Greeks, and IV data for expired NSE options using the Nubra Python SDK includes a holiday-aware expiry resolver.",
+        "updated_at": "2026-07-15T09:56:11Z"
+      },
+      {
+        "name": "myawshome259-a11y/nse-stock-options-futures-1min-historical-data",
+        "url": "https://github.com/myawshome259-a11y/nse-stock-options-futures-1min-historical-data",
+        "description": "NSE stock options and futures 1-minute historical data sample: RELIANCE, SBIN, INFY, TATASTEEL, HDFCBANK, SOLARINDS (Parquet + CSV). Options Data: https://optionsdata.shop",
+        "updated_at": "2026-12-21T06:50:14Z"
+      }
+    ],
+    "seconds": 2.32
+  },
+  {
+    "id": "kaggle-12",
+    "kind": "kaggle_search",
+    "query": "option chain snapshots 2026",
+    "url": "https://www.kaggle.com/api/v1/datasets/list?search=option%20chain%20snapshots%202026&page_size=50",
+    "endpoint": null,
+    "http_status": "200",
+    "bytes": 12257,
+    "count": 4,
+    "items": [
+      {
+        "ref": "pawanmali/nifty-intraday-option-chain-snapshots",
+        "title": "NIFTY Intraday Option Chain with Bid-Ask",
+        "subtitle": "1.2M quoted option rows over 25 sessions, caveats included",
+        "totalBytes": 22808858
+      },
+      {
+        "ref": "bykarantelicom/bykaranteli-crypto-derivatives-data",
+        "title": "ByKaranteli Crypto Derivatives Data",
+        "subtitle": "Daily liquidations, funding, OI, options, COT, premium (frozen 2026-09-10)",
+        "totalBytes": 1746371
+      },
+      {
+        "ref": "nolancochrantrading/stratix-options-2026",
+        "title": "Stratix Options 2026",
+        "subtitle": "US equity option chains, 2026, AAPL MSFT NVDA TSLA AMZN",
+        "totalBytes": 3387429
+      },
+      {
+        "ref": "azminetoushikwasi/spatialab",
+        "title": "SpatiaLab",
+        "subtitle": "SpatiaLab: Can Vision\u2013Language Models Perform Spatial Reasoning in the Wild?",
+        "totalBytes": 88005
+      }
+    ],
+    "seconds": 1.02
+  },
+  {
+    "id": "eq-20260601",
+    "kind": "nse_head",
+    "query": null,
+    "url": "https://nsearchives.nseindia.com/content/echo/eqd/EQUITY_LB_20260601.csv.zip",
+    "endpoint": null,
+    "http_status": "502",
+    "bytes": 0,
+    "seconds": 0.52
+  },
+  {
+    "id": "github-10",
+    "kind": "github_search",
+    "query": "small cap options historical quotes",
+    "url": null,
+    "endpoint": null,
+    "http_status": 0,
+    "bytes": 55,
+    "total_count": 0,
+    "items": [],
+    "seconds": 2.49
+  },
+  {
+    "id": "kaggle-13",
+    "kind": "kaggle_search",
+    "query": "NIFTY options October 2026",
+    "url": "https://www.kaggle.com/api/v1/datasets/list?search=NIFTY%20options%20October%202026&page_size=50",
+    "endpoint": null,
+    "http_status": "200",
+    "bytes": 9260,
+    "count": 2,
+    "items": [
+      {
+        "ref": "pariminikhil/nifty-option-chain-3-oct-24-to-24-mar-26",
+        "title": "NIFTY OPTION CHAIN - 3-Oct-24 to 24-Mar-26",
+        "subtitle": "NIFTY OPTION CHAIN HISTORICAL DATA - OHLC | OI | VOLUME & GREEKS",
+        "totalBytes": 1708053939
+      },
+      {
+        "ref": "amarharolikar/india-fpi-fii-dii-mutual-fund-flows",
+        "title": "India FPI, FII, DII and Mutual Fund Flows",
+        "subtitle": "FPI, FII and DII data, FDI and mutual fund flows, refreshed every trading day",
+        "totalBytes": 897389
+      }
+    ],
+    "seconds": 0.99
+  },
+  {
+    "id": "eq-20260525",
+    "kind": "nse_head",
+    "query": null,
+    "url": "https://nsearchives.nseindia.com/content/echo/eqd/EQUITY_LB_20260525.csv.zip",
+    "endpoint": null,
+    "http_status": "502",
+    "bytes": 0,
+    "seconds": 0.58
+  },
+  {
+    "id": "github-09",
+    "kind": "github_search",
+    "query": "ThetaData historical options",
+    "url": null,
+    "endpoint": null,
+    "http_status": 0,
+    "bytes": 29010,
+    "total_count": 5,
+    "items": [
+      {
+        "name": "baileydanseglio/thetadata-python",
+        "url": "https://github.com/baileydanseglio/thetadata-python",
+        "description": "Real-time & historical data API for US stocks and options",
+        "updated_at": "2026-11-14T00:24:05Z"
+      },
+      {
+        "name": "userFRM/ThetaDataDx",
+        "url": "https://github.com/userFRM/ThetaDataDx",
+        "description": "Market data SDKs for ThetaData \u2014 Rust, Python, TypeScript, and C++. Historical, real-time streaming, and bulk flat-file access through one authenticated client. No JVM, no local terminal.",
+        "updated_at": "2026-12-15T07:13:14Z"
+      },
+      {
+        "name": "api-evangelist/thetadata",
+        "url": "https://github.com/api-evangelist/thetadata",
+        "description": "ThetaData \u2014 independent third-party profile of a public API surface, by API Evangelist. ThetaData is a developer-first US market data vendor founded in 2022 by Bailey Danseglio, selling real-time and historical options, stocks, indices, and interest-rates data with unfiltered tick-level trades, quotes, and Greeks.",
+        "updated_at": "2026-12-01T18:20:21Z"
+      },
+      {
+        "name": "vamirineni87/DataReplayer",
+        "url": "https://github.com/vamirineni87/DataReplayer",
+        "description": "Local browser-based historical option replay trainer: tick-faithful 0DTE practice with no look-ahead (ThetaData parquet archive)",
+        "updated_at": "2026-11-26T23:40:15Z"
+      },
+      {
+        "name": "HiddenDestroyer/pqsnjg",
+        "url": "https://github.com/HiddenDestroyer/pqsnjg",
+        "description": "Local browser-based historical option replay trainer: tick-faithful 0DTE practice with no look-ahead (ThetaData parquet archive) \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh",
+        "updated_at": "2026-12-24T15:01:56Z"
+      }
+    ],
+    "seconds": 2.54
+  },
+  {
+    "id": "kaggle-14",
+    "kind": "kaggle_search",
+    "query": "NIFTY options September 2026",
+    "url": "https://www.kaggle.com/api/v1/datasets/list?search=NIFTY%20options%20September%202026&page_size=50",
+    "endpoint": null,
+    "http_status": "200",
+    "bytes": 2,
+    "count": 0,
+    "items": [],
+    "seconds": 1.02
+  },
+  {
+    "id": "eq-20260608",
+    "kind": "nse_head",
+    "query": null,
+    "url": "https://nsearchives.nseindia.com/content/echo/eqd/EQUITY_LB_20260608.csv.zip",
+    "endpoint": null,
+    "http_status": "502",
+    "bytes": 0,
+    "seconds": 0.62
+  },
+  {
+    "id": "eq-20260615",
+    "kind": "nse_head",
+    "query": null,
+    "url": "https://nsearchives.nseindia.com/content/echo/eqd/EQUITY_LB_20260615.csv.zip",
+    "endpoint": null,
+    "http_status": "502",
+    "bytes": 0,
+    "seconds": 0.58
+  },
+  {
+    "id": "github-11",
+    "kind": "github_search",
+    "query": "NIFTY November 2026 options",
+    "url": null,
+    "endpoint": null,
+    "http_status": 0,
+    "bytes": 55,
+    "total_count": 0,
+    "items": [],
+    "seconds": 2.71
+  },
+  {
+    "id": "github-12",
+    "kind": "github_search",
+    "query": "option chain snapshots 2026",
+    "url": null,
+    "endpoint": null,
+    "http_status": 0,
+    "bytes": 6370,
+    "total_count": 1,
+    "items": [
+      {
+        "name": "zigley/grok-stock-wheel-options-bots-2026",
+        "url": "https://github.com/zigley/grok-stock-wheel-options-bots-2026",
+        "description": "Live demo from the Grok Money Making Machine: stock directional bots, wheel (CSP-CC) strategy, option bots using public chains. 365d paper sims + current snapshots. Reports, plots, reusable Python (PaperBroker). NOT FINANCIAL ADVICE - simulation/education only. See main repo for code.",
+        "updated_at": "2026-06-05T14:58:16Z"
+      }
+    ],
+    "seconds": 3.2
+  },
+  {
+    "id": "github-13",
+    "kind": "github_search",
+    "query": "NIFTY options October 2026",
+    "url": null,
+    "endpoint": null,
+    "http_status": 0,
+    "bytes": 55,
+    "total_count": 0,
+    "items": [],
+    "seconds": 3.22
+  },
+  {
+    "id": "github-14",
+    "kind": "github_search",
+    "query": "NIFTY options September 2026",
+    "url": null,
+    "endpoint": null,
+    "http_status": 0,
+    "bytes": 55,
+    "total_count": 0,
+    "items": [],
+    "seconds": 3.26
+  },
+  {
+    "id": "addyfu-releases",
+    "kind": "github_releases",
+    "query": null,
+    "url": null,
+    "endpoint": "repos/addyfu/zerodha-data/releases?per_page=100",
+    "http_status": 0,
+    "bytes": 779384,
+    "releases": [
+      {
+        "tag": "options-2026-11",
+        "assets": [
+          {
+            "name": "options_2026-11-02.parquet",
+            "size": 1138150
+          },
+          {
+            "name": "options_2026-11-03.parquet",
+            "size": 1233343
+          },
+          {
+            "name": "options_2026-11-04.parquet",
+            "size": 988191
+          },
+          {
+            "name": "options_2026-11-05.parquet",
+            "size": 922233
+          },
+          {
+            "name": "options_2026-11-06.parquet",
+            "size": 825858
+          },
+          {
+            "name": "options_2026-11-08.parquet",
+            "size": 239983
+          },
+          {
+            "name": "options_2026-11-09.parquet",
+            "size": 952430
+          }
+        ]
+      },
+      {
+        "tag": "options-2026-10",
+        "assets": [
+          {
+            "name": "options_2026-10-01.parquet",
+            "size": 1849032
+          },
+          {
+            "name": "options_2026-10-05.parquet",
+            "size": 1796077
+          },
+          {
+            "name": "options_2026-10-06.parquet",
+            "size": 1735246
+          },
+          {
+            "name": "options_2026-10-07.parquet",
+            "size": 1483159
+          },
+          {
+            "name": "options_2026-10-08.parquet",
+            "size": 1606906
+          },
+          {
+            "name": "options_2026-10-09.parquet",
+            "size": 1612920
+          },
+          {
+            "name": "options_2026-10-12.parquet",
+            "size": 1603010
+          },
+          {
+            "name": "options_2026-10-13.parquet",
+            "size": 1674425
+          },
+          {
+            "name": "options_2026-10-14.parquet",
+            "size": 1412029
+          },
+          {
+            "name": "options_2026-10-15.parquet",
+            "size": 1545873
+          },
+          {
+            "name": "options_2026-10-16.parquet",
+            "size": 1543383
+          },
+          {
+            "name": "options_2026-10-19.parquet",
+            "size": 1552458
+          },
+          {
+            "name": "options_2026-10-21.parquet",
+            "size": 1316953
+          },
+          {
+            "name": "options_2026-10-22.parquet",
+            "size": 1304358
+          },
+          {
+            "name": "options_2026-10-23.parquet",
+            "size": 1363349
+          },
+          {
+            "name": "options_2026-10-26.parquet",
+            "size": 1430281
+          },
+          {
+            "name": "options_2026-10-27.parquet",
+            "size": 1365725
+          },
+          {
+            "name": "options_2026-10-28.parquet",
+            "size": 1086637
+          },
+          {
+            "name": "options_2026-10-29.parquet",
+            "size": 1005550
+          },
+          {
+            "name": "options_2026-10-30.parquet",
+            "size": 1099185
+          }
+        ]
+      },
+      {
+        "tag": "options-2026-09",
+        "assets": [
+          {
+            "name": "options_2026-09-01.parquet",
+            "size": 1704633
+          },
+          {
+            "name": "options_2026-09-02.parquet",
+            "size": 1433082
+          },
+          {
+            "name": "options_2026-09-03.parquet",
+            "size": 1396818
+          },
+          {
+            "name": "options_2026-09-04.parquet",
+            "size": 1430428
+          },
+          {
+            "name": "options_2026-09-07.parquet",
+            "size": 1581815
+          },
+          {
+            "name": "options_2026-09-08.parquet",
+            "size": 1664869
+          },
+          {
+            "name": "options_2026-09-09.parquet",
+            "size": 1512930
+          },
+          {
+            "name": "options_2026-09-10.parquet",
+            "size": 1492672
+          },
+          {
+            "name": "options_2026-09-11.parquet",
+            "size": 1787524
+          },
+          {
+            "name": "options_2026-09-15.parquet",
+            "size": 1867264
+          },
+          {
+            "name": "options_2026-09-16.parquet",
+            "size": 1514915
+          },
+          {
+            "name": "options_2026-09-17.parquet",
+            "size": 1534702
+          },
+          {
+            "name": "options_2026-09-18.parquet",
+            "size": 1467037
+          },
+          {
+            "name": "options_2026-09-21.parquet",
+            "size": 1513301
+          },
+          {
+            "name": "options_2026-09-22.parquet",
+            "size": 1685788
+          },
+          {
+            "name": "options_2026-09-23.parquet",
+            "size": 1405373
+          },
+          {
+            "name": "options_2026-09-24.parquet",
+            "size": 1656630
+          },
+          {
+            "name": "options_2026-09-25.parquet",
+            "size": 1673549
+          },
+          {
+            "name": "options_2026-09-28.parquet",
+            "size": 1779951
+          },
+          {
+            "name": "options_2026-09-29.parquet",
+            "size": 1938261
+          },
+          {
+            "name": "options_2026-09-30.parquet",
+            "size": 1613247
+          }
+        ]
+      },
+      {
+        "tag": "options-2026-08",
+        "assets": [
+          {
+            "name": "options_2026-08-03.parquet",
+            "size": 1669249
+          },
+          {
+            "name": "options_2026-08-04.parquet",
+            "size": 1785872
+          },
+          {
+            "name": "options_2026-08-05.parquet",
+            "size": 1483722
+          },
+          {
+            "name": "options_2026-08-06.parquet",
+            "size": 1357816
+          },
+          {
+            "name": "options_2026-08-07.parquet",
+            "size": 1356632
+          },
+          {
+            "name": "options_2026-08-10.parquet",
+            "size": 1450973
+          },
+          {
+            "name": "options_2026-08-11.parquet",
+            "size": 1522161
+          },
+          {
+            "name": "options_2026-08-12.parquet",
+            "size": 1381147
+          },
+          {
+            "name": "options_2026-08-13.parquet",
+            "size": 1273811
+          },
+          {
+            "name": "options_2026-08-14.parquet",
+            "size": 1270479
+          },
+          {
+            "name": "options_2026-08-17.parquet",
+            "size": 1448800
+          },
+          {
+            "name": "options_2026-08-18.parquet",
+            "size": 1473167
+          },
+          {
+            "name": "options_2026-08-19.parquet",
+            "size": 1299329
+          },
+          {
+            "name": "options_2026-08-20.parquet",
+            "size": 1312514
+          },
+          {
+            "name": "options_2026-08-21.parquet",
+            "size": 1215071
+          },
+          {
+            "name": "options_2026-08-24.parquet",
+            "size": 1467085
+          },
+          {
+            "name": "options_2026-08-25.parquet",
+            "size": 1555238
+          },
+          {
+            "name": "options_2026-08-26.parquet",
+            "size": 1252329
+          },
+          {
+            "name": "options_2026-08-27.parquet",
+            "size": 1269346
+          },
+          {
+            "name": "options_2026-08-28.parquet",
+            "size": 1288101
+          },
+          {
+            "name": "options_2026-08-31.parquet",
+            "size": 1490356
+          }
+        ]
+      },
+      {
+        "tag": "options-2026-07",
+        "assets": [
+          {
+            "name": "options_2026-07-01.parquet",
+            "size": 171532
+          },
+          {
+            "name": "options_2026-07-02.parquet",
+            "size": 184924
+          },
+          {
+            "name": "options_2026-07-03.parquet",
+            "size": 232071
+          },
+          {
+            "name": "options_2026-07-06.parquet",
+            "size": 261393
+          },
+          {
+            "name": "options_2026-07-07.parquet",
+            "size": 268208
+          },
+          {
+            "name": "options_2026-07-08.parquet",
+            "size": 388194
+          },
+          {
+            "name": "options_2026-07-09.parquet",
+            "size": 345511
+          },
+          {
+            "name": "options_2026-07-10.parquet",
+            "size": 354964
+          },
+          {
+            "name": "options_2026-07-13.parquet",
+            "size": 422466
+          },
+          {
+            "name": "options_2026-07-14.parquet",
+            "size": 413740
+          },
+          {
+            "name": "options_2026-07-15.parquet",
+            "size": 490117
+          },
+          {
+            "name": "options_2026-07-16.parquet",
+            "size": 482117
+          },
+          {
+            "name": "options_2026-07-17.parquet",
+            "size": 600298
+          },
+          {
+            "name": "options_2026-07-20.parquet",
+            "size": 660133
+          },
+          {
+            "name": "options_2026-07-21.parquet",
+            "size": 673469
+          },
+          {
+            "name": "options_2026-07-22.parquet",
+            "size": 847955
+          },
+          {
+            "name": "options_2026-07-23.parquet",
+            "size": 902528
+          },
+          {
+            "name": "options_2026-07-24.parquet",
+            "size": 1016791
+          },
+          {
+            "name": "options_2026-07-27.parquet",
+            "size": 1036510
+          },
+          {
+            "name": "options_2026-07-28.parquet",
+            "size": 1047404
+          },
+          {
+            "name": "options_2026-07-29.parquet",
+            "size": 1294289
+          },
+          {
+            "name": "options_2026-07-30.parquet",
+            "size": 1305941
+          },
+          {
+            "name": "options_2026-07-31.parquet",
+            "size": 1359196
+          }
+        ]
+      },
+      {
+        "tag": "options-2026-06",
+        "assets": [
+          {
+            "name": "options_2026-06-24.parquet",
+            "size": 9117
+          },
+          {
+            "name": "options_2026-06-25.parquet",
+            "size": 13235
+          },
+          {
+            "name": "options_2026-06-29.parquet",
+            "size": 152280
+          },
+          {
+            "name": "options_2026-06-30.parquet",
+            "size": 151838
+          }
+        ]
+      },
+      {
+        "tag": "minute-2026-12",
+        "assets": [
+          {
+            "name": "minute_2026-12-01.parquet",
+            "size": 10383580
+          },
+          {
+            "name": "minute_2026-12-02.parquet",
+            "size": 10297257
+          },
+          {
+            "name": "minute_2026-12-03.parquet",
+            "size": 10063368
+          },
+          {
+            "name": "minute_2026-12-04.parquet",
+            "size": 10082755
+          },
+          {
+            "name": "minute_2026-12-07.parquet",
+            "size": 10214236
+          },
+          {
+            "name": "minute_2026-12-08.parquet",
+            "size": 10159485
+          },
+          {
+            "name": "minute_2026-12-09.parquet",
+            "size": 10171681
+          },
+          {
+            "name": "minute_2026-12-10.parquet",
+            "size": 10356012
+          },
+          {
+            "name": "minute_2026-12-11.parquet",
+            "size": 10143725
+          },
+          {
+            "name": "minute_2026-12-14.parquet",
+            "size": 10316188
+          },
+          {
+            "name": "minute_2026-12-15.parquet",
+            "size": 10366328
+          },
+          {
+            "name": "minute_2026-12-16.parquet",
+            "size": 10184377
+          },
+          {
+            "name": "minute_2026-12-17.parquet",
+            "size": 10058112
+          },
+          {
+            "name": "minute_2026-12-18.parquet",
+            "size": 10007992
+          },
+          {
+            "name": "minute_2026-12-21.parquet",
+            "size": 9977952
+          },
+          {
+            "name": "minute_2026-12-22.parquet",
+            "size": 10399116
+          },
+          {
+            "name": "minute_2026-12-23.parquet",
+            "size": 9819550
+          },
+          {
+            "name": "minute_2026-12-24.parquet",
+            "size": 9641969
+          }
+        ]
+      },
+      {
+        "tag": "minute-2026-11",
+        "assets": [
+          {
+            "name": "minute_2026-11-02.parquet",
+            "size": 10423700
+          },
+          {
+            "name": "minute_2026-11-03.parquet",
+            "size": 10155647
+          },
+          {
+            "name": "minute_2026-11-04.parquet",
+            "size": 10474459
+          },
+          {
+            "name": "minute_2026-11-05.parquet",
+            "size": 10797330
+          },
+          {
+            "name": "minute_2026-11-06.parquet",
+            "size": 10256657
+          },
+          {
+            "name": "minute_2026-11-08.parquet",
+            "size": 2673995
+          },
+          {
+            "name": "minute_2026-11-09.parquet",
+            "size": 10155452
+          },
+          {
+            "name": "minute_2026-11-11.parquet",
+            "size": 10844133
+          },
+          {
+            "name": "minute_2026-11-12.parquet",
+            "size": 10347801
+          },
+          {
+            "name": "minute_2026-11-13.parquet",
+            "size": 10020205
+          },
+          {
+            "name": "minute_2026-11-16.parquet",
+            "size": 10564723
+          },
+          {
+            "name": "minute_2026-11-17.parquet",
+            "size": 10348144
+          },
+          {
+            "name": "minute_2026-11-18.parquet",
+            "size": 10222773
+          },
+          {
+            "name": "minute_2026-11-19.parquet",
+            "size": 10212859
+          },
+          {
+            "name": "minute_2026-11-20.parquet",
+            "size": 9922625
+          },
+          {
+            "name": "minute_2026-11-23.parquet",
+            "size": 10363444
+          },
+          {
+            "name": "minute_2026-11-25.parquet",
+            "size": 10587607
+          },
+          {
+            "name": "minute_2026-11-26.parquet",
+            "size": 10210416
+          },
+          {
+            "name": "minute_2026-11-27.parquet",
+            "size": 10159101
+          },
+          {
+            "name": "minute_2026-11-30.parquet",
+            "size": 10350930
+          }
+        ]
+      },
+      {
+        "tag": "minute-2026-10",
+        "assets": [
+          {
+            "name": "minute_2026-10-01.parquet",
+            "size": 11523178
+          },
+          {
+            "name": "minute_2026-10-05.parquet",
+            "size": 10464051
+          },
+          {
+            "name": "minute_2026-10-06.parquet",
+            "size": 9971719
+          },
+          {
+            "name": "minute_2026-10-07.parquet",
+            "size": 10125463
+          },
+          {
+            "name": "minute_2026-10-08.parquet",
+            "size": 10755233
+          },
+          {
+            "name": "minute_2026-10-09.parquet",
+            "size": 10238529
+          },
+          {
+            "name": "minute_2026-10-12.parquet",
+            "size": 10133387
+          },
+          {
+            "name": "minute_2026-10-13.parquet",
+            "size": 10025454
+          },
+          {
+            "name": "minute_2026-10-14.parquet",
+            "size": 10102113
+          },
+          {
+            "name": "minute_2026-10-15.parquet",
+            "size": 10030933
+          },
+          {
+            "name": "minute_2026-10-16.parquet",
+            "size": 9918374
+          },
+          {
+            "name": "minute_2026-10-19.parquet",
+            "size": 10129672
+          },
+          {
+            "name": "minute_2026-10-21.parquet",
+            "size": 10763573
+          },
+          {
+            "name": "minute_2026-10-22.parquet",
+            "size": 10469596
+          },
+          {
+            "name": "minute_2026-10-23.parquet",
+            "size": 11019189
+          },
+          {
+            "name": "minute_2026-10-26.parquet",
+            "size": 10453683
+          },
+          {
+            "name": "minute_2026-10-27.parquet",
+            "size": 10104312
+          },
+          {
+            "name": "minute_2026-10-28.parquet",
+            "size": 10147515
+          },
+          {
+            "name": "minute_2026-10-29.parquet",
+            "size": 10117491
+          },
+          {
+            "name": "minute_2026-10-30.parquet",
+            "size": 10169332
+          }
+        ]
+      },
+      {
+        "tag": "minute-2026-09",
+        "assets": [
+          {
+            "name": "minute_2026-09-01.parquet",
+            "size": 10190078
+          },
+          {
+            "name": "minute_2026-09-02.parquet",
+            "size": 9993756
+          },
+          {
+            "name": "minute_2026-09-03.parquet",
+            "size": 9798477
+          },
+          {
+            "name": "minute_2026-09-04.parquet",
+            "size": 9847248
+          },
+          {
+            "name": "minute_2026-09-07.parquet",
+            "size": 10230753
+          },
+          {
+            "name": "minute_2026-09-08.parquet",
+            "size": 10007800
+          },
+          {
+            "name": "minute_2026-09-09.parquet",
+            "size": 10087740
+          },
+          {
+            "name": "minute_2026-09-10.parquet",
+            "size": 10339084
+          },
+          {
+            "name": "minute_2026-09-11.parquet",
+            "size": 10541086
+          },
+          {
+            "name": "minute_2026-09-15.parquet",
+            "size": 10485615
+          },
+          {
+            "name": "minute_2026-09-16.parquet",
+            "size": 10145629
+          },
+          {
+            "name": "minute_2026-09-17.parquet",
+            "size": 10174564
+          },
+          {
+            "name": "minute_2026-09-18.parquet",
+            "size": 10173967
+          },
+          {
+            "name": "minute_2026-09-21.parquet",
+            "size": 9931525
+          },
+          {
+            "name": "minute_2026-09-22.parquet",
+            "size": 10018869
+          },
+          {
+            "name": "minute_2026-09-23.parquet",
+            "size": 9921061
+          },
+          {
+            "name": "minute_2026-09-24.parquet",
+            "size": 10132543
+          },
+          {
+            "name": "minute_2026-09-25.parquet",
+            "size": 9954459
+          },
+          {
+            "name": "minute_2026-09-28.parquet",
+            "size": 10416157
+          },
+          {
+            "name": "minute_2026-09-29.parquet",
+            "size": 10650401
+          },
+          {
+            "name": "minute_2026-09-30.parquet",
+            "size": 10317026
+          }
+        ]
+      },
+      {
+        "tag": "minute-2026-08",
+        "assets": [
+          {
+            "name": "minute_2026-08-03.parquet",
+            "size": 10294930
+          },
+          {
+            "name": "minute_2026-08-04.parquet",
+            "size": 10129794
+          },
+          {
+            "name": "minute_2026-08-05.parquet",
+            "size": 9975008
+          },
+          {
+            "name": "minute_2026-08-06.parquet",
+            "size": 9621126
+          },
+          {
+            "name": "minute_2026-08-07.parquet",
+            "size": 9559115
+          },
+          {
+            "name": "minute_2026-08-10.parquet",
+            "size": 9875901
+          },
+          {
+            "name": "minute_2026-08-11.parquet",
+            "size": 9682115
+          },
+          {
+            "name": "minute_2026-08-12.parquet",
+            "size": 9682809
+          },
+          {
+            "name": "minute_2026-08-13.parquet",
+            "size": 9870093
+          },
+          {
+            "name": "minute_2026-08-14.parquet",
+            "size": 9773666
+          },
+          {
+            "name": "minute_2026-08-17.parquet",
+            "size": 9904691
+          },
+          {
+            "name": "minute_2026-08-18.parquet",
+            "size": 9705002
+          },
+          {
+            "name": "minute_2026-08-19.parquet",
+            "size": 9704577
+          },
+          {
+            "name": "minute_2026-08-20.parquet",
+            "size": 9850907
+          },
+          {
+            "name": "minute_2026-08-21.parquet",
+            "size": 9773377
+          },
+          {
+            "name": "minute_2026-08-24.parquet",
+            "size": 10077895
+          },
+          {
+            "name": "minute_2026-08-25.parquet",
+            "size": 9720894
+          },
+          {
+            "name": "minute_2026-08-26.parquet",
+            "size": 9689515
+          },
+          {
+            "name": "minute_2026-08-27.parquet",
+            "size": 9982055
+          },
+          {
+            "name": "minute_2026-08-28.parquet",
+            "size": 9944135
+          },
+          {
+            "name": "minute_2026-08-31.parquet",
+            "size": 10106121
+          }
+        ]
+      },
+      {
+        "tag": "minute-2026-07",
+        "assets": [
+          {
+            "name": "minute_2026-07-01.parquet",
+            "size": 10429487
+          },
+          {
+            "name": "minute_2026-07-02.parquet",
+            "size": 10257109
+          },
+          {
+            "name": "minute_2026-07-03.parquet",
+            "size": 8014204
+          },
+          {
+            "name": "minute_2026-07-06.parquet",
+            "size": 10204533
+          },
+          {
+            "name": "minute_2026-07-07.parquet",
+            "size": 10058323
+          },
+          {
+            "name": "minute_2026-07-08.parquet",
+            "size": 10945309
+          },
+          {
+            "name": "minute_2026-07-09.parquet",
+            "size": 9858714
+          },
+          {
+            "name": "minute_2026-07-10.parquet",
+            "size": 9978736
+          },
+          {
+            "name": "minute_2026-07-13.parquet",
+            "size": 10348217
+          },
+          {
+            "name": "minute_2026-07-14.parquet",
+            "size": 9757713
+          },
+          {
+            "name": "minute_2026-07-15.parquet",
+            "size": 9773444
+          },
+          {
+            "name": "minute_2026-07-16.parquet",
+            "size": 10024443
+          },
+          {
+            "name": "minute_2026-07-17.parquet",
+            "size": 9108247
+          },
+          {
+            "name": "minute_2026-07-20.parquet",
+            "size": 10128285
+          },
+          {
+            "name": "minute_2026-07-21.parquet",
+            "size": 9845513
+          },
+          {
+            "name": "minute_2026-07-22.parquet",
+            "size": 10097562
+          },
+          {
+            "name": "minute_2026-07-23.parquet",
+            "size": 10206119
+          },
+          {
+            "name": "minute_2026-07-24.parquet",
+            "size": 8371158
+          },
+          {
+            "name": "minute_2026-07-27.parquet",
+            "size": 9995877
+          },
+          {
+            "name": "minute_2026-07-28.parquet",
+            "size": 9920148
+          },
+          {
+            "name": "minute_2026-07-29.parquet",
+            "size": 9569137
+          },
+          {
+            "name": "minute_2026-07-30.parquet",
+            "size": 9530889
+          },
+          {
+            "name": "minute_2026-07-31.parquet",
+            "size": 8773298
+          }
+        ]
+      },
+      {
+        "tag": "minute-2026-06",
+        "assets": [
+          {
+            "name": "minute_2026-06-01.parquet",
+            "size": 10026102
+          },
+          {
+            "name": "minute_2026-06-02.parquet",
+            "size": 10282597
+          },
+          {
+            "name": "minute_2026-06-03.parquet",
+            "size": 10221288
+          },
+          {
+            "name": "minute_2026-06-04.parquet",
+            "size": 10148344
+          },
+          {
+            "name": "minute_2026-06-05.parquet",
+            "size": 8820113
+          },
+          {
+            "name": "minute_2026-06-08.parquet",
+            "size": 10255232
+          },
+          {
+            "name": "minute_2026-06-09.parquet",
+            "size": 9996319
+          },
+          {
+            "name": "minute_2026-06-10.parquet",
+            "size": 10052920
+          },
+          {
+            "name": "minute_2026-06-11.parquet",
+            "size": 9980304
+          },
+          {
+            "name": "minute_2026-06-12.parquet",
+            "size": 7144882
+          },
+          {
+            "name": "minute_2026-06-15.parquet",
+            "size": 9932984
+          },
+          {
+            "name": "minute_2026-06-16.parquet",
+            "size": 9716239
+          },
+          {
+            "name": "minute_2026-06-17.parquet",
+            "size": 10020351
+          },
+          {
+            "name": "minute_2026-06-18.parquet",
+            "size": 10294722
+          },
+          {
+            "name": "minute_2026-06-19.parquet",
+            "size": 7435453
+          },
+          {
+            "name": "minute_2026-06-22.parquet",
+            "size": 9798266
+          },
+          {
+            "name": "minute_2026-06-23.parquet",
+            "size": 10457792
+          },
+          {
+            "name": "minute_2026-06-24.parquet",
+            "size": 10375481
+          },
+          {
+            "name": "minute_2026-06-25.parquet",
+            "size": 10246776
+          },
+          {
+            "name": "minute_2026-06-29.parquet",
+            "size": 10089703
+          },
+          {
+            "name": "minute_2026-06-30.parquet",
+            "size": 10467366
+          }
+        ]
+      },
+      {
+        "tag": "minute-2026-05",
+        "assets": [
+          {
+            "name": "minute_2026-05-04.parquet",
+            "size": 10402388
+          },
+          {
+            "name": "minute_2026-05-05.parquet",
+            "size": 10311059
+          },
+          {
+            "name": "minute_2026-05-06.parquet",
+            "size": 10298457
+          },
+          {
+            "name": "minute_2026-05-07.parquet",
+            "size": 10282256
+          },
+          {
+            "name": "minute_2026-05-08.parquet",
+            "size": 8541461
+          },
+          {
+            "name": "minute_2026-05-11.parquet",
+            "size": 10749885
+          },
+          {
+            "name": "minute_2026-05-12.parquet",
+            "size": 11073109
+          },
+          {
+            "name": "minute_2026-05-13.parquet",
+            "size": 10761658
+          },
+          {
+            "name": "minute_2026-05-14.parquet",
+            "size": 10609538
+          },
+          {
+            "name": "minute_2026-05-15.parquet",
+            "size": 7862402
+          },
+          {
+            "name": "minute_2026-05-18.parquet",
+            "size": 10689869
+          },
+          {
+            "name": "minute_2026-05-19.parquet",
+            "size": 10116825
+          },
+          {
+            "name": "minute_2026-05-20.parquet",
+            "size": 9986278
+          },
+          {
+            "name": "minute_2026-05-21.parquet",
+            "size": 7197814
+          },
+          {
+            "name": "minute_2026-05-22.parquet",
+            "size": 3055206
+          },
+          {
+            "name": "minute_2026-05-25.parquet",
+            "size": 10216950
+          },
+          {
+            "name": "minute_2026-05-26.parquet",
+            "size": 10353158
+          },
+          {
+            "name": "minute_2026-05-27.parquet",
+            "size": 10197646
+          },
+          {
+            "name": "minute_2026-05-29.parquet",
+            "size": 7234540
+          }
+        ]
+      },
+      {
+        "tag": "minute-2026-04",
+        "assets": [
+          {
+            "name": "minute_2026-04-01.parquet",
+            "size": 4450734
+          },
+          {
+            "name": "minute_2026-04-02.parquet",
+            "size": 4128242
+          },
+          {
+            "name": "minute_2026-04-06.parquet",
+            "size": 6460464
+          },
+          {
+            "name": "minute_2026-04-07.parquet",
+            "size": 7673219
+          },
+          {
+            "name": "minute_2026-04-08.parquet",
+            "size": 10510376
+          },
+          {
+            "name": "minute_2026-04-09.parquet",
+            "size": 10413978
+          },
+          {
+            "name": "minute_2026-04-10.parquet",
+            "size": 9780733
+          },
+          {
+            "name": "minute_2026-04-13.parquet",
+            "size": 10394421
+          },
+          {
+            "name": "minute_2026-04-15.parquet",
+            "size": 1028319
+          },
+          {
+            "name": "minute_2026-04-16.parquet",
+            "size": 418354
+          },
+          {
+            "name": "minute_2026-04-17.parquet",
+            "size": 5843131
+          },
+          {
+            "name": "minute_2026-04-20.parquet",
+            "size": 6946220
+          },
+          {
+            "name": "minute_2026-04-21.parquet",
+            "size": 7494937
+          },
+          {
+            "name": "minute_2026-04-22.parquet",
+            "size": 10161216
+          },
+          {
+            "name": "minute_2026-04-23.parquet",
+            "size": 10341504
+          },
+          {
+            "name": "minute_2026-04-24.parquet",
+            "size": 10212766
+          },
+          {
+            "name": "minute_2026-04-27.parquet",
+            "size": 10747281
+          },
+          {
+            "name": "minute_2026-04-28.parquet",
+            "size": 10553684
+          },
+          {
+            "name": "minute_2026-04-29.parquet",
+            "size": 10655268
+          },
+          {
+            "name": "minute_2026-04-30.parquet",
+            "size": 10340641
+          }
+        ]
+      },
+      {
+        "tag": "minute-2026-03",
+        "assets": [
+          {
+            "name": "minute_2026-03-02.parquet",
+            "size": 7356990
+          },
+          {
+            "name": "minute_2026-03-04.parquet",
+            "size": 7827507
+          },
+          {
+            "name": "minute_2026-03-05.parquet",
+            "size": 2600297
+          },
+          {
+            "name": "minute_2026-03-06.parquet",
+            "size": 8301
+          },
+          {
+            "name": "minute_2026-03-23.parquet",
+            "size": 10677705
+          },
+          {
+            "name": "minute_2026-03-24.parquet",
+            "size": 11023647
+          },
+          {
+            "name": "minute_2026-03-25.parquet",
+            "size": 6555706
+          },
+          {
+            "name": "minute_2026-03-27.parquet",
+            "size": 8360630
+          },
+          {
+            "name": "minute_2026-03-30.parquet",
+            "size": 11064263
+          }
+        ]
+      },
+      {
+        "tag": "minute-2026-02",
+        "assets": [
+          {
+            "name": "minute_2026-02-01.parquet",
+            "size": 10100278
+          },
+          {
+            "name": "minute_2026-02-02.parquet",
+            "size": 3780516
+          },
+          {
+            "name": "minute_2026-02-03.parquet",
+            "size": 7032914
+          },
+          {
+            "name": "minute_2026-02-04.parquet",
+            "size": 10044496
+          },
+          {
+            "name": "minute_2026-02-05.parquet",
+            "size": 9609547
+          },
+          {
+            "name": "minute_2026-02-06.parquet",
+            "size": 3498302
+          },
+          {
+            "name": "minute_2026-02-27.parquet",
+            "size": 6387651
+          }
+        ]
+      },
+      {
+        "tag": "minute-2026-01",
+        "assets": [
+          {
+            "name": "minute_2026-01-13.parquet",
+            "size": 7024121
+          },
+          {
+            "name": "minute_2026-01-14.parquet",
+            "size": 9369640
+          },
+          {
+            "name": "minute_2026-01-16.parquet",
+            "size": 6850996
+          },
+          {
+            "name": "minute_2026-01-19.parquet",
+            "size": 3411047
+          },
+          {
+            "name": "minute_2026-01-20.parquet",
+            "size": 5202190
+          },
+          {
+            "name": "minute_2026-01-21.parquet",
+            "size": 5335560
+          },
+          {
+            "name": "minute_2026-01-22.parquet",
+            "size": 1595944
+          },
+          {
+            "name": "minute_2026-01-30.parquet",
+            "size": 6825444
+          }
+        ]
+      },
+      {
+        "tag": "data-249",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 914374656
+          }
+        ]
+      },
+      {
+        "tag": "data-248",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 913371136
+          }
+        ]
+      },
+      {
+        "tag": "data-247",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 911060992
+          }
+        ]
+      },
+      {
+        "tag": "data-246",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 915202048
+          }
+        ]
+      },
+      {
+        "tag": "data-245",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 915845120
+          }
+        ]
+      },
+      {
+        "tag": "data-244",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 915968000
+          }
+        ]
+      },
+      {
+        "tag": "data-243",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 958709760
+          }
+        ]
+      },
+      {
+        "tag": "data-242",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 470982656
+          }
+        ]
+      },
+      {
+        "tag": "data-241",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 633065472
+          }
+        ]
+      },
+      {
+        "tag": "data-240",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 921165824
+          }
+        ]
+      },
+      {
+        "tag": "data-239",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 783847424
+          }
+        ]
+      },
+      {
+        "tag": "data-238",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 914362368
+          }
+        ]
+      },
+      {
+        "tag": "data-237",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 888438784
+          }
+        ]
+      },
+      {
+        "tag": "data-236",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 876253184
+          }
+        ]
+      },
+      {
+        "tag": "data-235",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 911339520
+          }
+        ]
+      },
+      {
+        "tag": "data-234",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 912424960
+          }
+        ]
+      },
+      {
+        "tag": "data-233",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 619614208
+          }
+        ]
+      },
+      {
+        "tag": "data-232",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 916082688
+          }
+        ]
+      },
+      {
+        "tag": "data-231",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 911945728
+          }
+        ]
+      },
+      {
+        "tag": "data-230",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 911630336
+          }
+        ]
+      },
+      {
+        "tag": "data-229",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 912240640
+          }
+        ]
+      },
+      {
+        "tag": "data-228",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 916123648
+          }
+        ]
+      },
+      {
+        "tag": "data-227",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 894312448
+          }
+        ]
+      },
+      {
+        "tag": "data-226",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 914882560
+          }
+        ]
+      },
+      {
+        "tag": "data-225",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 912687104
+          }
+        ]
+      },
+      {
+        "tag": "data-224",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 915521536
+          }
+        ]
+      },
+      {
+        "tag": "data-223",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 920952832
+          }
+        ]
+      },
+      {
+        "tag": "data-222",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 918528000
+          }
+        ]
+      },
+      {
+        "tag": "data-221",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 771121152
+          }
+        ]
+      },
+      {
+        "tag": "data-220",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 741322752
+          }
+        ]
+      },
+      {
+        "tag": "data-219",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 762417152
+          }
+        ]
+      },
+      {
+        "tag": "data-218",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 765255680
+          }
+        ]
+      },
+      {
+        "tag": "data-217",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 765177856
+          }
+        ]
+      },
+      {
+        "tag": "data-216",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 909762560
+          }
+        ]
+      },
+      {
+        "tag": "data-215",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 892776448
+          }
+        ]
+      },
+      {
+        "tag": "data-214",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 890048512
+          }
+        ]
+      },
+      {
+        "tag": "data-213",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 897654784
+          }
+        ]
+      },
+      {
+        "tag": "data-212",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 901906432
+          }
+        ]
+      },
+      {
+        "tag": "data-211",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 902012928
+          }
+        ]
+      },
+      {
+        "tag": "data-210",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 906612736
+          }
+        ]
+      },
+      {
+        "tag": "data-209",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 906153984
+          }
+        ]
+      },
+      {
+        "tag": "data-208",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 909549568
+          }
+        ]
+      },
+      {
+        "tag": "data-207",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 907104256
+          }
+        ]
+      },
+      {
+        "tag": "data-206",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 971464704
+          }
+        ]
+      },
+      {
+        "tag": "data-205",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 773808128
+          }
+        ]
+      },
+      {
+        "tag": "data-204",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 584077312
+          }
+        ]
+      },
+      {
+        "tag": "data-203",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 383385600
+          }
+        ]
+      },
+      {
+        "tag": "data-202",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 383385600
+          }
+        ]
+      },
+      {
+        "tag": "data-201",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 191373312
+          }
+        ]
+      },
+      {
+        "tag": "data-200",
+        "assets": []
+      },
+      {
+        "tag": "data-199",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 2112466944
+          }
+        ]
+      },
+      {
+        "tag": "data-198",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 1921331200
+          }
+        ]
+      },
+      {
+        "tag": "data-197",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 1722613760
+          }
+        ]
+      },
+      {
+        "tag": "data-196",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 1541017600
+          }
+        ]
+      },
+      {
+        "tag": "data-195",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 1349783552
+          }
+        ]
+      },
+      {
+        "tag": "data-194",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 1150640128
+          }
+        ]
+      },
+      {
+        "tag": "data-193",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 955138048
+          }
+        ]
+      },
+      {
+        "tag": "data-192",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 771612672
+          }
+        ]
+      },
+      {
+        "tag": "data-191",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 581644288
+          }
+        ]
+      },
+      {
+        "tag": "data-190",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 385572864
+          }
+        ]
+      },
+      {
+        "tag": "data-189",
+        "assets": []
+      },
+      {
+        "tag": "data-188",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 2093993984
+          }
+        ]
+      },
+      {
+        "tag": "data-187",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 1902596096
+          }
+        ]
+      },
+      {
+        "tag": "data-186",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 1677451264
+          }
+        ]
+      },
+      {
+        "tag": "data-185",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 1517457408
+          }
+        ]
+      },
+      {
+        "tag": "data-184",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 1326473216
+          }
+        ]
+      },
+      {
+        "tag": "data-183",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 1134772224
+          }
+        ]
+      },
+      {
+        "tag": "data-182",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 945201152
+          }
+        ]
+      },
+      {
+        "tag": "data-181",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 756879360
+          }
+        ]
+      },
+      {
+        "tag": "data-180",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 563773440
+          }
+        ]
+      },
+      {
+        "tag": "data-179",
+        "assets": []
+      },
+      {
+        "tag": "data-178",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 958341120
+          }
+        ]
+      },
+      {
+        "tag": "data-177",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 769302528
+          }
+        ]
+      },
+      {
+        "tag": "data-176",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 572997632
+          }
+        ]
+      },
+      {
+        "tag": "data-175",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 572997632
+          }
+        ]
+      },
+      {
+        "tag": "data-174",
+        "assets": []
+      },
+      {
+        "tag": "data-173",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 2090459136
+          }
+        ]
+      },
+      {
+        "tag": "data-172",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 1897459712
+          }
+        ]
+      },
+      {
+        "tag": "data-171",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 1706061824
+          }
+        ]
+      },
+      {
+        "tag": "data-170",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 1512099840
+          }
+        ]
+      },
+      {
+        "tag": "data-169",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 1320173568
+          }
+        ]
+      },
+      {
+        "tag": "data-168",
+        "assets": [
+          {
+            "name": "zerodha_data.db",
+            "size": 1128476672
+          }
+        ]
+      }
+    ],
+    "seconds": 2.15
+  },
+  {
+    "id": "addyfu-contents",
+    "kind": "github_contents",
+    "query": null,
+    "url": null,
+    "endpoint": "repos/addyfu/zerodha-data/contents",
+    "http_status": 0,
+    "bytes": 38412,
+    "items": [
+      {
+        "name": ".cursorindexingignore",
+        "type": "file",
+        "size": 110
+      },
+      {
+        "name": ".env.example",
+        "type": "file",
+        "size": 380
+      },
+      {
+        "name": ".gitattributes",
+        "type": "file",
+        "size": 17
+      },
+      {
+        "name": ".github",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": ".gitignore",
+        "type": "file",
+        "size": 343
+      },
+      {
+        "name": ".specstory",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "README.md",
+        "type": "file",
+        "size": 6235
+      },
+      {
+        "name": "SETUP_GUIDE.md",
+        "type": "file",
+        "size": 14958
+      },
+      {
+        "name": "ZerodhaMonitor.xml",
+        "type": "file",
+        "size": 1368
+      },
+      {
+        "name": "archive_minute.py",
+        "type": "file",
+        "size": 5036
+      },
+      {
+        "name": "cas_logger.py",
+        "type": "file",
+        "size": 16751
+      },
+      {
+        "name": "cloud_collector.py",
+        "type": "file",
+        "size": 19600
+      },
+      {
+        "name": "colab",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "config.example.py",
+        "type": "file",
+        "size": 197
+      },
+      {
+        "name": "daily_collector.py",
+        "type": "file",
+        "size": 19373
+      },
+      {
+        "name": "data",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "data_manager.py",
+        "type": "file",
+        "size": 10342
+      },
+      {
+        "name": "deploy",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "deploy_units",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "docs",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "fetch_all_instruments.py",
+        "type": "file",
+        "size": 2662
+      },
+      {
+        "name": "full_analysis_20260116_002552.csv",
+        "type": "file",
+        "size": 6993
+      },
+      {
+        "name": "instruments_downloader.py",
+        "type": "file",
+        "size": 4308
+      },
+      {
+        "name": "kite",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "minute_history.py",
+        "type": "file",
+        "size": 1617
+      },
+      {
+        "name": "niche-strategy-research-brief.md",
+        "type": "file",
+        "size": 36251
+      },
+      {
+        "name": "options_collector.py",
+        "type": "file",
+        "size": 19507
+      },
+      {
+        "name": "parallel_results_20260116_001357.csv",
+        "type": "file",
+        "size": 6993
+      },
+      {
+        "name": "replit",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "requirements.txt",
+        "type": "file",
+        "size": 267
+      },
+      {
+        "name": "run_monitor.bat",
+        "type": "file",
+        "size": 128
+      },
+      {
+        "name": "secrets.example.py",
+        "type": "file",
+        "size": 491
+      },
+      {
+        "name": "setup_scheduler.ps1",
+        "type": "file",
+        "size": 4921
+      },
+      {
+        "name": "signals_20260116_002102.csv",
+        "type": "file",
+        "size": 3726
+      },
+      {
+        "name": "signals_20260116_002236.csv",
+        "type": "file",
+        "size": 3726
+      },
+      {
+        "name": "signals_20260116_002420.csv",
+        "type": "file",
+        "size": 3726
+      },
+      {
+        "name": "start_monitor.py",
+        "type": "file",
+        "size": 4138
+      },
+      {
+        "name": "sub",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "telegram_bot.py",
+        "type": "file",
+        "size": 12972
+      },
+      {
+        "name": "test_archive_minute.py",
+        "type": "file",
+        "size": 4484
+      },
+      {
+        "name": "test_cas_logger.py",
+        "type": "file",
+        "size": 13138
+      },
+      {
+        "name": "test_options_collector.py",
+        "type": "file",
+        "size": 11286
+      },
+      {
+        "name": "test_report_marks.py",
+        "type": "file",
+        "size": 8133
+      },
+      {
+        "name": "tick_collector.py",
+        "type": "file",
+        "size": 16683
+      },
+      {
+        "name": "update_enctoken.py",
+        "type": "file",
+        "size": 2284
+      },
+      {
+        "name": "update_token.bat",
+        "type": "file",
+        "size": 382
+      },
+      {
+        "name": "upload_minute_parquet.sh",
+        "type": "file",
+        "size": 725
+      },
+      {
+        "name": "zerodha_auto_login.py",
+        "type": "file",
+        "size": 7934
+      },
+      {
+        "name": "zerodha_scraper.py",
+        "type": "file",
+        "size": 16045
+      }
+    ],
+    "seconds": 2.18
+  }
+]

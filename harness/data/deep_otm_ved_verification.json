@@ -1,0 +1,73 @@
+{
+  "research": "Deep OTM candidate #9 — VED Nov-16 exact-contract restoration and combined bounded diagnostic",
+  "research_date": "2026-12-24",
+  "bot_status": "NOT_READY_NOT_APPROVED",
+  "multi_instrument_gate": "NOT_MET",
+  "candidate_9": {
+    "status": "unverified_rejected_as_proof_37_of_37_bounded_diagnostics",
+    "covered_contracts": 37,
+    "uncovered_dates": [],
+    "covered_date_min": "2026-01-05",
+    "covered_date_max": "2026-11-16",
+    "entry_bar_found": 37,
+    "entry_close_exact": 14,
+    "entry_in_range": 36,
+    "entry_near_range": 37,
+    "peak_bar_after_entry": 36,
+    "exit_bar_after_entry": 37,
+    "causal_peak_then_exit": 29,
+    "timestamp_causal_sequences": {
+      "-1": 30,
+      "0": 29,
+      "1": 28
+    },
+    "fixed_15m_replay_diagnostic": {
+      "wins": 37,
+      "losses": 0,
+      "net_1lot_75_before_costs": 108542.25,
+      "net_1lot_65_before_costs": 94069.95,
+      "warning": "Predetermined ledger entries and a different exit rule; not causal validation or 100% WR proof"
+    },
+    "nov16_restoration": {
+      "source": "Ved-Aghera-15/dhan-nifty-sensex-options-1min data-v1",
+      "contract": "NIFTY-Nov2026-25200-PE",
+      "bars": 385,
+      "official_high_low_match": true,
+      "official_lot": 65,
+      "entry_close_exact": false,
+      "entry_in_range": true,
+      "causal_peak_then_exit": true
+    },
+    "official_verification": {
+      "official_files": 8,
+      "target_contracts_verified": 8,
+      "high_low_matches": 8,
+      "official_lot_65_matches": 8,
+      "official_lot_size_values": [65],
+      "source_engine_lot_75_confirmed": false,
+      "intraday_missing_dates": []
+    },
+    "constituent_diagnostic": {
+      "sessions": 1,
+      "date": "2026-11-16",
+      "source": "addyfu/zerodha-data minute-2026-11",
+      "bars_per_top10_stock": 360,
+      "direction_gate_pass": {
+        "-1": 0,
+        "0": 0,
+        "1": 1
+      },
+      "warning": "Pre-entry diagnostic only; post_surge, causal exits, fills and costs remain undefined"
+    }
+  },
+  "source_manifests": [
+    "backtest/deep_otm/verification_8_9/data/ved_download_manifest.json",
+    "backtest/deep_otm/verification_8_9/data/addyfu_minute_download_manifest.json",
+    "backtest/deep_otm/verification_8_9/data/addyfu_download_manifest.json",
+    "backtest/deep_otm/verification_8_9/data/addyfu_official_manifest.json"
+  ],
+  "derived_manifest": "backtest/deep_otm/verification_8_9/data/ved_derived_manifest.json",
+  "verifier": "python3 backtest/deep_otm/verification_8_9/scripts/verify_ved_results.py --stage",
+  "raw_market_data_committed": false,
+  "warning": "37/37 exact-contract coverage is a data-coverage milestone, not strategy validation. Causal signals, ratchet exits, fills, costs, all-session constituents and the 100% WR claim remain unvalidated."
+}

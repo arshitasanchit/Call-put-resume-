@@ -1,0 +1,370 @@
+{
+  "source_repository": "ca-manmohan/bhairava-1dte-monday-555",
+  "source_commit": "4cb16121fcf9bd97007f493777b5392062a8d2fb",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 10155,
+      "sha256": "ff23e0015f6690c46945b1b05b5c036866c04e185426f829973d638bb03e1a0b",
+      "status": "downloaded"
+    },
+    {
+      "path": "code/bhairava_engine.py",
+      "bytes": 6331,
+      "sha256": "881e2c803978a1342b31aba9e51d2f3e11be0ae1fce5fdf7cd60ae84cae58e97",
+      "status": "downloaded"
+    },
+    {
+      "path": "code/symbolic_bhairava_invariant.py",
+      "bytes": 3307,
+      "sha256": "3c5f82a03eb840857aba57c3b933783a6b2629f0810e7a767ebed09ccbe06552",
+      "status": "downloaded"
+    },
+    {
+      "path": "code/top10_constituent_engine.py",
+      "bytes": 4640,
+      "sha256": "6a18e154ce71cf938584581cd9d124034eacd3f6fd78f6b5714b7b7bda133672",
+      "status": "downloaded"
+    },
+    {
+      "path": "data/monday_2026_24lot_execution_audit.csv",
+      "bytes": 3787,
+      "sha256": "d68165d8a190b6b7e686ff49b9d3f20e02b7c9f16c708a85534138b9a0540cb9",
+      "status": "downloaded"
+    },
+    {
+      "path": "data/monday_2026_all_sessions_audit.csv",
+      "bytes": 8984,
+      "sha256": "e4ee3d10ada8dcf22a793825da73e3113be6bb876ed1e16e9dccf9d40eb501b0",
+      "status": "downloaded"
+    },
+    {
+      "path": "data/monday_2026_all_sessions_audit_28trades_backup.csv",
+      "bytes": 5744,
+      "sha256": "22071f12b224ca192ad93fddf6458de9486e200eda817ab961656c07c7eab5b9",
+      "status": "downloaded"
+    },
+    {
+      "path": "data/monday_2026_constituents_during_abnormal_vol.csv",
+      "bytes": 2220,
+      "sha256": "46386b02e44cf4ea2d3262b7384a1d888ec005add74fee5567f26f09b5665146",
+      "status": "downloaded"
+    },
+    {
+      "path": "data/monday_2026_continuous_otm2_audit.csv",
+      "bytes": 8984,
+      "sha256": "e4ee3d10ada8dcf22a793825da73e3113be6bb876ed1e16e9dccf9d40eb501b0",
+      "status": "downloaded"
+    },
+    {
+      "path": "data/monday_2026_near_otm1_audit.csv",
+      "bytes": 6588,
+      "sha256": "f417fa7f7ea396476049f939ef81132b94359ca23bcea98b1a2fdf039375df8b",
+      "status": "downloaded"
+    },
+    {
+      "path": "data/monday_2026_non_traded_audit.csv",
+      "bytes": 2601,
+      "sha256": "6ccc743e2be147d45a1a5e5f0f5786bcd8cf0264f8b596c8cb4434ddf925db6f",
+      "status": "downloaded"
+    },
+    {
+      "path": "data/monday_2026_non_traded_deep_audit.csv",
+      "bytes": 1765,
+      "sha256": "f88876175805f3462bb1838d29f575aed23c33ae1a91a428333c01f13e44a0ed",
+      "status": "downloaded"
+    },
+    {
+      "path": "data/monday_2026_otm2_audit.csv",
+      "bytes": 9069,
+      "sha256": "f991d92f185f0db1518fc91005f04877884fc751c3cd8a2586f8f33b11ace23a",
+      "status": "downloaded"
+    },
+    {
+      "path": "data/monday_2026_top10_burst_conformance.csv",
+      "bytes": 2353,
+      "sha256": "e704693f76af4872ac56512d61a2fc86146b0a48b999bd1024d50b7c4709138f",
+      "status": "downloaded"
+    },
+    {
+      "path": "data/monday_2026_volume_gamma_audit.csv",
+      "bytes": 3417,
+      "sha256": "fb09f96c4b01ea3bf6d32e2d7197b86d27b426173f7893a28ae05b3fb2491c4a",
+      "status": "downloaded"
+    },
+    {
+      "path": "data/monday_to_tuesday_expiry_mechanics.csv",
+      "bytes": 2256,
+      "sha256": "2f33259efc7cd44c0d07e518cf3ca1975afa4a08ba3957d20c05bd8d4710ae6f",
+      "status": "downloaded"
+    },
+    {
+      "path": "data/time_gated_vs_continuous_constituent_comparison.csv",
+      "bytes": 945,
+      "sha256": "a6547ecce76b4a54b0cfa516f3380690c743183b4030c97b9d415903b9fb6a8f",
+      "status": "downloaded"
+    }
+  ],
+  "main_rows": 37,
+  "backup_rows": 28,
+  "main_and_continuous_byte_identical": true,
+  "main_pts_captured_vs_exit_minus_entry_mismatch_count": 15,
+  "main_max_gain_below_45_count": 22,
+  "backup_post_surge_present_count": 21,
+  "backup_post_surge_missing_count": 7,
+  "main_and_nontraded_overlap_dates": [
+    "2026-03-09",
+    "2026-04-06",
+    "2026-05-11",
+    "2026-05-18",
+    "2026-05-25",
+    "2026-06-01",
+    "2026-06-08",
+    "2026-06-15",
+    "2026-07-27"
+  ],
+  "comparisons": {
+    "main_vs_monday_2026_continuous_otm2_audit.csv": {
+      "left_file": "monday_2026_all_sessions_audit.csv",
+      "right_file": "monday_2026_continuous_otm2_audit.csv",
+      "left_rows": 37,
+      "right_rows": 37,
+      "common_dates": 37,
+      "left_only_dates": [],
+      "right_only_dates": [],
+      "strike_matches": 37,
+      "opt_type_matches": 37,
+      "start_time_matches": 37,
+      "start_px_matches": 37,
+      "peak_px_matches": 37,
+      "exit_px_matches": 37,
+      "pts_captured_matches": 37,
+      "max_gain_pct_matches": 37,
+      "all_key_fields_match": 37
+    },
+    "main_vs_monday_2026_otm2_audit.csv": {
+      "left_file": "monday_2026_all_sessions_audit.csv",
+      "right_file": "monday_2026_otm2_audit.csv",
+      "left_rows": 37,
+      "right_rows": 37,
+      "common_dates": 36,
+      "left_only_dates": [
+        "2026-11-16"
+      ],
+      "right_only_dates": [
+        "2026-08-03"
+      ],
+      "strike_matches": 36,
+      "opt_type_matches": 36,
+      "start_time_matches": 36,
+      "start_px_matches": 36,
+      "peak_px_matches": 36,
+      "exit_px_matches": 36,
+      "pts_captured_matches": 36,
+      "max_gain_pct_matches": 36,
+      "all_key_fields_match": 36
+    },
+    "main_vs_monday_2026_near_otm1_audit.csv": {
+      "left_file": "monday_2026_all_sessions_audit.csv",
+      "right_file": "monday_2026_near_otm1_audit.csv",
+      "left_rows": 37,
+      "right_rows": 37,
+      "common_dates": 36,
+      "left_only_dates": [
+        "2026-11-16"
+      ],
+      "right_only_dates": [
+        "2026-08-03"
+      ],
+      "strike_matches": 7,
+      "opt_type_matches": 36,
+      "start_time_matches": 36,
+      "start_px_matches": 7,
+      "peak_px_matches": 0,
+      "exit_px_matches": 0,
+      "pts_captured_matches": 1,
+      "max_gain_pct_matches": 0,
+      "all_key_fields_match": 0
+    },
+    "main_vs_monday_2026_all_sessions_audit_28trades_backup.csv": {
+      "left_file": "monday_2026_all_sessions_audit.csv",
+      "right_file": "monday_2026_all_sessions_audit_28trades_backup.csv",
+      "left_rows": 37,
+      "right_rows": 28,
+      "common_dates": 27,
+      "left_only_dates": [
+        "2026-03-09",
+        "2026-04-06",
+        "2026-05-11",
+        "2026-05-18",
+        "2026-05-25",
+        "2026-06-01",
+        "2026-06-08",
+        "2026-06-15",
+        "2026-07-27",
+        "2026-11-16"
+      ],
+      "right_only_dates": [
+        "2026-08-03"
+      ],
+      "strike_matches": 4,
+      "opt_type_matches": 27,
+      "start_time_matches": 27,
+      "start_px_matches": 4,
+      "peak_px_matches": 0,
+      "exit_px_matches": 0,
+      "pts_captured_matches": 1,
+      "max_gain_pct_matches": 0,
+      "all_key_fields_match": 0
+    },
+    "main_vs_monday_2026_top10_burst_conformance.csv": {
+      "left_file": "monday_2026_all_sessions_audit.csv",
+      "right_file": "monday_2026_top10_burst_conformance.csv",
+      "left_rows": 37,
+      "right_rows": 28,
+      "common_dates": 27,
+      "left_only_dates": [
+        "2026-03-09",
+        "2026-04-06",
+        "2026-05-11",
+        "2026-05-18",
+        "2026-05-25",
+        "2026-06-01",
+        "2026-06-08",
+        "2026-06-15",
+        "2026-07-27",
+        "2026-11-16"
+      ],
+      "right_only_dates": [
+        "2026-08-03"
+      ],
+      "strike_matches": 4,
+      "opt_type_matches": 27,
+      "start_time_matches": 27,
+      "start_px_matches": 0,
+      "peak_px_matches": 0,
+      "exit_px_matches": 0,
+      "pts_captured_matches": 0,
+      "max_gain_pct_matches": 0,
+      "all_key_fields_match": 0
+    },
+    "main_vs_monday_2026_volume_gamma_audit.csv": {
+      "left_file": "monday_2026_all_sessions_audit.csv",
+      "right_file": "monday_2026_volume_gamma_audit.csv",
+      "left_rows": 37,
+      "right_rows": 28,
+      "common_dates": 27,
+      "left_only_dates": [
+        "2026-03-09",
+        "2026-04-06",
+        "2026-05-11",
+        "2026-05-18",
+        "2026-05-25",
+        "2026-06-01",
+        "2026-06-08",
+        "2026-06-15",
+        "2026-07-27",
+        "2026-11-16"
+      ],
+      "right_only_dates": [
+        "2026-08-03"
+      ],
+      "strike_matches": 4,
+      "opt_type_matches": 27,
+      "start_time_matches": 27,
+      "start_px_matches": 0,
+      "peak_px_matches": 0,
+      "exit_px_matches": 0,
+      "pts_captured_matches": 0,
+      "max_gain_pct_matches": 0,
+      "all_key_fields_match": 0
+    },
+    "main_vs_monday_2026_24lot_execution_audit.csv": {
+      "left_file": "monday_2026_all_sessions_audit.csv",
+      "right_file": "monday_2026_24lot_execution_audit.csv",
+      "left_rows": 37,
+      "right_rows": 28,
+      "common_dates": 27,
+      "left_only_dates": [
+        "2026-03-09",
+        "2026-04-06",
+        "2026-05-11",
+        "2026-05-18",
+        "2026-05-25",
+        "2026-06-01",
+        "2026-06-08",
+        "2026-06-15",
+        "2026-07-27",
+        "2026-11-16"
+      ],
+      "right_only_dates": [
+        "2026-08-03"
+      ],
+      "strike_matches": 4,
+      "opt_type_matches": 27,
+      "start_time_matches": 27,
+      "start_px_matches": 4,
+      "peak_px_matches": 0,
+      "exit_px_matches": 0,
+      "pts_captured_matches": 0,
+      "max_gain_pct_matches": 0,
+      "all_key_fields_match": 0
+    },
+    "backup_vs_monday_2026_top10_burst_conformance.csv": {
+      "left_file": "monday_2026_all_sessions_audit_28trades_backup.csv",
+      "right_file": "monday_2026_top10_burst_conformance.csv",
+      "left_rows": 28,
+      "right_rows": 28,
+      "common_dates": 28,
+      "left_only_dates": [],
+      "right_only_dates": [],
+      "strike_matches": 28,
+      "opt_type_matches": 28,
+      "start_time_matches": 28,
+      "start_px_matches": 0,
+      "peak_px_matches": 0,
+      "exit_px_matches": 0,
+      "pts_captured_matches": 0,
+      "max_gain_pct_matches": 28,
+      "all_key_fields_match": 0
+    },
+    "backup_vs_monday_2026_volume_gamma_audit.csv": {
+      "left_file": "monday_2026_all_sessions_audit_28trades_backup.csv",
+      "right_file": "monday_2026_volume_gamma_audit.csv",
+      "left_rows": 28,
+      "right_rows": 28,
+      "common_dates": 28,
+      "left_only_dates": [],
+      "right_only_dates": [],
+      "strike_matches": 28,
+      "opt_type_matches": 28,
+      "start_time_matches": 28,
+      "start_px_matches": 0,
+      "peak_px_matches": 0,
+      "exit_px_matches": 0,
+      "pts_captured_matches": 0,
+      "max_gain_pct_matches": 0,
+      "all_key_fields_match": 0
+    },
+    "backup_vs_monday_2026_24lot_execution_audit.csv": {
+      "left_file": "monday_2026_all_sessions_audit_28trades_backup.csv",
+      "right_file": "monday_2026_24lot_execution_audit.csv",
+      "left_rows": 28,
+      "right_rows": 28,
+      "common_dates": 28,
+      "left_only_dates": [],
+      "right_only_dates": [],
+      "strike_matches": 28,
+      "opt_type_matches": 28,
+      "start_time_matches": 28,
+      "start_px_matches": 28,
+      "peak_px_matches": 28,
+      "exit_px_matches": 28,
+      "pts_captured_matches": 0,
+      "max_gain_pct_matches": 0,
+      "all_key_fields_match": 28
+    }
+  },
+  "warning": "These are source-internal ledger consistency checks, not independent market-data validation. Conflicting ledgers and missing causal implementation fail closed.",
+  "source_tree_url": "https://github.com/ca-manmohan/bhairava-1dte-monday-555/tree/4cb16121fcf9bd97007f493777b5392062a8d2fb"
+}

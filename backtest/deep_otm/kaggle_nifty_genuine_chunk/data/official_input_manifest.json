@@ -1,0 +1,86 @@
+[
+  {
+    "date": "2021-10-14",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2021/OCT/fo14OCT2021bhav.csv.zip",
+    "file": "fo14OCT2021bhav.csv",
+    "bytes": 5169672,
+    "sha256": "3251dce19db565a578cdf05f2f98431dd25967eb1848e033cbcc04b2ad8ac740"
+  },
+  {
+    "date": "2021-10-21",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2021/OCT/fo21OCT2021bhav.csv.zip",
+    "file": "fo21OCT2021bhav.csv",
+    "bytes": 5309375,
+    "sha256": "4d78973229e926d57858056b4157c8c16a8a0f0db6ebbf93e425b119cc4a90a1"
+  },
+  {
+    "date": "2021-10-28",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2021/OCT/fo28OCT2021bhav.csv.zip",
+    "file": "fo28OCT2021bhav.csv",
+    "bytes": 5483002,
+    "sha256": "7022ed15e43d1f6972a5f69d795fd7b5430c0cb35da8c24293b326fb0454c4bd"
+  },
+  {
+    "date": "2021-11-03",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2021/NOV/fo03NOV2021bhav.csv.zip",
+    "file": "fo03NOV2021bhav.csv",
+    "bytes": 5107243,
+    "sha256": "d4532532af6d1ed60d8b381e1c12ad145faddf6c5a9cf5ae19a6615d96a434e3"
+  },
+  {
+    "date": "2021-11-11",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2021/NOV/fo11NOV2021bhav.csv.zip",
+    "file": "fo11NOV2021bhav.csv",
+    "bytes": 5164029,
+    "sha256": "491f518ebf6eb4f3ae8d9bfc964a15386b7418ea428d8c882d980cde7ad47c86"
+  },
+  {
+    "date": "2021-11-18",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2021/NOV/fo18NOV2021bhav.csv.zip",
+    "file": "fo18NOV2021bhav.csv",
+    "bytes": 5255223,
+    "sha256": "847c5e9e72bba624144914296848feaf73e80bc998554df74b6695387ea72dbb"
+  },
+  {
+    "date": "2021-11-25",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2021/NOV/fo25NOV2021bhav.csv.zip",
+    "file": "fo25NOV2021bhav.csv",
+    "bytes": 5388618,
+    "sha256": "ae7d84be5a147352de6d59790e8b8f15d814dd02f3bee338f3183b2aae12716e"
+  },
+  {
+    "date": "2021-12-02",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2021/DEC/fo02DEC2021bhav.csv.zip",
+    "file": "fo02DEC2021bhav.csv",
+    "bytes": 4987040,
+    "sha256": "34b83d4196e87d0999c505372c6d3ca45d722e396637774b21a2f04e04ee56ee"
+  },
+  {
+    "date": "2021-12-09",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2021/DEC/fo09DEC2021bhav.csv.zip",
+    "file": "fo09DEC2021bhav.csv",
+    "bytes": 5026873,
+    "sha256": "a16c83f2d335317ec90764c1847483bf2b3f53a575235b1b140f5946b51e4ddc"
+  },
+  {
+    "date": "2021-12-16",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2021/DEC/fo16DEC2021bhav.csv.zip",
+    "file": "fo16DEC2021bhav.csv",
+    "bytes": 5039251,
+    "sha256": "9c49ef84d8ad2ddd86ebce2a46c5b974ac88aac0b7ac30bfe5e5931fc276cd1e"
+  },
+  {
+    "date": "2021-12-23",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2021/DEC/fo23DEC2021bhav.csv.zip",
+    "file": "fo23DEC2021bhav.csv",
+    "bytes": 5151289,
+    "sha256": "942c01dc579e03b9ed5d23fa5d15e46b7bf9f2adfa1326bc9ea51b516b9d727a"
+  },
+  {
+    "date": "2021-12-30",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2021/DEC/fo30DEC2021bhav.csv.zip",
+    "file": "fo30DEC2021bhav.csv",
+    "bytes": 5263337,
+    "sha256": "38c7b80b58c7e0d67f2b43fa1abb70c7287c4de617e8bf67816c31a861d0e77b"
+  }
+]

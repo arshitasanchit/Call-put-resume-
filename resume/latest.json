@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "status": "PASS",
+  "generated_at": "2026-12-26T01:12:50.243881+00:00",
+  "repo_root": "/workspace/github__arshitasanchit__Call-put-resume-",
+  "branch": "vibe/rulebook-72a178",
+  "head": "af1271cc4a28afd8251cf31c65f25290a3e3a937",
+  "state": {
+    "last_exp": "reference-verification-ranking-2026-12-26-replay-expansion",
+    "next_exp": "options-lab-expiry-put-multi-instrument-validation",
+    "last_round_commit": "57a5cbdb16f31b6155ab271349967090ef2f4436",
+    "next_action": "Resume from memory/2026-12-26/reference-verification-ranking.md, backtest/deep_otm/closest_to_100/reference_verification_summary.json and backtest/deep_otm/closest_to_100/reference_replay_expansion/README.md. Follow-up bounded original-rule replays: wide condor 153 trades, 91.50% net WR, +INR 10442.03 with 150 overlapping strike/exit-reason matches; Rs1 41 trades through 2026-07-21, 39 gross/net wins (95.12%), +INR 4647.50 gross/+INR 321.32 net; last-30-minute 42 trades, 40 gross wins but 1 net win, +INR 1248 gross/-INR 3119.04 net (rejected after costs); corrected max-pain subset 19/19 wins, +INR 15565.88 fixed65 net, 16/19 causal max-pain/strike matches. These are bounded NIFTY research results, not full-period proof or live approval. Next: authorized complete raw chains for Rs1 last 10 dates, last-30-minute remaining dates, max-pain full 60/OI coverage, wide-condor unmatched/later sessions and Heston; then 2-4 genuinely different instruments with actual margin, costs, liquidity and OOS validation. Options-lab remains strongest selling research candidate: 0.75% 76/79 wins (96.2%) +INR 36107.50; 1% 79/79 wins (100%) +INR 25541.41 quoted/+INR 26457.52 roll; naked short puts, not buying proof. Deep-OTM/HLLP buying has no verified 95-100% candidate. Bot NOT_READY_NOT_APPROVED; multi-instrument gate NOT_MET.",
+    "pending_user": "For the new ranking no immediate user input is required. Existing #8/#9 gates remain: provide the causal Bhairava post_surge/Omega/signal/exit/ratchet specification, warmup/lookback rules and authorized execution/fill/cost evidence if pursuing that variant; #8 still requires authorized ThetaData/P123 actual-symbol coverage. No payment, signup, deployment or live trading without explicit approval.",
+    "bot_status": "NOT_READY_NOT_APPROVED",
+    "multi_instrument_gate": "minimum_2_preferably_4_consistent_results_required; candidates_1_to_11_not_met"
+  },
+  "pending_user": "For the new ranking no immediate user input is required. Existing #8/#9 gates remain: provide the causal Bhairava post_surge/Omega/signal/exit/ratchet specification, warmup/lookback rules and authorized execution/fill/cost evidence if pursuing that variant; #8 still requires authorized ThetaData/P123 actual-symbol coverage. No payment, signup, deployment or live trading without explicit approval.",
+  "bot_status": "NOT_READY_NOT_APPROVED",
+  "multi_instrument_gate": "minimum_2_preferably_4_consistent_results_required; candidates_1_to_11_not_met",
+  "rules_to_apply": [
+    "AGENTS.md",
+    "STATE.json",
+    "STRATEGY_REGISTER.md",
+    "CHECKPOINT.md",
+    "RESTORE.md",
+    "JOURNEY.md",
+    "RESUME.md",
+    "memory/README.md",
+    "backtest/deep_otm/verification_8_9/README.md"
+  ],
+  "memory_logs": [
+    "2026-12-24/addyfu-genuine-restoration.md",
+    "2026-12-24/causal-bhairava-real-data-gate.md",
+    "2026-12-24/common-rulebook.md",
+    "2026-12-24/deep-otm-extended-verification.md",
+    "2026-12-24/deep-otm-genuine-candidates.md",
+    "2026-12-24/deep-otm-hf-chain-completion.md",
+    "2026-12-24/deep-otm-kaggle-nifty-chunk.md",
+    "2026-12-24/deep-otm-research.md",
+    "2026-12-24/deep-otm-verification-8-9.md",
+    "2026-12-24/deep-parallel-gap-search.md",
+    "2026-12-24/expiry-condor-backtest.md",
+    "2026-12-24/expiry-put-resume-bundle.md",
+    "2026-12-24/free-source-search-8-9.md",
+    "2026-12-24/multi-instrument-gate.md",
+    "2026-12-24/new-sandbox-resume.md",
+    "2026-12-24/options-lab-exact-backtest.md",
+    "2026-12-24/pre-continue-rules-memory-audit.md",
+    "2026-12-24/promotional-tech-stack-audit.md",
+    "2026-12-24/psar-backtest.md",
+    "2026-12-24/resume-session-rules-audit.md",
+    "2026-12-24/strategy-register.md",
+    "2026-12-24/tpmr-backtest.md",
+    "2026-12-24/weekly-strangle-backtest.md",
+    "2026-12-24/youtube-data-source-search.md",
+    "2026-12-25/auto-resume.md",
+    "2026-12-25/ci-monitor.md",
+    "2026-12-25/ci-workflow.md",
+    "2026-12-25/closest-to-100-study.md",
+    "2026-12-25/portable-auto-resume.md",
+    "2026-12-26/auto-resume.md",
+    "2026-12-26/reference-verification-ranking.md"
+  ],
+  "latest_memory": "2026-12-26/auto-resume.md",
+  "missing_memory": [],
+  "json_errors": [],
+  "secret_hits": [],
+  "raw_artifacts": [],
+  "verification": {
+    "status": "PASS",
+    "passed": 9,
+    "total": 9,
+    "checks": [
+      {
+        "name": "resume_bundle",
+        "command": "/usr/local/bin/python3 backtest/deep_otm/verification_8_9/scripts/verify_resume_bundle.py --stage",
+        "returncode": 0,
+        "output": "VERIFIED: new-sandbox resume guide, auto-resume bootstrap, STATE, 50-task search evidence, derived hashes and raw-data policy\nSTATUS: resume bundle ready; #9 remains unverified/rejected as proof; bot NOT_READY_NOT_APPROVED"
+      },
+      {
+        "name": "causal_gate",
+        "command": "/usr/local/bin/python3 backtest/deep_otm/verification_8_9/scripts/verify_causal_gate.py",
+        "returncode": 0,
+        "output": "VERIFIED: causal-gate derived hashes, 37-contract replay, 43-date continuous scan, 13/28 backup coverage and raw-data policy\nSTATUS: #9 100% WR remains unverified/rejected as proof; bot NOT_READY_NOT_APPROVED"
+      },
+      {
+        "name": "original_results",
+        "command": "/usr/local/bin/python3 backtest/deep_otm/verification_8_9/scripts/verify_results.py --stage",
+        "returncode": 0,
+        "output": "VERIFIED: 7 bundled data files match SHA256 manifests\nVERIFIED: #9 24 exact contracts, 375 bars each, comparison and timestamp diagnostics\nVERIFIED: #8 492 raw rows = 479 analyzed + 13 zero-quantity exclusions; 155 executed + 324 skipped\nSTATUS: #8 not independently verified; #9 100% WR claim unverified and rejected as proof; bot NOT_READY_NOT_APPROVED"
+      },
+      {
+        "name": "extended_results",
+        "command": "/usr/local/bin/python3 backtest/deep_otm/verification_8_9/scripts/verify_extended_results.py --stage",
+        "returncode": 0,
+        "output": "VERIFIED: 18 extended bundled files match SHA256 manifests\nVERIFIED: #9 extended 29 exact contracts / 8 uncovered; constituent 4-session pre-entry diagnostics\nSTATUS: #8 remains unverified; #9 100% WR claim remains unverified/rejected as proof; bot NOT_READY_NOT_APPROVED"
+      },
+      {
+        "name": "free_source_search",
+        "command": "/usr/local/bin/python3 backtest/deep_otm/verification_8_9/scripts/verify_free_source_search.py",
+        "returncode": 0,
+        "output": "VERIFIED: free-source coverage, target metadata, bounded probe aggregates, and fail-closed status\nSTATUS: #9 100% WR claim remains unverified; #8 remains unverified; bot NOT_READY_NOT_APPROVED"
+      },
+      {
+        "name": "addyfu",
+        "command": "/usr/local/bin/python3 backtest/deep_otm/verification_8_9/scripts/verify_addyfu_results.py --stage",
+        "returncode": 0,
+        "output": "VERIFIED: addyfu raw/derived hashes, 36/37 coverage, official high/low/lot checks and diagnostics\nSTATUS: #9 100% WR claim remains unverified/rejected as proof; 2026-11-16 intraday missing; bot NOT_READY_NOT_APPROVED"
+      },
+      {
+        "name": "ved",
+        "command": "/usr/local/bin/python3 backtest/deep_otm/verification_8_9/scripts/verify_ved_results.py --stage",
+        "returncode": 0,
+        "output": "VERIFIED: VED tar/member hashes, derived hashes, 37/37 coverage, official high/low/lot checks and diagnostics\nSTATUS: #9 remains unverified/rejected as proof; causal signals/fills/costs/all-session constituents incomplete; bot NOT_READY_NOT_APPROVED"
+      },
+      {
+        "name": "all_constituents",
+        "command": "/usr/local/bin/python3 backtest/deep_otm/verification_8_9/scripts/verify_all_constituents.py --stage",
+        "returncode": 0,
+        "output": "VERIFIED: all-constituent raw/derived hashes, 37 restored sessions, 32 analyzed sessions, shift failures and diagnostics\nSTATUS: #9 remains unverified/rejected as proof; early warmup gaps and causal signal/exit/fill/cost implementation remain open; bot NOT_READY_NOT_APPROVED"
+      },
+      {
+        "name": "deep_otm_metrics",
+        "command": "/usr/local/bin/python3 backtest/deep_otm/recompute_metrics.py",
+        "returncode": 0,
+        "output": "VERIFIED: deep-OTM research metrics, year-wise results, and source hashes match"
+      }
+    ],
+    "failed": []
+  },
+  "open_restore_items": [
+    {
+      "item": "Raw NIFTY/EOD multi-GB datasets",
+      "status": "OPEN — old repo me durable"
+    },
+    {
+      "item": "2025 Dhan rolling data",
+      "status": "PENDING-EXTERNAL"
+    },
+    {
+      "item": "/tmp scratch chunks/logs",
+      "status": "OPEN — rebuildable"
+    },
+    {
+      "item": "Candidate #2 missing/incomplete expiry-day option sessions (12 dates listed in `backtest/expiry_condor/results/data_coverage.json`)",
+      "status": "OPEN — external data required"
+    },
+    {
+      "item": "Candidate #2 HF zero-filled OI samples",
+      "status": "OPEN — validation limitation"
+    },
+    {
+      "item": "Candidate #3 genuine NIFTY F1 futures after 2024-10-31 and original-lake intraday VIX",
+      "status": "OPEN — external data required"
+    },
+    {
+      "item": "Candidate #4 actual futures margin, basis and rollover execution costs",
+      "status": "OPEN — external data required"
+    },
+    {
+      "item": "Candidate #5 genuine F1 futures after 2024-10-31 and original-lake timestamp convention",
+      "status": "OPEN — external data required"
+    },
+    {
+      "item": "Candidate #5 partial F1 sessions (nine listed in `backtest/psar/data/data_coverage.json`) and 15 coverage-qualified trades",
+      "status": "OPEN — external data required"
+    },
+    {
+      "item": "Full-period genuine NSE deep-OTM option chains (strikes, expiry, lot multipliers, unit premiums, liquidity and costs)",
+      "status": "OPEN — external data required"
+    },
+    {
+      "item": "Candidates #7/#10/#11 full-period chains, full IV-rank history and original-lake intraday VIX/futures",
+      "status": "OPEN — bounded Q4 recovery imported; full-period external data required"
+    },
+    {
+      "item": "Bhairava causal signal/exit specification, early-warmup handling, fills and costs",
+      "status": "OPEN — 37-session source diagnostics imported; causal/execution validation required"
+    },
+    {
+      "item": "Bhairava causal full-session replay and execution evidence",
+      "status": "OPEN — bounded diagnostics imported; causal/execution validation required"
+    },
+    {
+      "item": "Bhairava backup 28-row variant and continuous all-session causal replay",
+      "status": "OPEN — 13/28 bounded diagnostic imported; full causal validation required"
+    },
+    {
+      "item": "YouTube/broker expired-data APIs (Upstox Plus/Dhan)",
+      "status": "OPEN — paid/account-gated"
+    },
+    {
+      "item": "p123 full ThetaData coverage beyond the included offline cache",
+      "status": "OPEN — external data required"
+    },
+    {
+      "item": "Reference-candidate full raw coverage for partial high-WR claims",
+      "status": "OPEN — bounded replays imported; external data required"
+    },
+    {
+      "item": "Options-lab multi-instrument and actual execution validation",
+      "status": "OPEN — external data required"
+    }
+  ],
+  "dirty_files": [
+    "M CHECKPOINT.md",
+    " M RESTORE.md",
+    " M RESUME.md",
+    " M STATE.json",
+    " M STRATEGY_REGISTER.md",
+    " M memory/2026-12-25/auto-resume.md",
+    " M memory/README.md",
+    " M resume/latest.json",
+    " M resume/latest.md",
+    "?? backtest/deep_otm/closest_to_100/",
+    "?? memory/2026-12-25/closest-to-100-study.md",
+    "?? memory/2026-12-26/"
+  ],
+  "packet": {
+    "json": "resume/latest.json",
+    "human": "resume/latest.md"
+  },
+  "automatic_actions": [
+    "scan required files",
+    "parse state",
+    "index memory logs",
+    "run offline verifiers",
+    "write resume packet",
+    "emit complete packet to stdout",
+    "update auto_resume metadata and memory"
+  ],
+  "not_automatic": [
+    "download raw market data",
+    "execute trades",
+    "deploy",
+    "push or open PR without reviewed delivery",
+    "wake a new sandbox",
+    "modify agent/model instructions"
+  ],
+  "auto_resume_memory": "2026-12-26/auto-resume.md"
+}

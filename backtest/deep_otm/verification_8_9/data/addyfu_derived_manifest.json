@@ -1,0 +1,50 @@
+{
+  "raw_market_data_committed": false,
+  "files": [
+    {
+      "file": "data/addyfu/bhairava_comparison.csv",
+      "bytes": 4589,
+      "sha256": "6d4c3b78761ff7703ae14e3cfc6e3c897f4b12352f5a7fe9c7e8162bb0af2cc4"
+    },
+    {
+      "file": "data/addyfu/bhairava_causal_range_sequence.csv",
+      "bytes": 824,
+      "sha256": "160b4bccb7bdf4cf7b0fe32bca65489a6497a26dbca005a2c7a234b7addc432e"
+    },
+    {
+      "file": "data/addyfu/bhairava_timestamp_sensitivity.csv",
+      "bytes": 1040,
+      "sha256": "f4c99c1221fba1109295d93e976f9400e5565197b0c82b3769faee23fb3cbd91"
+    },
+    {
+      "file": "data/addyfu/bhairava_combined_comparison.csv",
+      "bytes": 10565,
+      "sha256": "84c6b313bc4917c194154a16a898e6bc13b5c8b656008cd089f0becf853f7f6e"
+    },
+    {
+      "file": "data/addyfu/bhairava_combined_causal_range_sequence.csv",
+      "bytes": 3621,
+      "sha256": "ad40a10d750292a0bb5a90992b747650c0a747ae277e4316fb49b51f42737eaa"
+    },
+    {
+      "file": "data/addyfu/bhairava_combined_timestamp_sensitivity.csv",
+      "bytes": 5247,
+      "sha256": "ecba5d799ee3efd656e1691d379990657c0497a4fb82a9a0bcd7761c3966fc6e"
+    },
+    {
+      "file": "data/addyfu_official_verification.json",
+      "bytes": 3699,
+      "sha256": "bc22fbe1e4efc3aa5ff4a0e646e340fc16d9a9c56aaf5ede410ec0d0adec1d3f"
+    },
+    {
+      "file": "results/addyfu/bhairava_summary.json",
+      "bytes": 2138,
+      "sha256": "53df3a605d7c5dccd9dfb7ee9990d1bef2b1f0c5687455b374ddf1f0766af04e"
+    },
+    {
+      "file": "results/bhairava_addyfu_combined_summary.json",
+      "bytes": 7561,
+      "sha256": "ea0fa38b49a8d74ca7daa4dcf588967877b2114a2246665856b1504a268c780f"
+    }
+  ]
+}

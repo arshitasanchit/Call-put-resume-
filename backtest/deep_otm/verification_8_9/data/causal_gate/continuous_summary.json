@@ -1,0 +1,235 @@
+{
+  "test_type": "continuous_pre_entry_constituent_diagnostic_not_full_causal_backtest",
+  "status": "fail_closed_post_surge_omega_ratchet_fills_costs_unavailable",
+  "requested_dates": 43,
+  "results": 43,
+  "loaded_dates": 43,
+  "failed_dates": [],
+  "claimed_trade_dates": 37,
+  "claimed_cash_dates": 15,
+  "candidate_minutes": 15369,
+  "evaluated_minutes": 15024,
+  "invariant_ce_pass_minutes": 21,
+  "invariant_pe_pass_minutes": 2,
+  "dates_with_invariant_ce_pass": [
+    "2026-03-02",
+    "2026-03-09",
+    "2026-03-16",
+    "2026-03-30",
+    "2026-05-18",
+    "2026-06-29",
+    "2026-10-05",
+    "2026-10-26",
+    "2026-11-09"
+  ],
+  "dates_with_invariant_pe_pass": [
+    "2026-03-30",
+    "2026-05-04"
+  ],
+  "claimed_entries_evaluated": 31,
+  "claimed_entries_source_invariant_pass": 0,
+  "warning": "Raw third-party candles only. Continuous scan uses causal 30-minute lookback and prior 20 volume bars, but post_surge, Omega, ratchet exits, fills and costs are undefined. No 100% WR validation is possible from this diagnostic.",
+  "bot_status": "NOT_READY_NOT_APPROVED",
+  "claimed_entries_unevaluable_dates": [
+    "2026-02-23",
+    "2026-04-20",
+    "2026-06-29",
+    "2026-09-28",
+    "2026-10-12",
+    "2026-10-19"
+  ],
+  "invariant_pass_timestamps": [
+    {
+      "date": "2026-03-02",
+      "option_type": "CE",
+      "timestamp": "2026-03-02T14:03:00+05:30",
+      "source_dataset": "mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+      "claimed_trade": true,
+      "claimed_cash": false
+    },
+    {
+      "date": "2026-03-02",
+      "option_type": "CE",
+      "timestamp": "2026-03-02T14:04:00+05:30",
+      "source_dataset": "mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+      "claimed_trade": true,
+      "claimed_cash": false
+    },
+    {
+      "date": "2026-03-02",
+      "option_type": "CE",
+      "timestamp": "2026-03-02T14:35:00+05:30",
+      "source_dataset": "mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+      "claimed_trade": true,
+      "claimed_cash": false
+    },
+    {
+      "date": "2026-03-09",
+      "option_type": "CE",
+      "timestamp": "2026-03-09T14:46:00+05:30",
+      "source_dataset": "mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+      "claimed_trade": true,
+      "claimed_cash": true
+    },
+    {
+      "date": "2026-03-16",
+      "option_type": "CE",
+      "timestamp": "2026-03-16T14:19:00+05:30",
+      "source_dataset": "mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+      "claimed_trade": true,
+      "claimed_cash": false
+    },
+    {
+      "date": "2026-03-16",
+      "option_type": "CE",
+      "timestamp": "2026-03-16T14:20:00+05:30",
+      "source_dataset": "mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+      "claimed_trade": true,
+      "claimed_cash": false
+    },
+    {
+      "date": "2026-03-16",
+      "option_type": "CE",
+      "timestamp": "2026-03-16T14:21:00+05:30",
+      "source_dataset": "mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+      "claimed_trade": true,
+      "claimed_cash": false
+    },
+    {
+      "date": "2026-03-16",
+      "option_type": "CE",
+      "timestamp": "2026-03-16T14:23:00+05:30",
+      "source_dataset": "mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+      "claimed_trade": true,
+      "claimed_cash": false
+    },
+    {
+      "date": "2026-03-30",
+      "option_type": "CE",
+      "timestamp": "2026-03-30T12:03:00+05:30",
+      "source_dataset": "mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+      "claimed_trade": true,
+      "claimed_cash": false
+    },
+    {
+      "date": "2026-03-30",
+      "option_type": "CE",
+      "timestamp": "2026-03-30T12:05:00+05:30",
+      "source_dataset": "mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+      "claimed_trade": true,
+      "claimed_cash": false
+    },
+    {
+      "date": "2026-03-30",
+      "option_type": "PE",
+      "timestamp": "2026-03-30T15:00:00+05:30",
+      "source_dataset": "mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+      "claimed_trade": true,
+      "claimed_cash": false
+    },
+    {
+      "date": "2026-05-04",
+      "option_type": "PE",
+      "timestamp": "2026-05-04T13:30:00+05:30",
+      "source_dataset": "mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+      "claimed_trade": true,
+      "claimed_cash": false
+    },
+    {
+      "date": "2026-05-18",
+      "option_type": "CE",
+      "timestamp": "2026-05-18T15:00:00+05:30",
+      "source_dataset": "mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+      "claimed_trade": true,
+      "claimed_cash": true
+    },
+    {
+      "date": "2026-05-18",
+      "option_type": "CE",
+      "timestamp": "2026-05-18T15:01:00+05:30",
+      "source_dataset": "mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+      "claimed_trade": true,
+      "claimed_cash": true
+    },
+    {
+      "date": "2026-05-18",
+      "option_type": "CE",
+      "timestamp": "2026-05-18T15:02:00+05:30",
+      "source_dataset": "mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+      "claimed_trade": true,
+      "claimed_cash": true
+    },
+    {
+      "date": "2026-05-18",
+      "option_type": "CE",
+      "timestamp": "2026-05-18T15:03:00+05:30",
+      "source_dataset": "mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+      "claimed_trade": true,
+      "claimed_cash": true
+    },
+    {
+      "date": "2026-06-29",
+      "option_type": "CE",
+      "timestamp": "2026-06-29T15:00:00+05:30",
+      "source_dataset": "addyfu/zerodha-data minute releases",
+      "claimed_trade": true,
+      "claimed_cash": false
+    },
+    {
+      "date": "2026-06-29",
+      "option_type": "CE",
+      "timestamp": "2026-06-29T15:01:00+05:30",
+      "source_dataset": "addyfu/zerodha-data minute releases",
+      "claimed_trade": true,
+      "claimed_cash": false
+    },
+    {
+      "date": "2026-06-29",
+      "option_type": "CE",
+      "timestamp": "2026-06-29T15:02:00+05:30",
+      "source_dataset": "addyfu/zerodha-data minute releases",
+      "claimed_trade": true,
+      "claimed_cash": false
+    },
+    {
+      "date": "2026-10-05",
+      "option_type": "CE",
+      "timestamp": "2026-10-05T13:41:00+05:30",
+      "source_dataset": "addyfu/zerodha-data minute releases",
+      "claimed_trade": true,
+      "claimed_cash": false
+    },
+    {
+      "date": "2026-10-26",
+      "option_type": "CE",
+      "timestamp": "2026-10-26T09:57:00+05:30",
+      "source_dataset": "addyfu/zerodha-data minute releases",
+      "claimed_trade": true,
+      "claimed_cash": false
+    },
+    {
+      "date": "2026-11-09",
+      "option_type": "CE",
+      "timestamp": "2026-11-09T11:36:00+05:30",
+      "source_dataset": "addyfu/zerodha-data minute releases",
+      "claimed_trade": true,
+      "claimed_cash": false
+    },
+    {
+      "date": "2026-11-09",
+      "option_type": "CE",
+      "timestamp": "2026-11-09T11:37:00+05:30",
+      "source_dataset": "addyfu/zerodha-data minute releases",
+      "claimed_trade": true,
+      "claimed_cash": false
+    }
+  ],
+  "raw_restore_union": {
+    "unique_dates": 43,
+    "addyfu_files": 36,
+    "mirror_files": 10,
+    "addyfu_bytes": 346544909,
+    "missing_addyfu_assets": 7,
+    "mirror_cutoff": "2026-06-19"
+  }
+}

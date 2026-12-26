@@ -1,0 +1,45 @@
+{
+  "raw_market_data_committed": false,
+  "files": [
+    {
+      "file": "data/ved/bhairava_comparison.csv",
+      "bytes": 10758,
+      "sha256": "9abec4bf1fa66fac54af47e19ca58549cca0a220bbb6f3e46758ea8ca48a80ac"
+    },
+    {
+      "file": "data/ved/bhairava_causal_range_sequence.csv",
+      "bytes": 3718,
+      "sha256": "9aeaf4d122c02d444f772d7a431ce444375208e4cab349090859609b926c5f64"
+    },
+    {
+      "file": "data/ved/bhairava_timestamp_sensitivity.csv",
+      "bytes": 5382,
+      "sha256": "327a9ee37332912f70f474a196aa3e7563de00325b6abe47937d91f601b42ce7"
+    },
+    {
+      "file": "data/ved_official_verification.json",
+      "bytes": 3957,
+      "sha256": "b4e461caae3049799e3228d956e05894517756228e8edf0ab2370c426ca3b94f"
+    },
+    {
+      "file": "results/ved/bhairava_summary.json",
+      "bytes": 8077,
+      "sha256": "dde0a43f222b79138c4eb6b54ac7008b18781082477523017ffed1a19f6c20e5"
+    },
+    {
+      "file": "results/bhairava_ved_combined_summary.json",
+      "bytes": 8077,
+      "sha256": "dde0a43f222b79138c4eb6b54ac7008b18781082477523017ffed1a19f6c20e5"
+    },
+    {
+      "file": "data/ved/nov16_constituent_diagnostic.csv",
+      "bytes": 1169,
+      "sha256": "bcf7f1a4510ee7f495a785a73e1032f7ccb208a576c0228596a473c074ad74f0"
+    },
+    {
+      "file": "results/ved/nov16_constituent_summary.json",
+      "bytes": 724,
+      "sha256": "d9414f80c347540fc1b032daa813501986d4b23c101a40bb2ae20627d4744fe9"
+    }
+  ]
+}

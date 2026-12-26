@@ -1,5 +1,7 @@
 # Backtest resume guide
 
+Sab strategies ke tests/results ka central index root me `STRATEGY_REGISTER.md` me rahega.
+
 ## Files
 
 - `expiry_put_backtest.py` — yearly expiry-put backtest.
@@ -9,6 +11,11 @@
 - `data/backtest_bank_manifest.json` — old repository data package manifest with hashes.
 - `data/nifty_expiry_days.csv` — expiry-day file list used for extraction.
 - `data/settlements/settlements_YEAR.csv` — compact expiry-day PE settlement rows; full EOD dumps duplicate nahi kiye.
+- `expiry_condor/` — candidate #2 independent expiry-morning-range-condor backtest, raw/filled OI variants, comparison and coverage ledger.
+- `weekly_strangle/` — candidate #3 bounded independent weekly-ATR-strangle backtest, year-wise results, source rules, hashes and restore helpers.
+- `tpmr/` — candidate #4 Nifty-Algo-Engine TPMR source-code rerun, exact 153-trade reproduction, year-wise rupee analysis and data-cutoff validation.
+- `psar/` — candidate #5 PSAR bounded available-bar source-code rerun, aligned/raw variants, NSE-verified roll manifest, year-wise results, timestamp sensitivity and partial-session ledger.
+- `deep_otm/` — deep-OTM research screen for candidates #6–#11, exact source files/logs, original-log recomputation, p123 offline cached rerun, Bhairava claim audit, source hashes and year-wise results.
 
 ## Aggregate results ko verify karna
 
@@ -19,6 +26,20 @@ python3 backtest/aggregate_results.py
 ```
 
 Output `backtest/results/aggregate.json` se match hona chahiye.
+
+Candidate #5 PSAR evidence ko verify karne ke liye:
+
+```bash
+python3 backtest/psar/aggregate_results.py
+```
+
+Deep-OTM evidence ko verify karne ke liye:
+
+```bash
+python3 backtest/deep_otm/recompute_metrics.py
+```
+
+Expected output: `VERIFIED: deep-OTM research metrics, year-wise results, and source hashes match`.
 
 ## Raw NIFTY expiry data restore karna
 

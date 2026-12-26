@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify automatic resume bundle
+        run: python3 resume.py
+      - name: Test portable one-command apply
+        run: |
+          mkdir -p "$RUNNER_TEMP/resume-portability"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/resume-portability"
+          cd "$RUNNER_TEMP/resume-portability"
+          python3 resume.py --apply
+      - name: Check patch whitespace
+        run: git diff --check

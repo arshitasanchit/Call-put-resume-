@@ -1,0 +1,22 @@
+{
+  "test_type": "bounded_pre_entry_constituent_diagnostic_not_full_causal_backtest",
+  "sessions": 4,
+  "direction_gate_pass": 1,
+  "direction_gate_fail": 3,
+  "timestamp_sensitivity": {
+    "-1": {
+      "sessions": 4,
+      "direction_gate_pass": 2
+    },
+    "0": {
+      "sessions": 4,
+      "direction_gate_pass": 1
+    },
+    "1": {
+      "sessions": 4,
+      "direction_gate_pass": 1
+    }
+  },
+  "warning": "Only four selected ledger sessions; entry times are predetermined by the audit. post_surge is not causally defined, so Omega and a genuine signal replay cannot be computed. Kaggle source is Yahoo Finance collected third-party data, not official NSE order-book evidence.",
+  "bot_status": "NOT_READY_NOT_APPROVED"
+}

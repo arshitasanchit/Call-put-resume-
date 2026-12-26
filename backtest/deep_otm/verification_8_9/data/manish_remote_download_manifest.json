@@ -1,0 +1,145 @@
+{
+  "url": "https://huggingface.co/datasets/manishbaliii/nifty-options-data/resolve/main/upstox_FINAL_COMPLETE.parquet?download=true",
+  "size": 201951644,
+  "columns": [
+    "timestamp",
+    "expiry",
+    "strike",
+    "option_type",
+    "open",
+    "high",
+    "low",
+    "close",
+    "volume",
+    "oi",
+    "trading_symbol"
+  ],
+  "row_groups_read": [
+    15,
+    16,
+    17,
+    18
+  ],
+  "range_requests": 5,
+  "bytes_downloaded": 39239541,
+  "scan": [
+    {
+      "row_group": 15,
+      "rows_read": 1048576,
+      "bytes_downloaded": 11859419
+    },
+    {
+      "row_group": 16,
+      "rows_read": 1048576,
+      "bytes_downloaded": 10843084
+    },
+    {
+      "row_group": 17,
+      "rows_read": 1048576,
+      "bytes_downloaded": 11624528
+    },
+    {
+      "row_group": 18,
+      "rows_read": 376410,
+      "bytes_downloaded": 4846974
+    }
+  ],
+  "coverage": [
+    {
+      "date": "2026-07-27",
+      "expiry": "2026-07-28",
+      "strike": 23850,
+      "option_type": "PE",
+      "status": "found",
+      "matches": [
+        {
+          "date": "2026-07-27",
+          "expiry": "2026-07-28",
+          "strike": 23850,
+          "option_type": "PE",
+          "rows": 375,
+          "file": "2026-07-27_2026-07-28_23850_PE.csv",
+          "first_bar": "2026-07-27T09:15:00+05:30",
+          "last_bar": "2026-07-27T15:29:00+05:30"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-17",
+      "expiry": "2026-08-18",
+      "strike": 24400,
+      "option_type": "CE",
+      "status": "found",
+      "matches": [
+        {
+          "date": "2026-08-17",
+          "expiry": "2026-08-18",
+          "strike": 24400,
+          "option_type": "CE",
+          "rows": 385,
+          "file": "2026-08-17_2026-08-18_24400_CE.csv",
+          "first_bar": "2026-08-17T09:15:00+05:30",
+          "last_bar": "2026-08-17T15:39:00+05:30"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-24",
+      "expiry": "2026-08-25",
+      "strike": 24200,
+      "option_type": "PE",
+      "status": "found",
+      "matches": [
+        {
+          "date": "2026-08-24",
+          "expiry": "2026-08-25",
+          "strike": 24200,
+          "option_type": "PE",
+          "rows": 385,
+          "file": "2026-08-24_2026-08-25_24200_PE.csv",
+          "first_bar": "2026-08-24T09:15:00+05:30",
+          "last_bar": "2026-08-24T15:39:00+05:30"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-31",
+      "expiry": "2026-09-01",
+      "strike": 24150,
+      "option_type": "CE",
+      "status": "found",
+      "matches": [
+        {
+          "date": "2026-08-31",
+          "expiry": "2026-09-01",
+          "strike": 24150,
+          "option_type": "CE",
+          "rows": 385,
+          "file": "2026-08-31_2026-09-01_24150_CE.csv",
+          "first_bar": "2026-08-31T09:15:00+05:30",
+          "last_bar": "2026-08-31T15:39:00+05:30"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-21",
+      "expiry": "2026-09-22",
+      "strike": 23550,
+      "option_type": "CE",
+      "status": "found",
+      "matches": [
+        {
+          "date": "2026-09-21",
+          "expiry": "2026-09-22",
+          "strike": 23550,
+          "option_type": "CE",
+          "rows": 385,
+          "file": "2026-09-21_2026-09-22_23550_CE.csv",
+          "first_bar": "2026-09-21T09:15:00+05:30",
+          "last_bar": "2026-09-21T15:39:00+05:30"
+        }
+      ]
+    }
+  ],
+  "warning": "Third-party public candles; feed/provenance not independently documented; bounded exact-contract diagnostic, not official order-book/fill evidence."
+}

@@ -1,0 +1,15 @@
+{
+  "raw_market_data_committed": false,
+  "description": "Sanitized metadata-only results from the bounded 50-task public source search; no market-data rows or credentials",
+  "task_count": 50,
+  "worker_pool": 20,
+  "per_host_caps": {
+    "github": 4,
+    "huggingface": 4,
+    "kaggle": 4,
+    "nse": 2
+  },
+  "file": "data/deep_parallel_search_results.json",
+  "bytes": 97233,
+  "sha256": "6611ecdd5b91949b5ce9c88f4203fdedd56b7815e4483f2f38a1a967ba094dea"
+}

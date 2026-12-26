@@ -1,0 +1,97 @@
+{
+  "research_date": "2026-12-24",
+  "original_sources": [
+    {
+      "id": "p123_options_backtesting",
+      "repo": "craigmediaservices/p123_options_backtesting",
+      "commit": "79a687c885aca61b7311fb84cd46f661c22db096",
+      "url": "https://github.com/craigmediaservices/p123_options_backtesting/tree/79a687c885aca61b7311fb84cd46f661c22db096"
+    },
+    {
+      "id": "bhairava-1dte-monday-555",
+      "repo": "ca-manmohan/bhairava-1dte-monday-555",
+      "commit": "4cb16121fcf9bd97007f493777b5392062a8d2fb",
+      "url": "https://github.com/ca-manmohan/bhairava-1dte-monday-555/tree/4cb16121fcf9bd97007f493777b5392062a8d2fb"
+    }
+  ],
+  "bhairava_market_data": {
+    "dataset": "rissin/nse-options-intraday",
+    "file": "upstox_intraday/NIFTY/NIFTY_2026.parquet",
+    "url": "https://huggingface.co/datasets/rissin/nse-options-intraday/resolve/main/upstox_intraday/NIFTY/NIFTY_2026.parquet?download=true",
+    "remote_bytes": 394805617,
+    "remote_rows": 40177780,
+    "remote_row_groups": 39,
+    "observed_date_max": "2026-07-21",
+    "access": "HTTP range requests for footer and selected row-group columns; no full-file download",
+    "range_requests": 20,
+    "bytes_downloaded": 160871738,
+    "provenance": "Third-party Upstox-collected candles as documented by dataset README; not official NSE fill evidence",
+    "oi_and_settle_fields": "README states NaN for Upstox intraday rows; not used",
+    "raw_contract_csvs_committed": false,
+    "compact_restore_manifest": "data/bhairava_contract_manifest.json"
+  },
+  "p123_public_data_search": {
+    "actual_input_symbols": "196 unique symbols in raw input; 194 after source zero-quantity filter",
+    "queries_inspected": [
+      "GME options",
+      "AMC options",
+      "COIN options",
+      "MSTR options",
+      "PLUG options",
+      "RIVN options",
+      "AFRM options",
+      "SMCI options",
+      "AAL option chain",
+      "GME option chain",
+      "AMC option chain",
+      "COIN option chain",
+      "MSTR option chain",
+      "RIVN option chain",
+      "AFRM option chain",
+      "PLUG option chain",
+      "SMCI option chain",
+      "HOOD option chain",
+      "AA option chain",
+      "INTC option chain"
+    ],
+    "result": "No inspected public dataset provided the actual p123 input symbols with complete historical quotes required for an independent full backtest. TSLA/AAPL/NVDA/SPY alternatives do not match the actual input symbols.",
+    "historicaldata_sample": "https://historicaldata.net/file/us_options_sample_2022H2.zip inspected previously; TSLA/KO/SPY/SPX sample does not match actual p123 inputs; no payment made"
+  },
+  "files": [
+    {
+      "path": "data/bhairava_causal_range_sequence.csv",
+      "bytes": 2456,
+      "sha256": "78b3397b816ecc50fe374cfe7c64cf0f7903c847389be9a10173f230bb66530b"
+    },
+    {
+      "path": "data/bhairava_comparison.csv",
+      "bytes": 8098,
+      "sha256": "b0bdfcddc8af23a15fc49f6ecc048faeb7b2c87f08ebba54b3290fa1b77a9ce5"
+    },
+    {
+      "path": "data/bhairava_contract_manifest.json",
+      "bytes": 10692,
+      "sha256": "bf42a4222b8eca1d2580dad678ed1c930ceefab30766a6bae771b43b2fb8f676"
+    },
+    {
+      "path": "data/bhairava_remote_download_manifest.json",
+      "bytes": 6299,
+      "sha256": "3a466f4620bfbdd21865722c366f741a7d70224dc802945eb89a965d6962cde8"
+    },
+    {
+      "path": "data/bhairava_target_expiry_map.csv",
+      "bytes": 1826,
+      "sha256": "33d5b3a45d0270469d373006ae91046bf4c69a356560cf1bdecc5ed1967d0011"
+    },
+    {
+      "path": "data/bhairava_timestamp_sensitivity.csv",
+      "bytes": 3581,
+      "sha256": "061b42e45619f3fad5acb9b649de5e19d82d0a2d73130b56ba3cb3d4b8a68395"
+    },
+    {
+      "path": "data/p123_zero_quantity_rows.csv",
+      "bytes": 743,
+      "sha256": "052f1b0f5d95bde4c34b3d1a7348d445870de6f95baf8f2c5ecc9d1d28903c48"
+    }
+  ]
+}

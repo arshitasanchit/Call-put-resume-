@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "candidate_id": 6,
+  "slug": "expiry-lottery-option-buy",
+  "experiment": "kaggle-nifty-genuine-chunk",
+  "status": "bounded_genuine_data_chunk_complete_not_full_validation",
+  "source": {
+    "repository": "khyathi363/Option-Strategies",
+    "commit": "f604428801c86eeb5807e729c1ed82e035f24f4a",
+    "backtest_sha256": "77817fecfb968a33468a7e44c180cfbc4114d16c53149ff2777be5c7817a229d",
+    "strategy_sha256": "673b458be05b648cf5076202edf782af6278f4b96675319d26ff2106a9433808",
+    "strategy_rules_unchanged": true,
+    "adapter_scope": "local data loading only"
+  },
+  "coverage": {
+    "underlying": "NIFTY",
+    "sessions": 12,
+    "dates": [
+      "2021-10-14",
+      "2021-10-21",
+      "2021-10-28",
+      "2021-11-03",
+      "2021-11-11",
+      "2021-11-18",
+      "2021-11-25",
+      "2021-12-02",
+      "2021-12-09",
+      "2021-12-16",
+      "2021-12-23",
+      "2021-12-30"
+    ],
+    "kaggle_dataset": "ayushsacri/indian-nifty-and-banknifty-options-data-2020-2024",
+    "official_verification": "NSE F&O bhavcopy",
+    "raw_data_committed": false,
+    "input_manifests": [
+      "backtest/deep_otm/kaggle_nifty_genuine_chunk/data/kaggle_input_manifest.json",
+      "backtest/deep_otm/kaggle_nifty_genuine_chunk/data/official_input_manifest.json"
+    ]
+  },
+  "variants": [
+    {
+      "name": "fixed_shift0",
+      "lot_mode": "source fixed 65 x 2 = 130",
+      "f1_timestamps": "raw",
+      "trades": 7,
+      "wins": 0,
+      "losses": 7,
+      "net_pnl_inr": -3842.80
+    },
+    {
+      "name": "fixed_shift1",
+      "lot_mode": "source fixed 65 x 2 = 130",
+      "f1_timestamps": "plus 1 minute",
+      "trades": 6,
+      "wins": 0,
+      "losses": 6,
+      "net_pnl_inr": -3833.24,
+      "exact_original_matches": 6,
+      "exact_price_time_matches": 6
+    },
+    {
+      "name": "official_shift0",
+      "lot_mode": "official NSE lot 50 x 2 = 100",
+      "f1_timestamps": "raw",
+      "trades": 7,
+      "wins": 0,
+      "losses": 7,
+      "net_pnl_inr": -3032.23
+    },
+    {
+      "name": "official_shift1",
+      "lot_mode": "official NSE lot 50 x 2 = 100",
+      "f1_timestamps": "plus 1 minute",
+      "trades": 6,
+      "wins": 0,
+      "losses": 6,
+      "net_pnl_inr": -3014.00,
+      "exact_price_time_matches": 6,
+      "exact_original_matches": 0,
+      "exact_original_matches_note": "qty and net differ because official lot 50 replaces source fixed lot"
+    }
+  ],
+  "original_log_window": {
+    "trades": 6,
+    "wins": 0,
+    "losses": 6,
+    "net_pnl_inr": -3833.24
+  },
+  "timestamp_sensitivity": {
+    "raw_only_additional_trade": {
+      "date": "2021-12-02",
+      "symbol": "NIFTY02DEC2117400CE",
+      "entry_time": "2021-12-02 14:30:00",
+      "fixed_net_pnl_inr": -113.62,
+      "official_net_pnl_inr": -98.29
+    },
+    "f1_plus1_first_breakout": "2021-12-02 14:31:00",
+    "entry_end": "14:30:00",
+    "conclusion": "2021-12-02 trade is excluded in F1 +1 variant because breakout is outside ENTRY_END"
+  },
+  "official_verification": {
+    "trade_checks": 13,
+    "trades_with_official_match": 13,
+    "trades_with_high_low_match": 13,
+    "futures_rows_checked": 36,
+    "futures_with_high_low_match": 12,
+    "traded_contract_derived_lots": [
+      49.5264,
+      49.5265,
+      49.6476,
+      49.9898,
+      50.0067,
+      50.0445,
+      50.1936
+    ],
+    "interpretation": "consistent with NSE lot 50 after rounding; Kaggle NIFTY-I matches official near-month FUTIDX high/low on every session"
+  },
+  "evidence": {
+    "bundle": "backtest/deep_otm/kaggle_nifty_genuine_chunk/",
+    "summary_results": "backtest/deep_otm/kaggle_nifty_genuine_chunk/results/*_summary.json",
+    "trade_logs": "backtest/deep_otm/kaggle_nifty_genuine_chunk/results/*_trades.csv",
+    "original_comparison": "backtest/deep_otm/kaggle_nifty_genuine_chunk/results/original_comparison.json",
+    "official_checks": "backtest/deep_otm/kaggle_nifty_genuine_chunk/results/official_verification.json",
+    "standalone_verifier": "backtest/deep_otm/kaggle_nifty_genuine_chunk/verify_results.py"
+  },
+  "limitations": [
+    "12 sessions only; not a full-period backtest",
+    "single underlying; multi-instrument gate not met",
+    "F1 timestamp convention changes trade count and net P&L",
+    "source fixed-lot and official-lot variants are separate assumptions",
+    "no live-trading or bot-readiness proof"
+  ],
+  "gates": {
+    "multi_instrument_validation": "NOT_MET",
+    "bot_status": "NOT_READY_NOT_APPROVED",
+    "live_trading_approved": false
+  }
+}

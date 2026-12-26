@@ -1,0 +1,85 @@
+{
+  "raw_market_data_committed": false,
+  "files": [
+    {
+      "file": "data/causal_gate/backup_coverage.json",
+      "bytes": 1846,
+      "sha256": "9453b5c8fb9fb937c2f72978732973b5e3ee9cdb6a9a94df5474d184dbf6502c"
+    },
+    {
+      "file": "data/causal_gate/backup_variant_comparison.csv",
+      "bytes": 5101,
+      "sha256": "74b338c07fccddf8f7505fda041cf77ecd2f466dc1d889f4da7e8ff7f593390a"
+    },
+    {
+      "file": "data/causal_gate/backup_variant_summary.json",
+      "bytes": 8164,
+      "sha256": "f8ad645bf23130e0a872c3fe0e4af9a50de97db01b89cecfa51f19477e9d31b5"
+    },
+    {
+      "file": "data/causal_gate/backup_variant_timestamp_sensitivity.csv",
+      "bytes": 1854,
+      "sha256": "cd7798221e0fd59c45882afbd22e845269ff9d05a566acd9dc7f24428e22fe77"
+    },
+    {
+      "file": "data/causal_gate/continuous_claimed_entries.csv",
+      "bytes": 3821,
+      "sha256": "21973e4ae64e8088d171457ad15c0a2ab619a02b5e5f021c4fe03fe4d06e5693"
+    },
+    {
+      "file": "data/causal_gate/continuous_invariant_passes.csv",
+      "bytes": 2313,
+      "sha256": "30e8390d52300579b5a39ec2687a2c6106f16a3f75c9bf2862f0bbf081df70d0"
+    },
+    {
+      "file": "data/causal_gate/continuous_per_date.json",
+      "bytes": 63486,
+      "sha256": "da8844aeed15ad31e790d7bb70f03e1949bcb8e015c43cc251e1fe7f670edca0"
+    },
+    {
+      "file": "data/causal_gate/continuous_summary.json",
+      "bytes": 7119,
+      "sha256": "173d55001536c544fcb895c9b23356b3a74047a3db4c9b3de05fce882fdccaa7"
+    },
+    {
+      "file": "data/causal_gate/main_raw_replay_comparison.csv",
+      "bytes": 10758,
+      "sha256": "9abec4bf1fa66fac54af47e19ca58549cca0a220bbb6f3e46758ea8ca48a80ac"
+    },
+    {
+      "file": "data/causal_gate/main_raw_replay_summary.json",
+      "bytes": 2826,
+      "sha256": "eea7be14bde8dc61a18c1473525143e8fd9de79dc398b02f246ee63a5f1510ff"
+    },
+    {
+      "file": "data/causal_gate/main_raw_replay_timestamp_sensitivity.csv",
+      "bytes": 5382,
+      "sha256": "327a9ee37332912f70f474a196aa3e7563de00325b6abe47937d91f601b42ce7"
+    },
+    {
+      "file": "data/causal_gate/restore_status.json",
+      "bytes": 1017,
+      "sha256": "d6befd926af4ddd34aecf2bd99d5febf9e1720b33b5d4a3b8a7af44c7e9a816f"
+    },
+    {
+      "file": "data/causal_gate/source_reconciliation.json",
+      "bytes": 11439,
+      "sha256": "243a4b86b2ddfcd3a6a4835fe9af6d5ce82cb05b1e18d1d26c4ae668c01aa9a6"
+    },
+    {
+      "file": "data/causal_gate/source_reconciliation_rows.csv",
+      "bytes": 56393,
+      "sha256": "f1001559dad2666a4ef20d0a5c889582afd28b3a01f5f8f762d5dcd6dca6031c"
+    },
+    {
+      "file": "data/addyfu_minute_union_manifest.json",
+      "bytes": 10627,
+      "sha256": "20b09c20abb369ba21ea654f21be0cc69029b2828ccc054a1e873e27493825fd"
+    },
+    {
+      "file": "data/source_audit/manifest.json",
+      "bytes": 3411,
+      "sha256": "84cfbbb33b09867857c14de5e5603edfef4caa10a2ec7018da6146780780363b"
+    }
+  ]
+}

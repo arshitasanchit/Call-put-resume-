@@ -1,0 +1,310 @@
+{
+  "raw_market_data_committed": false,
+  "source_repository": "addyfu/zerodha-data",
+  "claim_dates": [
+    "2026-01-05",
+    "2026-01-12",
+    "2026-01-19",
+    "2026-02-02",
+    "2026-02-16",
+    "2026-02-23",
+    "2026-03-02",
+    "2026-03-09",
+    "2026-03-16",
+    "2026-03-30",
+    "2026-04-06",
+    "2026-04-13",
+    "2026-04-20",
+    "2026-04-27",
+    "2026-05-04",
+    "2026-05-11",
+    "2026-05-18",
+    "2026-05-25",
+    "2026-06-01",
+    "2026-06-08",
+    "2026-06-15",
+    "2026-06-29",
+    "2026-07-13",
+    "2026-07-20",
+    "2026-07-27",
+    "2026-08-17",
+    "2026-08-24",
+    "2026-08-31",
+    "2026-09-21",
+    "2026-09-28",
+    "2026-10-05",
+    "2026-10-12",
+    "2026-10-19",
+    "2026-10-26",
+    "2026-11-02",
+    "2026-11-09",
+    "2026-11-16"
+  ],
+  "source_no_trade_cash_dates": [
+    "2026-02-09",
+    "2026-03-09",
+    "2026-03-23",
+    "2026-04-06",
+    "2026-05-11",
+    "2026-05-18",
+    "2026-05-25",
+    "2026-06-01",
+    "2026-06-08",
+    "2026-06-15",
+    "2026-06-22",
+    "2026-07-06",
+    "2026-07-27",
+    "2026-08-10",
+    "2026-09-07"
+  ],
+  "files": [
+    {
+      "date": "2026-01-19",
+      "tag": "minute-2026-01",
+      "file": "minute_2026-01-19.parquet",
+      "bytes": 3411047,
+      "sha256": "d5ec70610a693aa302ada0128aa15dc7fc92233352c7bad3a5cc421ec4122955"
+    },
+    {
+      "date": "2026-02-02",
+      "tag": "minute-2026-02",
+      "file": "minute_2026-02-02.parquet",
+      "bytes": 3780516,
+      "sha256": "9ac18dedca527cd540108feece86fcf5f517d6ead4fe36900f4e5f6f307ed863"
+    },
+    {
+      "date": "2026-03-02",
+      "tag": "minute-2026-03",
+      "file": "minute_2026-03-02.parquet",
+      "bytes": 7356990,
+      "sha256": "bbf59978847a9453251fa53b4389d91dcf78e6c721b7765c8818dadd8be86b1b"
+    },
+    {
+      "date": "2026-03-30",
+      "tag": "minute-2026-03",
+      "file": "minute_2026-03-30.parquet",
+      "bytes": 11064263,
+      "sha256": "3059ef5b8b3a202c3d1b031e8418caabfff36163fb01f0465da288e8c2c30af2"
+    },
+    {
+      "date": "2026-04-06",
+      "tag": "minute-2026-04",
+      "file": "minute_2026-04-06.parquet",
+      "bytes": 6460464,
+      "sha256": "0283d62736658de7fc17294ee42cc22e440fc3ba0c94b47a38b2d1b74b92282b"
+    },
+    {
+      "date": "2026-04-13",
+      "tag": "minute-2026-04",
+      "file": "minute_2026-04-13.parquet",
+      "bytes": 10394421,
+      "sha256": "1c41be44fe9d726273c5a095ce0a1c1a4b6414dcb122426d21f604e3426c0a13"
+    },
+    {
+      "date": "2026-04-20",
+      "tag": "minute-2026-04",
+      "file": "minute_2026-04-20.parquet",
+      "bytes": 6946220,
+      "sha256": "b3c4692d735c352fc8138cff075d03cb9151bdc227f66da470d780d40e7e8e33"
+    },
+    {
+      "date": "2026-04-27",
+      "tag": "minute-2026-04",
+      "file": "minute_2026-04-27.parquet",
+      "bytes": 10747281,
+      "sha256": "d78b0763590a641a4813f965bab98f04b3b02ffd8258070ef34c9339c14378d7"
+    },
+    {
+      "date": "2026-05-04",
+      "tag": "minute-2026-05",
+      "file": "minute_2026-05-04.parquet",
+      "bytes": 10402388,
+      "sha256": "67e638b35b8eb12a7d38802935ff062910a568093256ec6a8254682a60ac3435"
+    },
+    {
+      "date": "2026-05-11",
+      "tag": "minute-2026-05",
+      "file": "minute_2026-05-11.parquet",
+      "bytes": 10749885,
+      "sha256": "d045622770810ce8ce6208bc641c0a393a7f591c258727d83708198a72cfc039"
+    },
+    {
+      "date": "2026-05-18",
+      "tag": "minute-2026-05",
+      "file": "minute_2026-05-18.parquet",
+      "bytes": 10689869,
+      "sha256": "9f9c82a21d5a48d6d8504c2dd9e1bf6d70f5a65e284b0b48d08afa5b245e1978"
+    },
+    {
+      "date": "2026-05-25",
+      "tag": "minute-2026-05",
+      "file": "minute_2026-05-25.parquet",
+      "bytes": 10216950,
+      "sha256": "f603e909725c898de5a87adab911b5294166111ec82920043443a35bb8860755"
+    },
+    {
+      "date": "2026-06-01",
+      "tag": "minute-2026-06",
+      "file": "minute_2026-06-01.parquet",
+      "bytes": 10026102,
+      "sha256": "54a72edf4beed95e5b668bf7a77bdcb8e6ac14331057dfc7671a3aaa1f1a1e57"
+    },
+    {
+      "date": "2026-06-08",
+      "tag": "minute-2026-06",
+      "file": "minute_2026-06-08.parquet",
+      "bytes": 10255232,
+      "sha256": "0f8f1e0998863d01dc58539893cf28186af3179b0770cc8a0cf813ab9c66a078"
+    },
+    {
+      "date": "2026-06-15",
+      "tag": "minute-2026-06",
+      "file": "minute_2026-06-15.parquet",
+      "bytes": 9932984,
+      "sha256": "82ac659b43e8fef9af4d4de41440a5ba25efcd6a2c13744b05e8fe0297fe5cc9"
+    },
+    {
+      "date": "2026-06-29",
+      "tag": "minute-2026-06",
+      "file": "minute_2026-06-29.parquet",
+      "bytes": 10089703,
+      "sha256": "97cd4049f6425da7b2b56a74b808f600360badf49e4e494e35b6b7cfed147cf0"
+    },
+    {
+      "date": "2026-07-13",
+      "tag": "minute-2026-07",
+      "file": "minute_2026-07-13.parquet",
+      "bytes": 10348217,
+      "sha256": "3215f97c3d70a7be636aea94c6ac9d417b9a4f09833161a1f3970daaaf0f7b41"
+    },
+    {
+      "date": "2026-07-20",
+      "tag": "minute-2026-07",
+      "file": "minute_2026-07-20.parquet",
+      "bytes": 10128285,
+      "sha256": "295219e9f8b5493611a5118568209fa113e11fd11da9b2766448cbb645ac3c36"
+    },
+    {
+      "date": "2026-07-27",
+      "tag": "minute-2026-07",
+      "file": "minute_2026-07-27.parquet",
+      "bytes": 9995877,
+      "sha256": "b026021ce76f7004bf43c9d28ea980cc71b147b0b6d6bf26467fddcf45605d76"
+    },
+    {
+      "date": "2026-08-17",
+      "tag": "minute-2026-08",
+      "file": "minute_2026-08-17.parquet",
+      "bytes": 9904691,
+      "sha256": "07294430a4ff1c8618057c908f94e7241fe1319be40ff48ad4f4a9e8f94aa084"
+    },
+    {
+      "date": "2026-08-24",
+      "tag": "minute-2026-08",
+      "file": "minute_2026-08-24.parquet",
+      "bytes": 10077895,
+      "sha256": "9a0cf648d98f92f475897dcb1f4a60baeb6930430a4e3a8186db300f3b2b61e0"
+    },
+    {
+      "date": "2026-08-31",
+      "tag": "minute-2026-08",
+      "file": "minute_2026-08-31.parquet",
+      "bytes": 10106121,
+      "sha256": "25ce8caeef63638f0ea9628a0fc988e2c55d773aa49fc1cba86487164e08dd5c"
+    },
+    {
+      "date": "2026-09-21",
+      "tag": "minute-2026-09",
+      "file": "minute_2026-09-21.parquet",
+      "bytes": 9931525,
+      "sha256": "a6ef1497bf610cea8fea0af3a7d7aa66d109fc9bf7f3c1aa46da80d0d7276f32"
+    },
+    {
+      "date": "2026-09-28",
+      "tag": "minute-2026-09",
+      "file": "minute_2026-09-28.parquet",
+      "bytes": 10416157,
+      "sha256": "0b36dc32d87e9d3b3fffad713d613344c6a63d3260140e95e60c9a3e9d6a932f"
+    },
+    {
+      "date": "2026-10-05",
+      "tag": "minute-2026-10",
+      "file": "minute_2026-10-05.parquet",
+      "bytes": 10464051,
+      "sha256": "9459f0759c7acb72211bfbe280329e46b3910739e7197ff306e5328796b7ee82"
+    },
+    {
+      "date": "2026-10-12",
+      "tag": "minute-2026-10",
+      "file": "minute_2026-10-12.parquet",
+      "bytes": 10133387,
+      "sha256": "7ae1b96c35ffe93d40b429e7d556a5176ced4b14484f1e8292475b8988922d4e"
+    },
+    {
+      "date": "2026-10-19",
+      "tag": "minute-2026-10",
+      "file": "minute_2026-10-19.parquet",
+      "bytes": 10129672,
+      "sha256": "841d1c0fb526aa8192286604da40cb1ce33f84b72ffc1c3c6dc5ee327c64f867"
+    },
+    {
+      "date": "2026-10-26",
+      "tag": "minute-2026-10",
+      "file": "minute_2026-10-26.parquet",
+      "bytes": 10453683,
+      "sha256": "a4e037642b3e5d231d32481a61c5e3790ba99c1c82e0d2119a4b57bdd0a1e95d"
+    },
+    {
+      "date": "2026-11-02",
+      "tag": "minute-2026-11",
+      "file": "minute_2026-11-02.parquet",
+      "bytes": 10423700,
+      "sha256": "214f741e7d9fddd0acebafe0e18a3e52c08a4cc628f4d84ac44bb04e7a0e4d5a"
+    },
+    {
+      "date": "2026-11-09",
+      "tag": "minute-2026-11",
+      "file": "minute_2026-11-09.parquet",
+      "bytes": 10155452,
+      "sha256": "4227128d68b843e0a620bc8a533c1a6536c940cef662330b121541d361ef1a24"
+    },
+    {
+      "date": "2026-11-16",
+      "tag": "minute-2026-11",
+      "file": "minute_2026-11-16.parquet",
+      "bytes": 10564723,
+      "sha256": "9f1d82734a1951a50b95d38e88c0e6cec179fd01745401bbf8d8cb5b71213383"
+    }
+  ],
+  "missing_assets": [
+    {
+      "date": "2026-01-05",
+      "status": "asset_absent"
+    },
+    {
+      "date": "2026-01-12",
+      "status": "asset_absent"
+    },
+    {
+      "date": "2026-02-16",
+      "status": "asset_absent"
+    },
+    {
+      "date": "2026-02-23",
+      "status": "asset_absent"
+    },
+    {
+      "date": "2026-03-09",
+      "status": "asset_absent"
+    },
+    {
+      "date": "2026-03-16",
+      "status": "asset_absent"
+    }
+  ],
+  "failures": [],
+  "total_bytes": 295757751,
+  "source_url": "https://github.com/addyfu/zerodha-data/releases",
+  "provenance": "Public release described as Zerodha-collected 1-minute OHLCV+OI bars; third-party candles, not official NSE order-book or fill evidence",
+  "download_policy": "Monthly bounded chunks, maximum four concurrent downloads, explicit timeouts, release SHA256 digest verification; raw files external"
+}

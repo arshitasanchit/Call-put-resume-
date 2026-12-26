@@ -1,0 +1,80 @@
+{
+  "raw_market_data_committed": false,
+  "source": "mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+  "files": [
+    {
+      "stock": "HDFCBANK",
+      "file": "HDFCBANK-EQ.parquet",
+      "bytes": 6050673,
+      "sha256": "297768c9b7f2266986475eeb59061514e76663976be11b1346e255beccce0404",
+      "status": "verified"
+    },
+    {
+      "stock": "RELIANCE",
+      "file": "RELIANCE-EQ.parquet",
+      "bytes": 6398338,
+      "sha256": "ba1fb5997abbc38acd051e8dee4098b0df9c2aec39796cde3aa4d68d860596c2",
+      "status": "verified"
+    },
+    {
+      "stock": "ICICIBANK",
+      "file": "ICICIBANK-EQ.parquet",
+      "bytes": 5950170,
+      "sha256": "bd0b95f6dbd9dcb664eac76afd705239b2b27b8976e206e55d51bee51a77aad6",
+      "status": "verified"
+    },
+    {
+      "stock": "INFY",
+      "file": "INFY-EQ.parquet",
+      "bytes": 5945457,
+      "sha256": "7f3c956c647985cacd8912f104be89f7a445e199be3480334dae08c6b83d621b",
+      "status": "verified"
+    },
+    {
+      "stock": "TCS",
+      "file": "TCS-EQ.parquet",
+      "bytes": 6215646,
+      "sha256": "69f7b932145a1ed5b75f172ebb3f3bc382e5cbf743f57c8df482db9874369e8f",
+      "status": "verified"
+    },
+    {
+      "stock": "ITC",
+      "file": "ITC-EQ.parquet",
+      "bytes": 5659358,
+      "sha256": "f311ad5b7abf71eaac62b661534490dff24612efb0463138b01e6effe9d8c885",
+      "status": "verified"
+    },
+    {
+      "stock": "LT",
+      "file": "LT-EQ.parquet",
+      "bytes": 6145218,
+      "sha256": "6bb04877f9462ea3d0caae60eced33a39fd8fdf5b2a3d871284e1bd8be4a42ac",
+      "status": "verified"
+    },
+    {
+      "stock": "BHARTIARTL",
+      "file": "BHARTIARTL-EQ.parquet",
+      "bytes": 6049319,
+      "sha256": "329e79bf8fe05efee3d780e3db6b595120041f6ea943704e5aa5aa67289bbf7d",
+      "status": "verified"
+    },
+    {
+      "stock": "AXISBANK",
+      "file": "AXISBANK-EQ.parquet",
+      "bytes": 5846902,
+      "sha256": "c8987c89adc06f4282abd84cde78cbc855698b30f99af0aec29414eb4020e8ce",
+      "status": "verified"
+    },
+    {
+      "stock": "SBIN",
+      "file": "SBIN-EQ.parquet",
+      "bytes": 5895845,
+      "sha256": "cb8e8d87154c74b86eebdbb97703948b4ca6e722562d71e6321cd52fa9a02564",
+      "status": "verified"
+    }
+  ],
+  "source_url": "https://www.kaggle.com/datasets/mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+  "readme_url": "https://www.kaggle.com/datasets/mvignesh2k19/nifty50-stocks-1min-2021-2026-mirror",
+  "provenance": "README describes a repack of shreyashautomation/nifty50-1min-data (MIT); original source not stated; third-party OHLCV with survivorship bias",
+  "coverage_note": "Per-stock files cover 2021-06-21 through 2026-06-19 depending on stock; used only through 2026-06-19 with addyfu fallback"
+}

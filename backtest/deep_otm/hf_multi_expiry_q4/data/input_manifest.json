@@ -1,0 +1,127 @@
+{
+  "dataset": "thetrademarkk/india-index-options-1m",
+  "window": "2021-10-01 through 2021-12-30; HF lookback files through 2022-01-13 for expiry-label resolution",
+  "raw_data_committed": false,
+  "hf_files": [
+    {
+      "path": "options/NIFTY/2021-10-07.parquet",
+      "name": "2021-10-07.parquet",
+      "bytes": 3435846,
+      "sha256": "0ca916d9349991d5ec4c43527f1047986c929ae8d76cea7fe590c1ef1ede96e3",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-10-07.parquet"
+    },
+    {
+      "path": "options/NIFTY/2021-10-14.parquet",
+      "name": "2021-10-14.parquet",
+      "bytes": 3235055,
+      "sha256": "ee0676607645398aa583006206efd1e9eeb91a59d3ba4ad836d3e561eaddfff6",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-10-14.parquet"
+    },
+    {
+      "path": "options/NIFTY/2021-10-21.parquet",
+      "name": "2021-10-21.parquet",
+      "bytes": 3006785,
+      "sha256": "40157c53b918d2be52daca87597fb226e22b63e652b84e2bd9013701c7724b36",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-10-21.parquet"
+    },
+    {
+      "path": "options/NIFTY/2021-10-28.parquet",
+      "name": "2021-10-28.parquet",
+      "bytes": 4513540,
+      "sha256": "454b3ee097f4f19d2985f24420bf70a676c4fb6ea33081dbc4fddf051a0e41c8",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-10-28.parquet"
+    },
+    {
+      "path": "options/NIFTY/2021-11-11.parquet",
+      "name": "2021-11-11.parquet",
+      "bytes": 2732465,
+      "sha256": "98bfc7b4b5dd8fe17dab898c22bd2161df65b155c04859533c36f017952886b9",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-11-11.parquet"
+    },
+    {
+      "path": "options/NIFTY/2021-11-18.parquet",
+      "name": "2021-11-18.parquet",
+      "bytes": 3120198,
+      "sha256": "9835db5afbf5d34f29f84eeca2237251bd7504fc3f2987c850d07e124c9ce126",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-11-18.parquet"
+    },
+    {
+      "path": "options/NIFTY/2021-11-25.parquet",
+      "name": "2021-11-25.parquet",
+      "bytes": 3769165,
+      "sha256": "1770c7b625e89af13799c97ca44288288f41fc403de2ee41adc8b9d7a87c75f2",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-11-25.parquet"
+    },
+    {
+      "path": "options/NIFTY/2021-12-02.parquet",
+      "name": "2021-12-02.parquet",
+      "bytes": 4101901,
+      "sha256": "9fe9993bd76111bfe072862a9b8d06ee5e8256459eb6dddc25a8ba678c1a2ea4",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-12-02.parquet"
+    },
+    {
+      "path": "options/NIFTY/2021-12-09.parquet",
+      "name": "2021-12-09.parquet",
+      "bytes": 3814843,
+      "sha256": "b052768bb573a639dec2cd1a0128d40464c117e0a9628fd83757e06607b081a5",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-12-09.parquet"
+    },
+    {
+      "path": "options/NIFTY/2021-12-16.parquet",
+      "name": "2021-12-16.parquet",
+      "bytes": 3426111,
+      "sha256": "5ab2d396f204730c01d640ff6f0a44e02fdb1f0c8a85c3143ad11f69311e4df0",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-12-16.parquet"
+    },
+    {
+      "path": "options/NIFTY/2021-12-23.parquet",
+      "name": "2021-12-23.parquet",
+      "bytes": 3899623,
+      "sha256": "9a580f41a1288f9c30024ecd91b782049cbc59f220c0f808da481ed1da74a06f",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-12-23.parquet"
+    },
+    {
+      "path": "options/NIFTY/2021-12-30.parquet",
+      "name": "2021-12-30.parquet",
+      "bytes": 4480859,
+      "sha256": "e87ac8d2ebf61e74c69b10a2995ae9381f08bf9300c0622170fbc15120e780ff",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-12-30.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-01-06.parquet",
+      "name": "2022-01-06.parquet",
+      "bytes": 3537695,
+      "sha256": "f0b8b564708388e285a1922ec0fab7e4cccb48363ec1499d86b347c0c587bb66",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-01-06.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-01-13.parquet",
+      "name": "2022-01-13.parquet",
+      "bytes": 3683167,
+      "sha256": "105b88e3d613db0d881866975d87ee6389ff9ab12be3fb20d78968cea342c8b6",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-01-13.parquet"
+    }
+  ],
+  "hf_index": {
+    "path": "index/NIFTY.parquet",
+    "name": "NIFTY.parquet",
+    "bytes": 8383208,
+    "sha256": "613864738250107807354c17c7092986960220ac3062b830c65cc5f9ec16fcf7",
+    "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/index/NIFTY.parquet"
+  },
+  "kaggle_dataset": "ayushsacri/indian-nifty-and-banknifty-options-data-2020-2024",
+  "kaggle_manifest": "backtest/deep_otm/genuine_nifty_candidates/data/input_manifest.json",
+  "kaggle_files": 210,
+  "merge_rule": "Kaggle current-expiry rows are authoritative for overlapping (timestamp,symbol) keys; HF supplies additional expiry labels; exact duplicate HF rows removed.",
+  "excluded_sessions": [
+    {
+      "date": "2021-11-04",
+      "reason": "non-standard Muhurat session; partial bars only"
+    }
+  ],
+  "limitations": [
+    "Daily HF-decoded IndiaVIX is not original intraday lake VIX.",
+    "Full 252-sample IV-rank history and authorized original-lake futures/VIX are not included.",
+    "This is a bounded public-data diagnostic, not a full-period original-lake reproduction."
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "raw_market_data_committed": false,
+  "main_option_contracts": {
+    "covered": 37,
+    "uncovered": 0,
+    "raw_replay_matches_committed_derived_metrics": true
+  },
+  "constituent_union": {
+    "unique_dates": 43,
+    "addyfu_files": 36,
+    "mirror_files": 10,
+    "addyfu_bytes": 346544909,
+    "mirror_cutoff": "2026-06-19",
+    "missing_addyfu_assets": [
+      "2026-01-05",
+      "2026-01-12",
+      "2026-02-09",
+      "2026-02-16",
+      "2026-02-23",
+      "2026-03-09",
+      "2026-03-16"
+    ]
+  },
+  "backup_variant": {
+    "exact_entry_close_covered": 13,
+    "unmatched": 15,
+    "remote_row_groups_scanned": {
+      "original": 39,
+      "extended": 19,
+      "addyfu_files": 7
+    }
+  },
+  "official_nse_restore": {
+    "status": "eight_zip_downloads_returned_http_502",
+    "new_official_rerun_performed": false,
+    "prior_committed_official_derived_evidence_preserved": true
+  },
+  "note": "Raw files remain external. No raw 1-minute bars, parquet, tar, zip or gzip artifacts are committed."
+}
